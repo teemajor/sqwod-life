@@ -1,77 +1,5 @@
 [
   {
-    "date": "2026-11-06",
-    "key": "generation  neue studie zeigt potenziale",
-    "tokens": [
-      "generation",
-      "neue",
-      "studie",
-      "zeigt",
-      "potenziale"
-    ]
-  },
-  {
-    "date": "2026-11-06",
-    "key": "scaling simple with hotworx ceo stephen smith",
-    "tokens": [
-      "scaling",
-      "simple",
-      "hotworx",
-      "stephen",
-      "smith"
-    ]
-  },
-  {
-    "date": "2026-11-06",
-    "key": "strong pilates targets 20 new uk studios in 2027",
-    "tokens": [
-      "strong",
-      "pilates",
-      "targets",
-      "studios",
-      "2027"
-    ]
-  },
-  {
-    "date": "2026-11-06",
-    "key": "punjab government announces free online upsc pcs coaching fo",
-    "tokens": [
-      "punjab",
-      "government",
-      "announces",
-      "free",
-      "online",
-      "upsc",
-      "coaching",
-      "college",
-      "students",
-      "seats",
-      "reserved"
-    ]
-  },
-  {
-    "date": "2026-11-06",
-    "key": "san francisco gym raises over 30k for planned parenthood",
-    "tokens": [
-      "francisco",
-      "raises",
-      "planned",
-      "parenthood"
-    ],
-    "deal": "$30k"
-  },
-  {
-    "date": "2026-11-06",
-    "key": "was bewegt die gesundheitsbranche die neue ausgabe der mfhc",
-    "tokens": [
-      "bewegt",
-      "gesundheitsbranche",
-      "neue",
-      "ausgabe",
-      "mfhc"
-    ]
-  },
-  {
     "date": "2026-11-08",
     "key": "keybanc maintains planet fitness at overweight raises price ",
     "tokens": [
@@ -1530,6 +1458,89 @@
       "2026",
       "muskellangentraining",
       "fokus"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "key": "garmin q4 2026 update dog profiles cycling coach groupride",
+    "tokens": [
+      "garmin",
+      "2026",
+      "update",
+      "profiles",
+      "cycling",
+      "coach",
+      "groupride"
+    ],
+    "entities": [
+      "Garmin"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "key": "johnson winter slattery advises kirin on accc clearance for ",
+    "tokens": [
+      "johnson",
+      "winter",
+      "slattery",
+      "advises",
+      "kirin",
+      "accc",
+      "clearance",
+      "billion",
+      "jamieson",
+      "acquisition"
+    ],
+    "deal": "$2b"
+  },
+  {
+    "date": "2026-11-29",
+    "key": "consumers seek outdoor unoptimization",
+    "tokens": [
+      "consumers",
+      "seek",
+      "outdoor",
+      "optimization"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "key": "therabody invests in womens health technology",
+    "tokens": [
+      "therabody",
+      "invests",
+      "women",
+      "health",
+      "technology"
+    ],
+    "entities": [
+      "Therabody"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "key": "jamieson wellness inc announces closing of acquisition by ki",
+    "tokens": [
+      "jamieson",
+      "announces",
+      "closing",
+      "acquisition",
+      "kirin",
+      "holdings",
+      "company",
+      "limited"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "key": "was bewegt die fitnessbranche die highlights der neuen fitne",
+    "tokens": [
+      "bewegt",
+      "fitnessbranche",
+      "highlights",
+      "neuen",
+      "management",
+      "international"
     ]
   }
 ]
