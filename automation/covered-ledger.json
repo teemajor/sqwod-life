@@ -1,87 +1,5 @@
 [
   {
-    "date": "2026-11-08",
-    "key": "keybanc maintains planet fitness at overweight raises price ",
-    "tokens": [
-      "keybanc",
-      "maintains",
-      "planet",
-      "overweight",
-      "raises",
-      "price",
-      "target"
-    ],
-    "entities": [
-      "Planet Fitness"
-    ],
-    "deal": "$68"
-  },
-  {
-    "date": "2026-11-08",
-    "key": "boutique fitness is growing we have a responsibility to buil",
-    "tokens": [
-      "boutique",
-      "growing",
-      "have",
-      "responsibility",
-      "build",
-      "companies",
-      "last"
-    ]
-  },
-  {
-    "date": "2026-11-08",
-    "key": "south downs leisure reveals 2m makeover at worthing leisure ",
-    "tokens": [
-      "south",
-      "downs",
-      "leisure",
-      "reveals",
-      "makeover",
-      "worthing",
-      "centre"
-    ]
-  },
-  {
-    "date": "2026-11-08",
-    "key": "planet fitness buys portugals befit for euro1025m",
-    "tokens": [
-      "planet",
-      "buys",
-      "portugal",
-      "euro102"
-    ],
-    "entities": [
-      "Planet Fitness"
-    ]
-  },
-  {
-    "date": "2026-11-08",
-    "key": "global wellness economy reaches us75trn  forecast to hit us1",
-    "tokens": [
-      "global",
-      "economy",
-      "reaches",
-      "5trn",
-      "forecast",
-      "9trn",
-      "2030"
-    ]
-  },
-  {
-    "date": "2026-11-08",
-    "key": "mumbai cricket association under ajinkya naik turns to ai fo",
-    "tokens": [
-      "mumbai",
-      "cricket",
-      "association",
-      "ajinkya",
-      "naik",
-      "turns",
-      "coaching"
-    ]
-  },
-  {
     "date": "2026-11-09",
     "key": "reborne longevity enters administration",
     "tokens": [
@@ -1541,6 +1459,96 @@
       "neuen",
       "management",
       "international"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "key": "purehealth and whoop partner to bring wearable health insigh",
+    "tokens": [
+      "purehealth",
+      "whoop",
+      "partner",
+      "bring",
+      "wearable",
+      "health",
+      "insights",
+      "clinical",
+      "care",
+      "through",
+      "pura"
+    ],
+    "entities": [
+      "Whoop"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "key": "the gym of the future is starting to take shape  it could lo",
+    "tokens": [
+      "future",
+      "starting",
+      "take",
+      "shape",
+      "could",
+      "look",
+      "quite",
+      "different"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "key": "morgan stanley maintains planet fitness at equalweight raise",
+    "tokens": [
+      "morgan",
+      "stanley",
+      "maintains",
+      "planet",
+      "equal",
+      "weight",
+      "raises",
+      "price",
+      "target"
+    ],
+    "entities": [
+      "Planet Fitness"
+    ],
+    "deal": "$58"
+  },
+  {
+    "date": "2026-11-30",
+    "key": "looking forward rethinking the way people over 60 think of l",
+    "tokens": [
+      "looking",
+      "forward",
+      "rethinking",
+      "people",
+      "think",
+      "life"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "key": "charities call for leisure contracts to reward reaching the ",
+    "tokens": [
+      "charities",
+      "call",
+      "leisure",
+      "contracts",
+      "reward",
+      "reaching",
+      "least",
+      "active"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "key": "united lets move 2026 166000 trainingsbesuche von nichtmitgl",
+    "tokens": [
+      "united",
+      "move",
+      "2026",
+      "trainingsbesuche",
+      "nichtmitgliedern"
     ]
   }
 ]
