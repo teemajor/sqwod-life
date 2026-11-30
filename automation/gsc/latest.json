@@ -1,14 +1,14 @@
 {
   "site": "sc-domain:sqwod.life",
   "window": {
-    "start": "2026-10-23",
-    "end": "2026-11-20",
+    "start": "2026-10-30",
+    "end": "2026-11-27",
     "days": 28
   },
-  "generatedAt": "2026-11-23T18:25:38.508Z",
+  "generatedAt": "2026-11-30T06:31:25.345Z",
   "totals": {
     "clicks": 0,
-    "impressions": 8,
+    "impressions": 7,
     "ctr": 0,
     "queries": 4,
     "pages": 10
@@ -22,18 +22,18 @@
       "position": 83.3
     },
     {
-      "query": "nexowod",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 62.5
-    },
-    {
       "query": "sqwod pod",
       "clicks": 0,
       "impressions": 2,
       "ctr": 0,
       "position": 1
+    },
+    {
+      "query": "sq nutrition",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 75
     },
     {
       "query": "workout price history",
@@ -48,9 +48,25 @@
       "page": "https://sqwod.life/en/",
       "lang": "en",
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 13,
       "ctr": 0,
-      "position": 2.6
+      "position": 8.7
+    },
+    {
+      "page": "https://sqwod.life/en/daily/",
+      "lang": "en",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 28.4
+    },
+    {
+      "page": "https://sqwod.life/en/intelligence/deals/",
+      "lang": "en",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 11.1
     },
     {
       "page": "https://sqwod.life/de/",
@@ -58,71 +74,55 @@
       "clicks": 0,
       "impressions": 9,
       "ctr": 0,
-      "position": 15.1
-    },
-    {
-      "page": "https://sqwod.life/en/daily/",
-      "lang": "en",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 35
-    },
-    {
-      "page": "https://sqwod.life/en/intelligence/deals/",
-      "lang": "en",
-      "clicks": 0,
-      "impressions": 8,
-      "ctr": 0,
-      "position": 13.1
+      "position": 2.1
     },
     {
       "page": "https://sqwod.life/de/intelligence/deals/",
       "lang": "de",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 6,
       "ctr": 0,
-      "position": 8
+      "position": 8.2
     },
     {
       "page": "https://sqwod.life/en/articles/",
       "lang": "en",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 6,
       "ctr": 0,
-      "position": 4
+      "position": 3
     },
     {
       "page": "https://sqwod.life/en/evidence/",
       "lang": "en",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 6,
       "ctr": 0,
-      "position": 3
+      "position": 4
     },
     {
       "page": "https://sqwod.life/en/intelligence/",
       "lang": "en",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 6,
       "ctr": 0,
-      "position": 5
+      "position": 5.7
     },
     {
       "page": "https://sqwod.life/en/intelligence/pricing-index/",
       "lang": "en",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 6,
       "ctr": 0,
-      "position": 10
+      "position": 9.8
     },
     {
       "page": "https://sqwod.life/en/verified/",
       "lang": "en",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 6
+      "position": 6.4
     }
   ],
   "striking": [],
@@ -132,26 +132,19 @@
     {
       "country": "usa",
       "clicks": 0,
-      "impressions": 13,
+      "impressions": 15,
       "ctr": 0,
-      "position": 26.5
+      "position": 23.9
     },
     {
       "country": "deu",
       "clicks": 0,
-      "impressions": 7,
+      "impressions": 6,
       "ctr": 0,
-      "position": 11
+      "position": 2.5
     },
     {
       "country": "dnk",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1
-    },
-    {
-      "country": "gbr",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
