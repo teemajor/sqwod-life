@@ -154,16 +154,18 @@
       "status": "drafted (awaiting review)",
       "slug": "collagen-evidence-coach-playbook",
       "date": "2026-11-23"
-    }
-  ],
-  "queue": [
+    },
     {
       "topic": "Iron & ferritin in female athletes — the deficiency coaches actually miss",
       "pillar": "move",
       "conversion": "pods",
       "angle": "women's health; fatigue and performance, why ferritin thresholds differ from clinical cut-offs, and the strict scope limit (bloods and iron dosing belong with a doctor)",
-      "status": "pending"
-    },
+      "status": "drafted (awaiting review)",
+      "slug": "iron-ferritin-evidence-coach-playbook",
+      "date": "2026-11-30"
+    }
+  ],
+  "queue": [
     {
       "topic": "Electrolytes & hydration — how much of the salt-stick boom is evidence",
       "pillar": "signal",

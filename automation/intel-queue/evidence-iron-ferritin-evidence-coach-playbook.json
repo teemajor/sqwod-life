@@ -1,0 +1,22 @@
+{
+  "id": "evidence-iron-ferritin-evidence-coach-playbook",
+  "kind": "evidence",
+  "status": "pending",
+  "slug": "iron-ferritin-evidence-coach-playbook",
+  "title": "Iron and Ferritin in Female Athletes: What the Evidence Supports and What It Does Not",
+  "titleDe": "Eisen und Ferritin bei Sportlerinnen: Was die Evidenz stützt und was nicht",
+  "createdAt": "2026-11-30",
+  "sourceCount": 16,
+  "idCoverage": "15 of 16 sources with PMID (the 16th is the ClinicalTrials.gov registry search)",
+  "warnings": [
+    "Medical-scope topic: the article never gives a dose recommendation and sends bloods and iron dosing to a doctor throughout, but it does report trial doses (60 to 100 mg) and alternate-day schedules as background. Check you are comfortable with that level of detail.",
+    "Performance evidence is graded weak and conflicting outside genuinely low ferritin: Rubeor 2018 found 6 of 12 athlete studies positive and 6 null, and Houston 2018 found less fatigue but no VO2max change. Strength and power data are small and inconsistent (Pengelly 2025: 18 of 23 studies had 20 or fewer athletes per group).",
+    "Ferritin cut-offs for athletes (30 µg/L, 50 before altitude) come from a Swiss consensus review (Clénin 2015), not outcome trials; only the 25 µg/L figure (Mei 2021) is measured physiology. The article says so.",
+    "Prevalence figures are observational: '15 to 35%' is from a narrative review (Sim 2019), and the heavy-bleeding numbers are a self-report survey (Bruinvels 2016). 'Only 22% sought medical advice' is quoted as the abstract states it; I did not confirm from the full text which subgroup that percentage refers to.",
+    "Vaucher 2012 (fatigue RCT) was observer-blinded, not double-blind, and its placebo group improved 28.8%. The exercise-timing claim rests on one crossover study of 16 runners (McCormick 2019).",
+    "All numbers were taken from PubMed abstracts, not full texts. McCormick 2020 is a controlled comparison of two schedules; the abstract does not state randomisation, so the label does not call it an RCT.",
+    "Trial count (4) comes from a narrow ClinicalTrials.gov search and includes one heart failure trial, which the article says openly. NCT07084298 is listed as not yet recruiting although its registered primary completion date (May 2026) has passed, so that record may be stale.",
+    "DE version adds one line noting the authorised EU claim 'Eisen trägt zur Verringerung von Müdigkeit und Ermüdung bei' as a general nutrient statement; this is not sourced in the sources list. Check or delete.",
+    "topic is set to 'supplements' (like the vitamin D piece); change to 'nutrition-metabolism' if you prefer it under that chip. Slug uses 'iron-ferritin'."
+  ]
+}
