@@ -515,5 +515,29 @@
     "primarySource": true,
     "confidence": "high",
     "checkedAt": "2026-11-27"
+  },
+  "nrg-raise-2026-12": {
+    "id": "nrg-raise-2026-12",
+    "company": "NRG Gyms",
+    "dealCountry": "United Kingdom",
+    "category": "Gyms & studios",
+    "relevant": true,
+    "oneLineEn": "NRG Gyms raised £10m from Puma Growth Partners to expand from 14 to 30-plus UK locations.",
+    "oneLineDe": "NRG Gyms hat £10 Mio. von Puma Growth Partners erhalten, um von 14 auf mehr als 30 Standorte zu wachsen.",
+    "amount": "£10m",
+    "amountIs": "round",
+    "investors": [
+      "Puma Growth Partners"
+    ],
+    "leadInvestors": [
+      "Puma Growth Partners"
+    ],
+    "acquirer": "",
+    "announcedOn": "2026-11-30",
+    "dealStatus": "done",
+    "url": "https://www.healthclubmanagement.co.uk/health-club-management-news/NRG-Gyms-secures-10m-further-investment-from-Puma-to-power-UK-expansion/364047",
+    "primarySource": false,
+    "confidence": "high",
+    "checkedAt": "2026-12-01"
   }
 }
