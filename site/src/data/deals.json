@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01",
+  "generatedAt": "2026-12-02",
   "fx": {
     "USD": 1,
     "EUR": 1.08,
@@ -18,6 +18,64 @@
   },
   "mergeDays": 60,
   "deals": [
+    {
+      "date": "2026-12-02",
+      "entity": "Genesis Health Clubs",
+      "kind": "acquisition",
+      "amount": "",
+      "amountUsd": null,
+      "currency": null,
+      "approx": false,
+      "note": "Genesis Health Clubs acquired five MVP Sports Clubs locations in Michigan, reaching 90 clubs.",
+      "url": "https://clubsolutionsmagazine.com/2026/11/genesis-health-clubs-acquires-five-mvp-sports-clubs-expands-into-michigan/",
+      "source": "Club Solutions",
+      "issue": "/en/daily/2026-12-02",
+      "region": "North America",
+      "category": "Gyms & studios",
+      "id": "genesis-acquisition-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-02",
+          "url": "https://clubsolutionsmagazine.com/2026/11/genesis-health-clubs-acquires-five-mvp-sports-clubs-expands-into-michigan/",
+          "issue": "/en/daily/2026-12-02"
+        }
+      ],
+      "country": "United States",
+      "acquirer": "Genesis Health Clubs",
+      "noteDe": "Genesis Health Clubs kaufte fünf MVP-Sports-Clubs-Standorte in Michigan und betreibt nun 90 Clubs.",
+      "checked": "high",
+      "status": "pending",
+      "reason": "new"
+    },
+    {
+      "date": "2026-12-02",
+      "entity": "Motra",
+      "kind": "acquisition",
+      "amount": "",
+      "amountUsd": null,
+      "currency": null,
+      "approx": false,
+      "note": "WHOOP acquired Motra, a Canadian AI strength-tracking startup formerly known as Train Fitness.",
+      "url": "https://insider.fitt.co/whoop-automates-strength-training-acquires-motra/",
+      "source": "Fitt Insider",
+      "issue": "/en/daily/2026-12-02",
+      "region": "North America",
+      "category": "Wearables & devices",
+      "id": "whoop-acquisition-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-02",
+          "url": "https://insider.fitt.co/whoop-automates-strength-training-acquires-motra/",
+          "issue": "/en/daily/2026-12-02"
+        }
+      ],
+      "country": "Canada",
+      "acquirer": "WHOOP",
+      "noteDe": "WHOOP übernahm Motra, ein kanadisches KI-Startup für Krafttraining, das früher Train Fitness hieß.",
+      "checked": "high",
+      "status": "pending",
+      "reason": "new"
+    },
     {
       "date": "2026-12-01",
       "entity": "NRG Gyms",
