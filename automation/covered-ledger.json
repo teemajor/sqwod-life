@@ -1,82 +1,5 @@
 [
   {
-    "date": "2026-11-10",
-    "key": "virgin active to buy holmes place germany in euro135 million",
-    "tokens": [
-      "virgin",
-      "active",
-      "holmes",
-      "place",
-      "germany",
-      "euro135",
-      "million",
-      "deal"
-    ],
-    "deal": "€135m"
-  },
-  {
-    "date": "2026-11-10",
-    "key": "wir begren unser neues frdermitglied",
-    "tokens": [
-      "begrussen",
-      "unser",
-      "neues",
-      "fordermitglied"
-    ]
-  },
-  {
-    "date": "2026-11-10",
-    "key": "generation  studie zu arbeit gesundheit und teilhabe",
-    "tokens": [
-      "generation",
-      "studie",
-      "arbeit",
-      "gesundheit",
-      "teilhabe"
-    ]
-  },
-  {
-    "date": "2026-11-10",
-    "key": "gyms are hiring djs is nightclub energy the next big amenity",
-    "tokens": [
-      "gyms",
-      "hiring",
-      "nightclub",
-      "energy",
-      "next",
-      "amenity"
-    ]
-  },
-  {
-    "date": "2026-11-10",
-    "key": "connected gym equipment market forecast to 2035 driven by co",
-    "tokens": [
-      "connected",
-      "equipment",
-      "market",
-      "forecast",
-      "2035",
-      "driven",
-      "commercial",
-      "centers",
-      "retention",
-      "strategies"
-    ]
-  },
-  {
-    "date": "2026-11-10",
-    "key": "alliance leisure reappointed as exclusive development partne",
-    "tokens": [
-      "alliance",
-      "leisure",
-      "reappointed",
-      "exclusive",
-      "development",
-      "partner",
-      "framework"
-    ]
-  },
-  {
     "date": "2026-11-11",
     "key": "equinox chair leads 65m financing round for vesalius longevi",
     "tokens": [
@@ -1547,6 +1470,87 @@
       "fitnesswirtschaft",
       "2027",
       "befragung"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "key": "whoop automates strength training",
+    "tokens": [
+      "whoop",
+      "automates",
+      "strength",
+      "training"
+    ],
+    "entities": [
+      "Whoop"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "key": "rethinking fitness marketing vasa fitness strategy for growt",
+    "tokens": [
+      "rethinking",
+      "marketing",
+      "vasa",
+      "strategy",
+      "growth",
+      "loyalty"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "key": "stravas 2026 year in sport strength community  consistency t",
+    "tokens": [
+      "strava",
+      "2026",
+      "year",
+      "sport",
+      "strength",
+      "community",
+      "consistency",
+      "take",
+      "lead"
+    ],
+    "entities": [
+      "Strava"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "key": "genesis health clubs acquires five mvp sports clubs expands ",
+    "tokens": [
+      "genesis",
+      "health",
+      "clubs",
+      "acquires",
+      "five",
+      "sports",
+      "expands",
+      "michigan"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "key": "cyclebar rumble unveil smaller studios  is the microboutique",
+    "tokens": [
+      "cyclebar",
+      "rumble",
+      "unveil",
+      "smaller",
+      "studios",
+      "micro",
+      "boutique",
+      "here"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "key": "aciso consulting bleibt eigenstndig",
+    "tokens": [
+      "aciso",
+      "consulting",
+      "bleibt",
+      "eigenstandig"
     ]
   }
 ]
