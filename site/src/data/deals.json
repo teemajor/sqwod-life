@@ -44,7 +44,7 @@
       "noteDe": "Das irische Supplement- und Getränkelabel Tavo sammelt mehr als 160.000 Euro für die Europa-Expansion ein.",
       "checked": "medium",
       "status": "pending",
-      "reason": "new"
+      "reason": "queue: pending"
     },
     {
       "date": "2026-12-03",
@@ -73,7 +73,7 @@
       "noteDe": "Die Vesta Software Group übernimmt den Amsterdamer Fitnesssoftware-Anbieter Virtuagym.",
       "checked": "high",
       "status": "pending",
-      "reason": "new"
+      "reason": "queue: pending"
     },
     {
       "date": "2026-12-02",
