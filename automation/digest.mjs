@@ -144,6 +144,24 @@ function fridayJobs() {
   const url = 'https://github.com/teemajor/sqwod-life/blob/main/automation/jobs/last-run.json';
   return `<p style="margin:22px 0 0;font-size:14px;line-height:1.5"><b>Jobs:</b> ${s.newThisWeek ?? 0} new roles found, ${s.newWithPay ?? 0} with pay, ${s.hostsFailed ?? 0} hosts failed. <a href="${url}" style="color:#111">Run log</a></p>`;
 }
+// ---------- automation runs that failed and have not recovered (3 Dec 2026) ----------
+// A scheduled job can fail silently for weeks (the Dec flagship did). List every workflow whose
+// latest run in the last 3 days failed, with a link to the log. Needs GITHUB_TOKEN with actions:read.
+async function failedRuns() {
+  const tok = process.env.GITHUB_TOKEN, repo = process.env.GITHUB_REPOSITORY || 'teemajor/sqwod-life';
+  if (!tok) return [];
+  try {
+    const since = new Date(Date.now() - 3 * 864e5).toISOString().slice(0, 10);
+    const r = await fetch(`https://api.github.com/repos/${repo}/actions/runs?branch=main&per_page=100&created=>=${since}`, { headers: { authorization: `Bearer ${tok}`, accept: 'application/vnd.github+json' } });
+    if (!r.ok) { console.log(`! failed-runs check: ${r.status}`); return []; }
+    const latest = new Map(); // newest run per workflow (API returns newest first)
+    for (const run of (await r.json()).workflow_runs || []) if (run.status === 'completed' && !latest.has(run.workflow_id)) latest.set(run.workflow_id, run);
+    return [...latest.values()].filter((run) => run.conclusion === 'failure');
+  } catch (e) { console.log(`! failed-runs check: ${e.message}`); return []; }
+}
+const failed = await failedRuns();
+const failedHtml = failed.length ? `<div style="margin:18px 0 0;padding:10px 12px;border-left:3px solid #b91c1c;background:#fef2f2;font-size:13px;line-height:1.5;color:#7f1d1d"><b>⚠ ${failed.length} automation run${failed.length === 1 ? '' : 's'} failed and ${failed.length === 1 ? 'has' : 'have'} not recovered</b><br>${failed.map((run) => `· <a href="${esc(run.html_url)}" style="color:#7f1d1d">${esc(run.name)}</a> (${esc(String(run.created_at).slice(0, 10))})`).join('<br>')}<br><span style="color:#999">Tap a name for the log, then Re-run, or ask Claude to fix it.</span></div>` : '';
+
 const isFriday = new Date(`${today}T12:00:00Z`).getUTCDay() === 5;
 
 // ---------- render ----------
@@ -171,6 +189,7 @@ const html = `<div style="font-family:-apple-system,Segoe UI,Helvetica,Arial,san
 <p style="font:700 11px/1 -apple-system,Arial;letter-spacing:.16em;text-transform:uppercase;color:#888;margin:0">Sqwod review · ${esc(new Date(`${today}T12:00:00Z`).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }))}</p>
 <h2 style="margin:6px 0 4px;font-size:22px">${total ? `${total} to decide${needs.length ? `, ${needs.length} need a closer look` : ''}` : 'Nothing waiting for you'}</h2>
 <p style="margin:0;color:#555;font-size:13px;line-height:1.5"><b>Publish</b> puts it live (or sends the Daily). <b>Note</b> tells Claude what to change; the revised version comes back here. <b>Edit</b> opens the file on GitHub. <b>Skip</b> drops it. Undecided items come back tomorrow.</p>
+${failedHtml}
 ${section('Needs a closer look', needs)}
 ${section('Ready to publish', clean, 'Passed every automatic check. A quick skim is enough.')}
 ${section('Already out', fyi)}
@@ -181,11 +200,11 @@ ${isFriday ? fridayJobs() : ''}
 ${isMonday ? `<h3 style="font:800 13px/1 -apple-system,Arial;letter-spacing:.1em;text-transform:uppercase;margin:28px 0 8px">This week</h3><div style="font-size:14px;line-height:1.5">${monday()}</div>` : ''}
 <p style="margin:28px 0 0;font-size:11px;color:#999">Links are valid for 7 days. Sent by automation/digest.mjs.</p></div>`;
 
-const subject = `${heldDaily ? '⏸ Daily held · ' : ''}Review · ${total ? `${total} item${total === 1 ? '' : 's'}${needs.length ? ` (${needs.length} to check)` : ''}` : 'nothing waiting'} · ${new Date(`${today}T12:00:00Z`).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}`;
+const subject = `${failed.length ? `⚠ ${failed.length} run${failed.length === 1 ? '' : 's'} failed · ` : ''}${heldDaily ? '⏸ Daily held · ' : ''}Review · ${total ? `${total} item${total === 1 ? '' : 's'}${needs.length ? ` (${needs.length} to check)` : ''}` : 'nothing waiting'} · ${new Date(`${today}T12:00:00Z`).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}`;
 
 if (args.preview) { writeFileSync(String(args.preview === true ? 'review-preview.html' : args.preview), html); console.log(`preview: ${args.preview}`); }
-console.log(`${subject}\n  needs a look: ${needs.map((c) => c.title.slice(0, 50)).join(' | ') || '-'}\n  ready: ${clean.length} · fyi: ${fyi.length} · revising: ${revising.length} · auto-updated: ${autoApplied.length}`);
-const worthSending = total || fyi.some((c) => c.info.length) || revising.length || isMonday;
+console.log(`${subject}\n  needs a look: ${needs.map((c) => c.title.slice(0, 50)).join(' | ') || '-'}\n  ready: ${clean.length} · fyi: ${fyi.length} · revising: ${revising.length} · auto-updated: ${autoApplied.length} · failed runs: ${failed.map((r) => r.name).join(', ') || 0}`);
+const worthSending = total || failed.length || fyi.some((c) => c.info.length) || revising.length || isMonday;
 if (args.dry || !worthSending) { if (!worthSending) console.log('Nothing to review and not Monday: no email.'); }
 else if (!RESEND || !TO) console.log(`[dry-run] no RESEND_API_KEY / INTEL_REVIEWER_EMAIL, email not sent`);
 else {
