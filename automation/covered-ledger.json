@@ -1,86 +1,5 @@
 [
   {
-    "date": "2026-11-11",
-    "key": "equinox chair leads 65m financing round for vesalius longevi",
-    "tokens": [
-      "equinox",
-      "chair",
-      "leads",
-      "financing",
-      "round",
-      "vesalius",
-      "longevity",
-      "labs"
-    ],
-    "entities": [
-      "Equinox"
-    ]
-  },
-  {
-    "date": "2026-11-11",
-    "key": "oura to acquire counsel health for 625m in major push into a",
-    "tokens": [
-      "oura",
-      "acquire",
-      "counsel",
-      "health",
-      "625m",
-      "major",
-      "push",
-      "powered",
-      "healthcare"
-    ],
-    "entities": [
-      "Oura"
-    ],
-    "deal": "$625m"
-  },
-  {
-    "date": "2026-11-11",
-    "key": "nord gyms to launch training and contrast therapy concept in",
-    "tokens": [
-      "nord",
-      "gyms",
-      "launch",
-      "training",
-      "contrast",
-      "therapy",
-      "concept",
-      "london"
-    ]
-  },
-  {
-    "date": "2026-11-11",
-    "key": "urban arc go 2 ai fitness band and q9i ai anc tws earbuds la",
-    "tokens": [
-      "urban",
-      "band",
-      "earbuds",
-      "launched"
-    ]
-  },
-  {
-    "date": "2026-11-11",
-    "key": "gantner  face recognition der checkin der nchsten generation",
-    "tokens": [
-      "gantner",
-      "face",
-      "recognition",
-      "check",
-      "nachsten",
-      "generation"
-    ]
-  },
-  {
-    "date": "2026-11-11",
-    "key": "elevate scales uk smoothie bar",
-    "tokens": [
-      "elevate",
-      "scales",
-      "smoothie"
-    ]
-  },
-  {
     "date": "2026-11-12",
     "key": "boutique studios look to capitalize on hyrox boom with compe",
     "tokens": [
@@ -1551,6 +1470,82 @@
       "consulting",
       "bleibt",
       "eigenstandig"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "key": "2026 global retention report",
+    "tokens": [
+      "2026",
+      "global",
+      "retention"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "key": "women fuel the energy drink boom",
+    "tokens": [
+      "women",
+      "fuel",
+      "energy",
+      "drink",
+      "boom"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "key": "global wellness economy hits 75 trillion as beauty leads gro",
+    "tokens": [
+      "global",
+      "economy",
+      "hits",
+      "trillion",
+      "beauty",
+      "leads",
+      "growth"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "key": "irish wellness brand tavo raises 160k plans european push",
+    "tokens": [
+      "irish",
+      "brand",
+      "tavo",
+      "raises",
+      "160k",
+      "european",
+      "push"
+    ],
+    "deal": "€160k"
+  },
+  {
+    "date": "2026-12-03",
+    "key": "vesta software group acquires virtuagym eyes ai expansion",
+    "tokens": [
+      "vesta",
+      "software",
+      "group",
+      "acquires",
+      "virtuagym",
+      "eyes",
+      "expansion"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "key": "oura ring 5 cyber monday save 25  free membership",
+    "tokens": [
+      "oura",
+      "ring",
+      "cyber",
+      "monday",
+      "save",
+      "free",
+      "membership"
+    ],
+    "entities": [
+      "Oura"
     ]
   }
 ]
