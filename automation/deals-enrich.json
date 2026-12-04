@@ -619,5 +619,34 @@
     "primarySource": true,
     "confidence": "high",
     "checkedAt": "2026-12-03"
+  },
+  "nba-raise-2026-12": {
+    "id": "nba-raise-2026-12",
+    "company": "NBA",
+    "dealCountry": "United States",
+    "category": "Other",
+    "relevant": false,
+    "oneLineEn": "NBA launched a €10 billion initiative to fund arena development across Europe for a new NBA-FIBA league.",
+    "oneLineDe": "Die NBA startete eine Initiative mit einem Ziel von 10 Milliarden Euro für den Bau und die Modernisierung von Arenen in Europa.",
+    "amount": "at least $11 billion",
+    "amountIs": "estimate",
+    "investors": [
+      "Apollo Sports Capital",
+      "Ares Management",
+      "Arctos",
+      "Blackstone",
+      "HPS Investment Partners",
+      "J.P. Morgan",
+      "Sixth Street",
+      "Stonepeak"
+    ],
+    "leadInvestors": [],
+    "acquirer": "",
+    "announcedOn": "2026-11-25",
+    "dealStatus": "planned",
+    "url": "https://www.espn.com/nba/story/_/id/50592672/nba-reveals-11b-initiative-arena-development-europe",
+    "primarySource": false,
+    "confidence": "high",
+    "checkedAt": "2026-12-04"
   }
 }

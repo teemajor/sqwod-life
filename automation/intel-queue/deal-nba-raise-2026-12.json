@@ -1,0 +1,14 @@
+{
+  "id": "deal-nba-raise-2026-12",
+  "kind": "deal",
+  "status": "pending",
+  "title": "NBA: raise $11B+",
+  "dealId": "nba-raise-2026-12",
+  "createdAt": "2026-12-04",
+  "flags": [
+    "stored amount looks like a estimate figure, not the deal size",
+    "not a completed deal (planned)",
+    "may be off-topic"
+  ],
+  "checked": "high"
+}

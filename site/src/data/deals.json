@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "fx": {
     "USD": 1,
     "EUR": 1.08,
@@ -18,6 +18,45 @@
   },
   "mergeDays": 60,
   "deals": [
+    {
+      "date": "2026-12-04",
+      "entity": "NBA",
+      "kind": "raise",
+      "amount": "$11B+",
+      "amountUsd": 11000000000,
+      "currency": "USD",
+      "approx": false,
+      "note": "NBA launched a €10 billion initiative to fund arena development across Europe for a new NBA-FIBA league.",
+      "url": "https://insider.fitt.co/daily-brief-12-02-2026/#item-2",
+      "source": "Fitt Insider",
+      "issue": "/en/daily/2026-12-04",
+      "region": "North America",
+      "category": "Other",
+      "id": "nba-raise-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-04",
+          "url": "https://insider.fitt.co/daily-brief-12-02-2026/#item-2",
+          "issue": "/en/daily/2026-12-04"
+        }
+      ],
+      "country": "United States",
+      "investors": [
+        "Apollo Sports Capital",
+        "Ares Management",
+        "Arctos",
+        "Blackstone",
+        "HPS Investment Partners",
+        "J.P. Morgan",
+        "Sixth Street",
+        "Stonepeak"
+      ],
+      "leads": [],
+      "noteDe": "Die NBA startete eine Initiative mit einem Ziel von 10 Milliarden Euro für den Bau und die Modernisierung von Arenen in Europa.",
+      "checked": "high",
+      "status": "pending",
+      "reason": "new · may be off-topic"
+    },
     {
       "date": "2026-12-03",
       "entity": "Tavo",
