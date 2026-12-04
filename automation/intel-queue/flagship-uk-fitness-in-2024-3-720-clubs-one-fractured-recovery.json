@@ -1,0 +1,33 @@
+{
+  "kind": "flagship",
+  "id": "flagship-uk-fitness-in-2024-3-720-clubs-one-fractured-recovery",
+  "slug": "uk-fitness-in-2024-3-720-clubs-one-fractured-recovery",
+  "title": "UK Fitness in 2024: 3,720 Clubs, One Fractured Recovery",
+  "titleDe": "3.720 Studios, aber nur 19 % zahlen: Wie gespalten der UK-Fitnessmarkt wirklich ist",
+  "description": "The UK fitness industry hit 3,720 clubs by 2022 forecast while revenue remained 35% below its 2019 peak, exposing a structural gap between venue count and commercial recovery that every operator needs to plan around. If you are building, pricing, or investing right now, the floor and ceiling of this market are further apart than the headline numbers suggest. A living Sqwod Intelligence report.",
+  "studyId": "39583",
+  "study": "fitness industry in the united kingdom uk statista dossier",
+  "status": "pending",
+  "createdAt": "2026-12-04",
+  "wordsEn": 3324,
+  "wordsDe": 4638,
+  "chartCount": 10,
+  "hasBenchmark": true,
+  "freshCount": 0,
+  "takeaways": [
+    "UK fitness revenue collapsed to £2.65bn in 2020 and had only recovered to £3.56bn by 2021, still 35% below the 2019 figure of £5.51bn.",
+    "Club count reached a forecast 3,720 sites in 2022, surpassing the pre-pandemic high of 3,419 in 2019, suggesting supply is running ahead of demand recovery.",
+    "Membership stood at 9.57 million in 2021, down from 10.39 million in 2019, leaving nearly 820,000 members yet to return.",
+    "Only 19% of UK adults aged 18-64 held a gym membership in the year to March 2024, while 72% spent nothing on fitness or health services at all.",
+    "The personal training market shrank to £538.6m in 2021 from £722.6m in 2020, a 25% single-year drop sharper than the club market's decline.",
+    "42% of UK adults used a wearable device as of March 2024, the third-highest rate among ten major economies surveyed, ahead of the US at 32%."
+  ],
+  "warnings": [
+    "6 number(s) in the text are not in the dataset or linked sources (could be derived in a way I could not match): 820,000, 530, 820000, 3127, 21260, 3750",
+    "No newer public sources were found; the report rests on Statista only."
+  ],
+  "approve": "https://sqwod-pr-intake.sqwodlife.workers.dev/intel?id=flagship-uk-fitness-in-2024-3-720-clubs-one-fractured-recovery&action=approve&exp=1798934400&sig=7306c8874819e9d539d2a1fc222904a42248c138e338e02c4eeeb5da3e700a7e",
+  "reject": "https://sqwod-pr-intake.sqwodlife.workers.dev/intel?id=flagship-uk-fitness-in-2024-3-720-clubs-one-fractured-recovery&action=reject&exp=1798934400&sig=f6227032c2913be72be1508785b2abc0e599ce83781b49da4fa5951f2e1d63e7",
+  "label": "UK Fitness in 2024: 3,720 Clubs, One Fractured Recovery",
+  "report": "UK Fitness in 2024: 3,720 Clubs, One Fractured Recovery"
+}
