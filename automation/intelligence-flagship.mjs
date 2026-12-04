@@ -176,7 +176,14 @@ Design a FLAGSHIP report (3,000+ words will be written next) for fitness industr
  "hero": {"stat":"the single headline figure","statLabel":"6 words max"},
  "tags": ["3 to 5 lowercase tags"]
 }`;
-  return parseJson(await claude(prompt, { maxTokens: 6000, system: SYSTEM }));
+  // DE runs ~30% longer than EN; 6000 tokens truncated the German JSON on 2 Dec 2026.
+  // Give it room and retry once if the reply still doesn't parse.
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    const st = parseJson(await claude(prompt, { maxTokens: 12000, system: SYSTEM }));
+    if (st?.title) return st;
+    console.error(`  · ${lang.toUpperCase()} structure unparseable, retry ${attempt}/2`);
+  }
+  return null;
 }
 
 async function body(s, fresh, lang, st) {

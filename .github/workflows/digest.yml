@@ -16,6 +16,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: read   # list failed automation runs in the email
 
 env:
   REVIEW_DIGEST: '1'
@@ -50,6 +51,7 @@ jobs:
           INTEL_REVIEWER_EMAIL: ${{ secrets.INTEL_REVIEWER_EMAIL }}
           INTEL_SIGNING_SECRET: ${{ secrets.INTEL_SIGNING_SECRET }}
           INTEL_WORKER_URL: ${{ vars.INTEL_WORKER_URL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node automation/digest.mjs
       - name: Remember it went out
         if: steps.guard.outputs.done != 'true'
