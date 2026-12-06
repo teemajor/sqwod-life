@@ -1,0 +1,38 @@
+---
+// Terms for Sqwod Assistant for student athletes (US only, English only).
+import Base from '../../../layouts/Base.astro';
+import { ATHLETES as A } from '../../../config/athletes';
+export function getStaticPaths() {
+  return [{ params: { lang: 'en' } }];
+}
+const stop = A.number ? `Text STOP to ${A.number}.` : 'Text STOP to the number you signed up with.';
+---
+<Base lang="en" title="Terms: Sqwod Assistant for student athletes | Sqwod" description="Terms for the Sqwod Assistant text message service for student athletes and their families." active="" altPath="/de/" monolingual noindex>
+  <div class="ath">
+    <p class="kicker">Sqwod Assistant · for student athletes</p>
+    <h1>Terms</h1>
+    <ol>
+      <li><strong>Program name.</strong> Sqwod Assistant, a service of {A.company}, United States.</li>
+      <li><strong>What it is.</strong> Conversational help with college recruiting for student athletes and their families, by text message.</li>
+      <li><strong>Message frequency.</strong> It varies with how much you use the service.</li>
+      <li><strong>Cost.</strong> Message and data rates may apply.</li>
+      <li><strong>Opt out.</strong> {stop} You get one confirmation and no further messages.</li>
+      <li><strong>Help.</strong> Text HELP, or write to <a href={`mailto:${A.email}`}>{A.email}</a>.</li>
+      <li><strong>Under 18.</strong> A parent or guardian starts the account and agrees to these terms. The service is not for children under 13.</li>
+      <li><strong>Not legal advice.</strong> The assistant explains rules and dates and points to official sources. It does not give legal advice and does not decide eligibility. Check anything that matters with your school, your coach or the governing body.</li>
+      <li><strong>You send, we draft.</strong> Emails to coaches are drafts. Nothing is sent to a coach, a school or a brand unless you send it yourself.</li>
+      <li><strong>Carriers.</strong> Carriers are not liable for delayed or undelivered messages.</li>
+    </ol>
+    <p class="links"><a href="/en/athletes/">Back to Sqwod Assistant for student athletes</a> · <a href="/en/athletes/privacy/">Privacy policy</a></p>
+  </div>
+</Base>
+
+<style>
+  .ath{max-width:720px;margin:36px auto 64px}
+  .ath .kicker{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--g3);margin:0 0 10px}
+  .ath h1{margin:0 0 14px}
+  .ath ol{padding-left:22px;margin:0}
+  .ath li{line-height:1.65;margin:0 0 10px}
+  .ath a{color:var(--chalk);text-decoration:underline}
+  .ath .links{margin-top:36px;font-weight:700}
+</style>

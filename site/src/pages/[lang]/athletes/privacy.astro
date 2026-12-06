@@ -1,0 +1,55 @@
+---
+// Privacy policy for Sqwod Assistant for student athletes (US only, English only).
+import Base from '../../../layouts/Base.astro';
+import { ATHLETES as A } from '../../../config/athletes';
+export function getStaticPaths() {
+  return [{ params: { lang: 'en' } }];
+}
+---
+<Base lang="en" title="Privacy policy: Sqwod Assistant for student athletes | Sqwod" description="What Sqwod Assistant for student athletes collects when you text it, what it is used for, and what never happens to your mobile number." active="" altPath="/de/" monolingual noindex>
+  <div class="ath">
+    <p class="kicker">Sqwod Assistant · for student athletes</p>
+    <h1>Privacy policy</h1>
+    <p>This policy covers Sqwod Assistant for student athletes, a text message service of {A.company}, United States. It does not cover the rest of sqwod.life, which has its <a href="/en/datenschutz/">own privacy policy</a>.</p>
+
+    <h2>What we collect when you text us</h2>
+    <p>Your mobile number, the messages you send, and what you choose to share: sport, graduation year, school, stats, and links to your highlight videos and public profiles. Grades and contact details only if you type them in.</p>
+
+    <h2>What we use it for</h2>
+    <p>To answer you, to build and update your athlete page, to draft emails you choose to send, and to send the reminders you asked for.</p>
+
+    <h2>What we never do</h2>
+    <ul>
+      <li>We do not sell your mobile number or your messages.</li>
+      <li>We do not share mobile numbers or text message consent with third parties or affiliates for their marketing or promotional purposes.</li>
+      <li>We do not use your messages to train AI models.</li>
+      <li>We do not send marketing texts.</li>
+    </ul>
+
+    <h2>Who helps us run the service</h2>
+    <p>A text message provider (Twilio, United States) delivers the messages. An AI provider (Mistral, France) processes message text to draft replies, under terms that it does not train on it. Hosting and the database are in Frankfurt, Germany. These providers act on our instructions only.</p>
+
+    <h2>How long we keep it</h2>
+    <p>While your account is active. You can ask for a copy of your data or have it deleted at any time by writing to <a href={`mailto:${A.email}`}>{A.email}</a>. A sign-up that was never finished is deleted after 30 days.</p>
+
+    <h2>Children and teenagers</h2>
+    <p>The service is not for children under 13. For athletes aged 13 to 17, a parent or guardian holds the account and can see, correct or delete what is stored.</p>
+
+    <h2>Who we are</h2>
+    <p>{A.company}{A.address ? `, ${A.address}` : ''}, United States. Contact: <a href={`mailto:${A.email}`}>{A.email}</a></p>
+
+    <p class="links"><a href="/en/athletes/">Back to Sqwod Assistant for student athletes</a> · <a href="/en/athletes/terms/">Terms</a></p>
+  </div>
+</Base>
+
+<style>
+  .ath{max-width:720px;margin:36px auto 64px}
+  .ath .kicker{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--g3);margin:0 0 10px}
+  .ath h1{margin:0 0 14px}
+  .ath h2{font-size:20px;margin:32px 0 8px}
+  .ath p,.ath li{line-height:1.65}
+  .ath ul{padding-left:20px;margin:0}
+  .ath li{margin:0 0 6px}
+  .ath a{color:var(--chalk);text-decoration:underline}
+  .ath .links{margin-top:36px;font-weight:700}
+</style>

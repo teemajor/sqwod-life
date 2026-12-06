@@ -1,0 +1,62 @@
+---
+// Sign-up page for Sqwod Assistant for student athletes (US only, English only).
+// US carriers read this page before approving the text number: it has to show what people
+// get, how they start, how they stop, and link to the privacy policy and the terms.
+import Base from '../../../layouts/Base.astro';
+import { ATHLETES as A } from '../../../config/athletes';
+export function getStaticPaths() {
+  return [{ params: { lang: 'en' } }];
+}
+const start = A.number ? `Text START to ${A.number}.` : 'The number to text goes live with the pilot in early 2027.';
+---
+<Base lang="en" title="Sqwod Assistant for student athletes | Sqwod" description="A recruiting assistant by text message for student athletes and their families: a one-page athlete profile, emails to college coaches, and reminders about dates and eligibility." active="" altPath="/de/" monolingual noindex>
+  <div class="ath">
+    <p class="kicker">Sqwod Assistant · for student athletes · United States</p>
+    <h1>Your recruiting assistant, by text.</h1>
+    <p class="lead">Sqwod Assistant helps student athletes and their families with college recruiting. It builds a one-page athlete profile from the links you already have, drafts emails to college coaches in your own words, and reminds you about dates and eligibility rules. It works by text message. There is no app.</p>
+
+    <h2>How to start</h2>
+    <p class="start">{start}</p>
+    <p>By texting START you agree to receive text messages from Sqwod Assistant at the number you text from. These are replies to your own messages, plus reminders you ask for, such as a recruiting date or a follow-up that is due.</p>
+
+    <h2>What to expect</h2>
+    <ul>
+      <li><strong>How many messages:</strong> it depends on how much you use it. Message frequency varies.</li>
+      <li><strong>Cost:</strong> message and data rates may apply.</li>
+      <li><strong>Stop:</strong> text STOP at any time. You get one confirmation and nothing after that.</li>
+      <li><strong>Help:</strong> text HELP, or write to <a href={`mailto:${A.email}`}>{A.email}</a>.</li>
+      <li>Carriers are not liable for delayed or undelivered messages.</li>
+    </ul>
+
+    <h2>What it does</h2>
+    <ul>
+      <li><strong>One-page athlete profile.</strong> Send your highlight video, your stats page and your profiles. You get one page a coach can read on a phone.</li>
+      <li><strong>Emails to coaches.</strong> Drafts for the schools you choose, in your own voice. You send them from your own email. The assistant never sends for you.</li>
+      <li><strong>Dates and rules.</strong> When a coach may reply for your sport, what to register and by when, and what your state's high school rules do not allow.</li>
+    </ul>
+
+    <h2>Under 18</h2>
+    <p>If the athlete is under 18, a parent or guardian starts the account and agrees to the terms. The athlete can then text from their own phone with the parent's permission. The service is not for children under 13.</p>
+
+    <h2>Not legal advice</h2>
+    <p>The assistant explains rules and dates and points to official sources. It does not give legal advice and does not decide anyone's eligibility.</p>
+
+    <p class="links"><a href="/en/athletes/privacy/">Privacy policy</a> · <a href="/en/athletes/terms/">Terms</a></p>
+    <p class="who">Sqwod Assistant for student athletes is a service of {A.company}{A.address ? `, ${A.address}` : ''}, United States. Contact: <a href={`mailto:${A.email}`}>{A.email}</a></p>
+  </div>
+</Base>
+
+<style>
+  .ath{max-width:720px;margin:36px auto 64px}
+  .ath .kicker{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--g3);margin:0 0 10px}
+  .ath h1{margin:0 0 14px}
+  .ath .lead{font-size:18px;line-height:1.6;margin:0 0 8px}
+  .ath h2{font-size:20px;margin:32px 0 8px}
+  .ath p,.ath li{line-height:1.65}
+  .ath ul{padding-left:20px;margin:0}
+  .ath li{margin:0 0 6px}
+  .ath .start{font-size:18px;font-weight:700}
+  .ath a{color:var(--chalk);text-decoration:underline}
+  .ath .links{margin-top:36px;font-weight:700}
+  .ath .who{font-size:14px;color:var(--g3);margin-top:8px}
+</style>
