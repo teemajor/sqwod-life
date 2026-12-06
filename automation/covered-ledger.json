@@ -1,89 +1,5 @@
 [
   {
-    "date": "2026-11-13",
-    "key": "aman launches performance wellness brand",
-    "tokens": [
-      "aman",
-      "launches",
-      "performance",
-      "brand"
-    ]
-  },
-  {
-    "date": "2026-11-13",
-    "key": "men join the pilates boom ons premium play pays off seed oil",
-    "tokens": [
-      "join",
-      "pilates",
-      "boom",
-      "premium",
-      "play",
-      "pays",
-      "seed",
-      "free",
-      "snacks"
-    ],
-    "deal": "$1b"
-  },
-  {
-    "date": "2026-11-13",
-    "key": "whoop launches inapp social network",
-    "tokens": [
-      "whoop",
-      "launches",
-      "social",
-      "network"
-    ],
-    "entities": [
-      "Whoop"
-    ]
-  },
-  {
-    "date": "2026-11-13",
-    "key": "hfa outlines threeyear strategic direction names greta wagne",
-    "tokens": [
-      "outlines",
-      "three",
-      "year",
-      "strategic",
-      "direction",
-      "names",
-      "greta",
-      "wagner",
-      "president"
-    ]
-  },
-  {
-    "date": "2026-11-13",
-    "key": "former barrys grns execs launch platform to help fitness stu",
-    "tokens": [
-      "former",
-      "barry",
-      "gruns",
-      "execs",
-      "launch",
-      "platform",
-      "help",
-      "studios",
-      "land",
-      "brand",
-      "deals"
-    ],
-    "entities": [
-      "Grüns"
-    ]
-  },
-  {
-    "date": "2026-11-13",
-    "key": "face recognition ein blick gengt",
-    "tokens": [
-      "face",
-      "recognition",
-      "blick",
-      "genugt"
-    ]
-  },
-  {
     "date": "2026-11-15",
     "key": "bodi takes insanity into the hyrox era",
     "tokens": [
@@ -1524,6 +1440,89 @@
       "member",
       "milestones",
       "celebrations"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "key": "cymbiotika raises 50m",
+    "tokens": [
+      "cymbiotika",
+      "raises"
+    ],
+    "deal": "$50m"
+  },
+  {
+    "date": "2026-12-06",
+    "key": "la gym member reports alleged hate crime  planet fitness res",
+    "tokens": [
+      "member",
+      "reports",
+      "alleged",
+      "hate",
+      "crime",
+      "planet",
+      "responds",
+      "canceling",
+      "membership",
+      "witness",
+      "recorded"
+    ],
+    "entities": [
+      "Planet Fitness"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "key": "britains proposed workplace health system opens up opportuni",
+    "tokens": [
+      "britain",
+      "proposed",
+      "workplace",
+      "health",
+      "system",
+      "opens",
+      "opportunities",
+      "operators"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "key": "elixinol wellness scraps 25m vitable acquisition after parti",
+    "tokens": [
+      "elixinol",
+      "scraps",
+      "vitable",
+      "acquisition",
+      "parties",
+      "fail",
+      "reach",
+      "agreement"
+    ],
+    "deal": "$2.5m"
+  },
+  {
+    "date": "2026-12-06",
+    "key": "foodmarble lands 89m to decode digestive health",
+    "tokens": [
+      "foodmarble",
+      "lands",
+      "decode",
+      "digestive",
+      "health"
+    ],
+    "deal": "$8.9m"
+  },
+  {
+    "date": "2026-12-06",
+    "key": "perkville adds referral campaign tracking for gyms and fitne",
+    "tokens": [
+      "perkville",
+      "adds",
+      "referral",
+      "campaign",
+      "tracking",
+      "gyms",
+      "studios"
     ]
   }
 ]
