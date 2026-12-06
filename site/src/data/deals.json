@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04",
+  "generatedAt": "2026-12-06",
   "fx": {
     "USD": 1,
     "EUR": 1.08,
@@ -18,6 +18,111 @@
   },
   "mergeDays": 60,
   "deals": [
+    {
+      "date": "2026-12-06",
+      "entity": "Cymbiotika",
+      "kind": "raise",
+      "amount": "$50M",
+      "amountUsd": 50000000,
+      "currency": "USD",
+      "approx": false,
+      "note": "Cymbiotika raised $50M in a Series A led by Cambridge Companies SPG.",
+      "url": "https://insider.fitt.co/daily-brief-12-03-2026/#item-2",
+      "source": "Fitt Insider",
+      "issue": "/en/daily/2026-12-06",
+      "region": "North America",
+      "category": "Nutrition & supplements",
+      "id": "cymbiotika-raise-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-06",
+          "url": "https://insider.fitt.co/daily-brief-12-03-2026/#item-2",
+          "issue": "/en/daily/2026-12-06"
+        }
+      ],
+      "country": "United States",
+      "investors": [
+        "Cambridge Companies SPG",
+        "Salter Family Office",
+        "Sami Spalter"
+      ],
+      "leads": [
+        "Cambridge Companies SPG"
+      ],
+      "noteDe": "Cymbiotika hat eine Series A über 50 Mio. USD aufgenommen, angeführt von Cambridge Companies SPG.",
+      "checked": "high",
+      "status": "pending",
+      "reason": "new · may be off-topic"
+    },
+    {
+      "date": "2026-12-06",
+      "entity": "FoodMarble",
+      "kind": "raise",
+      "amount": "$8.9M",
+      "amountUsd": 8900000,
+      "currency": "USD",
+      "approx": false,
+      "note": "FoodMarble raised $8.9M in a Series A to expand its gut-sensing platform.",
+      "url": "https://insider.fitt.co/foodmarble-lands-8-9m-to-decode-digestive-health/",
+      "source": "Fitt Insider",
+      "issue": "/en/daily/2026-12-06",
+      "region": "Europe",
+      "category": "Health & longevity",
+      "id": "foodmarble-raise-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-06",
+          "url": "https://insider.fitt.co/foodmarble-lands-8-9m-to-decode-digestive-health/",
+          "issue": "/en/daily/2026-12-06"
+        }
+      ],
+      "country": "Ireland",
+      "investors": [
+        "Kharis Capital",
+        "Bramble Investments",
+        "Pixel Perfect Ventures",
+        "SOSV",
+        "Delta Partners",
+        "Enterprise Ireland"
+      ],
+      "leads": [
+        "Kharis Capital",
+        "Bramble Investments"
+      ],
+      "noteDe": "FoodMarble hat eine Series A über 8,9 Mio. USD erhalten, um seine Darmgesundheitsplattform auszubauen.",
+      "checked": "high",
+      "status": "pending",
+      "reason": "new"
+    },
+    {
+      "date": "2026-12-06",
+      "entity": "Elixinol Wellness",
+      "kind": "acquisition",
+      "amount": "$2.5M",
+      "amountUsd": 2500000,
+      "currency": "USD",
+      "approx": false,
+      "note": "Elixinol Wellness scrapped its proposed $2.5M acquisition of Vitable after due diligence failed.",
+      "url": "https://www.businessnewsaustralia.com/articles/elixinol-wellness-scraps-25m-vitable-acquisition-after-parties-fail-to-reach-agreement.html",
+      "source": "Business News Australia",
+      "issue": "/en/daily/2026-12-06",
+      "region": "Asia-Pacific",
+      "category": "Nutrition & supplements",
+      "id": "elixinol-acquisition-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-06",
+          "url": "https://www.businessnewsaustralia.com/articles/elixinol-wellness-scraps-25m-vitable-acquisition-after-parties-fail-to-reach-agreement.html",
+          "issue": "/en/daily/2026-12-06"
+        }
+      ],
+      "country": "Australia",
+      "acquirer": "Elixinol Wellness",
+      "noteDe": "Elixinol Wellness hat die geplante Übernahme von Vitable für 2,5 Mio. AUD nach gescheiterter Due Diligence abgebrochen.",
+      "checked": "high",
+      "status": "pending",
+      "reason": "new"
+    },
     {
       "date": "2026-12-04",
       "entity": "NBA",
@@ -55,7 +160,7 @@
       "noteDe": "Die NBA startete eine Initiative mit einem Ziel von 10 Milliarden Euro für den Bau und die Modernisierung von Arenen in Europa.",
       "checked": "high",
       "status": "pending",
-      "reason": "new · may be off-topic"
+      "reason": "queue: pending"
     },
     {
       "date": "2026-12-03",

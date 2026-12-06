@@ -648,5 +648,81 @@
     "primarySource": false,
     "confidence": "high",
     "checkedAt": "2026-12-04"
+  },
+  "cymbiotika-raise-2026-12": {
+    "id": "cymbiotika-raise-2026-12",
+    "company": "Cymbiotika",
+    "dealCountry": "United States",
+    "category": "Nutrition & supplements",
+    "relevant": true,
+    "oneLineEn": "Cymbiotika raised $50M in a Series A led by Cambridge Companies SPG.",
+    "oneLineDe": "Cymbiotika hat eine Series A über 50 Mio. USD aufgenommen, angeführt von Cambridge Companies SPG.",
+    "amount": "$50M",
+    "amountIs": "round",
+    "investors": [
+      "Cambridge Companies SPG",
+      "Salter Family Office",
+      "Sami Spalter"
+    ],
+    "leadInvestors": [
+      "Cambridge Companies SPG"
+    ],
+    "acquirer": "",
+    "announcedOn": "2026-12-03",
+    "dealStatus": "done",
+    "url": "https://www.prnewswire.com/news-releases/cymbiotika-closes-50-million-series-a-to-accelerate-growth-expand-distribution-fuel-innovation-and-solidify-trust-302956221.html",
+    "primarySource": true,
+    "confidence": "high",
+    "checkedAt": "2026-12-06"
+  },
+  "foodmarble-raise-2026-12": {
+    "id": "foodmarble-raise-2026-12",
+    "company": "FoodMarble",
+    "dealCountry": "Ireland",
+    "category": "Health & longevity",
+    "relevant": true,
+    "oneLineEn": "FoodMarble raised $8.9M in a Series A to expand its gut-sensing platform.",
+    "oneLineDe": "FoodMarble hat eine Series A über 8,9 Mio. USD erhalten, um seine Darmgesundheitsplattform auszubauen.",
+    "amount": "$8.9M",
+    "amountIs": "round",
+    "investors": [
+      "Kharis Capital",
+      "Bramble Investments",
+      "Pixel Perfect Ventures",
+      "SOSV",
+      "Delta Partners",
+      "Enterprise Ireland"
+    ],
+    "leadInvestors": [
+      "Kharis Capital",
+      "Bramble Investments"
+    ],
+    "acquirer": "",
+    "announcedOn": "2026-12-01",
+    "dealStatus": "done",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-12-1-foodmarble-raises-89-million-to-scale-its-gut-sensing-platform-across-us-gastroenterology",
+    "primarySource": true,
+    "confidence": "high",
+    "checkedAt": "2026-12-06"
+  },
+  "elixinol-acquisition-2026-12": {
+    "id": "elixinol-acquisition-2026-12",
+    "company": "Elixinol Wellness",
+    "dealCountry": "Australia",
+    "category": "Nutrition & supplements",
+    "relevant": true,
+    "oneLineEn": "Elixinol Wellness scrapped its proposed $2.5M acquisition of Vitable after due diligence failed.",
+    "oneLineDe": "Elixinol Wellness hat die geplante Übernahme von Vitable für 2,5 Mio. AUD nach gescheiterter Due Diligence abgebrochen.",
+    "amount": "$2.5M",
+    "amountIs": "wrong",
+    "investors": [],
+    "leadInvestors": [],
+    "acquirer": "Elixinol Wellness",
+    "announcedOn": "2026-09-24",
+    "dealStatus": "planned",
+    "url": "https://www.businessnewsaustralia.com/articles/elixinol-wellness-scraps-25m-vitable-acquisition-after-parties-fail-to-reach-agreement.html",
+    "primarySource": false,
+    "confidence": "high",
+    "checkedAt": "2026-12-06"
   }
 }
