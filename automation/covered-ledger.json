@@ -1,86 +1,5 @@
 [
   {
-    "date": "2026-11-15",
-    "key": "bodi takes insanity into the hyrox era",
-    "tokens": [
-      "bodi",
-      "takes",
-      "insanity",
-      "hyrox"
-    ],
-    "entities": [
-      "Hyrox"
-    ]
-  },
-  {
-    "date": "2026-11-15",
-    "key": "fitness operators report ongoing growth as competition and a",
-    "tokens": [
-      "operators",
-      "ongoing",
-      "growth",
-      "competition",
-      "acquisition",
-      "costs",
-      "rise"
-    ]
-  },
-  {
-    "date": "2026-11-15",
-    "key": "youfit gyms launches 10 millionplus club reinvestment backed",
-    "tokens": [
-      "youfit",
-      "gyms",
-      "launches",
-      "million",
-      "plus",
-      "club",
-      "reinvestment",
-      "backed",
-      "skyline",
-      "investors"
-    ]
-  },
-  {
-    "date": "2026-11-15",
-    "key": "wellness strips reformat supplement routines",
-    "tokens": [
-      "strips",
-      "reformat",
-      "supplement",
-      "routines"
-    ]
-  },
-  {
-    "date": "2026-11-15",
-    "key": "levl strength introduces isokinetic home training",
-    "tokens": [
-      "levl",
-      "strength",
-      "introduces",
-      "isokinetic",
-      "home",
-      "training"
-    ]
-  },
-  {
-    "date": "2026-11-15",
-    "key": "peloton draws 68 billion demand for debut junkbond sale",
-    "tokens": [
-      "peloton",
-      "draws",
-      "billion",
-      "demand",
-      "debut",
-      "junk",
-      "bond",
-      "sale"
-    ],
-    "entities": [
-      "Peloton"
-    ]
-  },
-  {
     "date": "2026-11-16",
     "key": "the path from violence to selfacceptance",
     "tokens": [
@@ -1523,6 +1442,91 @@
       "tracking",
       "gyms",
       "studios"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "key": "how much running do you actually do at runningman",
+    "tokens": [
+      "much",
+      "running",
+      "actually",
+      "runningman"
+    ],
+    "entities": [
+      "Runningman"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "key": "education ministry launches exam prep karo portal free jee n",
+    "tokens": [
+      "education",
+      "ministry",
+      "launches",
+      "exam",
+      "prep",
+      "karo",
+      "portal",
+      "free",
+      "neet",
+      "coaching",
+      "mock",
+      "tests",
+      "doubt",
+      "support"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "key": "strava moves closer to the public markets",
+    "tokens": [
+      "strava",
+      "moves",
+      "closer",
+      "public",
+      "markets"
+    ],
+    "entities": [
+      "Strava"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "key": "jaybird brings mindful heated workout to nyc in first move o",
+    "tokens": [
+      "jaybird",
+      "brings",
+      "mindful",
+      "heated",
+      "workout",
+      "first",
+      "move",
+      "canada"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "key": "hershey to buy built brands for 28 billion to expand protein",
+    "tokens": [
+      "hershey",
+      "built",
+      "brands",
+      "billion",
+      "expand",
+      "protein",
+      "offerings"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "key": "equinox enters la",
+    "tokens": [
+      "equinox",
+      "enters"
+    ],
+    "entities": [
+      "Equinox"
     ]
   }
 ]
