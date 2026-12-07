@@ -1,7 +1,7 @@
 {
   "id": "deal-tavo-raise-2026-12",
   "kind": "deal",
-  "status": "pending",
+  "status": "revise",
   "title": "Tavo: raise €160,000",
   "dealId": "tavo-raise-2026-12",
   "createdAt": "2026-12-03",
@@ -9,5 +9,11 @@
     "web check is only medium confidence",
     "no investor named (the tracker links each deal to its backers)"
   ],
-  "checked": "medium"
+  "checked": "medium",
+  "notes": [
+    {
+      "at": "2026-12-07T08:25:11.007Z",
+      "text": "web check, improve, publish"
+    }
+  ]
 }
