@@ -1,7 +1,7 @@
 {
   "id": "deal-elixinol-acquisition-2026-12",
   "kind": "deal",
-  "status": "pending",
+  "status": "rejected",
   "title": "Elixinol Wellness: acquisition $2.5M",
   "dealId": "elixinol-acquisition-2026-12",
   "createdAt": "2026-12-06",
@@ -10,5 +10,6 @@
     "old news: first announced 2026-09-24",
     "not a completed deal (planned)"
   ],
-  "checked": "high"
+  "checked": "high",
+  "decidedAt": "2026-12-07T08:25:58.901Z"
 }
