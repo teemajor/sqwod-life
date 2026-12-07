@@ -15,7 +15,7 @@
   "preferredDate": "2026-11-27",
   "pillar": "gear",
   "lang": "en",
-  "status": "approved",
+  "status": "published",
   "paid": false,
   "submittedAt": "2026-11-25",
   "source": "email to pr@sqwod.life (entered by hand, 26 Nov 2026)",
@@ -31,5 +31,6 @@
     "score": 82,
     "reasons": "Clearly relevant to fitness/wellness as a health-tracking wearable with verifiable product specs, pricing, and availability details. Claims about solar charging, battery life, and sensor capabilities are specific and hedged appropriately, with no unsubstantiated medical claims."
   },
-  "decidedAt": "2026-12-07T08:26:14.505Z"
+  "decidedAt": "2026-12-07T08:26:14.505Z",
+  "slug": "chargerless-chargerless-to-ship-ray-"
 }
