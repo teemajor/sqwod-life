@@ -1,10 +1,11 @@
 {
   "id": "deal-strava-valuation-2026-12",
   "kind": "deal",
-  "status": "pending",
+  "status": "approved",
   "title": "Strava: valuation $3.2B",
   "dealId": "strava-valuation-2026-12",
   "createdAt": "2026-12-07",
   "flags": [],
-  "checked": "high"
+  "checked": "high",
+  "decidedAt": "2026-12-07T08:27:21.618Z"
 }
