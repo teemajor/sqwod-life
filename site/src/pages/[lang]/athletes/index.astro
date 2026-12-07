@@ -1,62 +1,120 @@
 ---
 // Sign-up page for Sqwod Assistant for student athletes (US only, English only).
-// US carriers read this page before approving the text number: it has to show what people
-// get, how they start, how they stop, and link to the privacy policy and the terms.
+// Written for the parent first: what they get, how it works, who is behind it.
+// US carriers also read this page before approving the text number, so "The fine print"
+// must keep showing how people start, how they stop, message frequency, rates, help,
+// and the links to the privacy policy and the terms.
 import Base from '../../../layouts/Base.astro';
 import { ATHLETES as A } from '../../../config/athletes';
 export function getStaticPaths() {
   return [{ params: { lang: 'en' } }];
 }
-const start = A.number ? `Text START to ${A.number}.` : 'The number to text goes live with the pilot in early 2027.';
+const live = Boolean(A.number);
+const cta = live
+  ? `sms:${A.number}?&body=START`
+  : `mailto:${A.email}?subject=${encodeURIComponent('Free athlete page')}`;
+const ctaNote = live
+  ? `Or text START to ${A.number}.`
+  : 'The text number goes live with the pilot in early 2027. Until then the button opens an email to us, and we build the page by hand.';
+const start = live ? `Text START to ${A.number}.` : 'The number to text goes live with the pilot in early 2027.';
 ---
-<Base lang="en" title="Sqwod Assistant for student athletes | Sqwod" description="A recruiting assistant by text message for student athletes and their families: a one-page athlete profile, emails to college coaches, and reminders about dates and eligibility." active="" altPath="/de/" monolingual noindex>
-  <div class="ath">
-    <p class="kicker">Sqwod Assistant · for student athletes · United States</p>
-    <h1>Your recruiting assistant, by text.</h1>
-    <p class="lead">Sqwod Assistant helps student athletes and their families with college recruiting. It builds a one-page athlete profile from the links you already have, drafts emails to college coaches in your own words, and reminds you about dates and eligibility rules. It works by text message. There is no app.</p>
+<Base lang="en" title="Get your athlete in front of college coaches | Sqwod Assistant" description="A recruiting assistant by text message for families of high school athletes: a free one-page athlete profile, emails to college coaches in your athlete's own words, and the dates and rules that matter." active="" altPath="/de/" monolingual noindex bare>
+  <header class="ath-top">
+    <span class="ath-mark">Sqwod Assistant</span>
+    <span class="ath-tag">for student athletes</span>
+  </header>
 
-    <h2>How to start</h2>
-    <p class="start">{start}</p>
-    <p>By texting START you agree to receive text messages from Sqwod Assistant at the number you text from. These are replies to your own messages, plus reminders you ask for, such as a recruiting date or a follow-up that is due.</p>
+  <main class="ath">
+    <section class="hero">
+      <p class="kicker">For parents of high school athletes · United States</p>
+      <h1>Get your athlete in front of college coaches. By text.</h1>
+      <p class="lead">Send us the links you already have: the highlight video, the stats page, the profiles. You get back one page a college coach can read on a phone, and a first email to that coach in your athlete's own words. There is no app to learn.</p>
+      <a class="btn" href={cta}>Get the free athlete page</a>
+      <p class="note">{ctaNote}</p>
+    </section>
 
-    <h2>What to expect</h2>
-    <ul>
-      <li><strong>How many messages:</strong> it depends on how much you use it. Message frequency varies.</li>
-      <li><strong>Cost:</strong> message and data rates may apply.</li>
-      <li><strong>Stop:</strong> text STOP at any time. You get one confirmation and nothing after that.</li>
-      <li><strong>Help:</strong> text HELP, or write to <a href={`mailto:${A.email}`}>{A.email}</a>.</li>
-      <li>Carriers are not liable for delayed or undelivered messages.</li>
-    </ul>
+    <section>
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><strong>You send the links.</strong> Film, stats, grades, the schools your athlete dreams about.</li>
+        <li><strong>We build the page.</strong> One clean page with everything a coach looks for first. The first one is free.</li>
+        <li><strong>Your athlete writes to coaches.</strong> We draft each email. Your athlete sends it from their own address. We never send for them.</li>
+        <li><strong>You stay on the right side of the rules.</strong> When a coach is allowed to reply, what to register and by when, and what Texas high school rules do not allow.</li>
+      </ol>
+    </section>
 
-    <h2>What it does</h2>
-    <ul>
-      <li><strong>One-page athlete profile.</strong> Send your highlight video, your stats page and your profiles. You get one page a coach can read on a phone.</li>
-      <li><strong>Emails to coaches.</strong> Drafts for the schools you choose, in your own voice. You send them from your own email. The assistant never sends for you.</li>
-      <li><strong>Dates and rules.</strong> When a coach may reply for your sport, what to register and by when, and what your state's high school rules do not allow.</li>
-    </ul>
+    <section class="story">
+      <h2>Why this exists</h2>
+      <p>I grew up in Pearland, played four sports, and had no idea how recruiting worked. Neither did my parents. I got to college football because one coach picked up the phone for me. Most athletes never get that call, so I built the thing that makes it for them.</p>
+      <p class="by">Tee Major, founder. Pearland High School, then football at Bryant University.</p>
+    </section>
 
-    <h2>Under 18</h2>
-    <p>If the athlete is under 18, a parent or guardian starts the account and agrees to the terms. The athlete can then text from their own phone with the parent's permission. The service is not for children under 13.</p>
+    <section>
+      <h2>What parents ask first</h2>
+      <dl class="faq">
+        <dt>Who is in charge of the account?</dt>
+        <dd>You are. If your athlete is under 18, a parent or guardian starts the account and agrees to the terms. Your athlete can then text from their own phone with your permission.</dd>
+        <dt>Do you contact coaches for us?</dt>
+        <dd>No. Coaches want to hear from the athlete. We prepare the page and the words. Your athlete presses send.</dd>
+        <dt>Can this put eligibility at risk?</dt>
+        <dd>It is built to do the opposite. The assistant explains the rules and dates and points to the official source each time. It does not give legal advice and does not decide anyone's eligibility.</dd>
+        <dt>Do you promise a scholarship?</dt>
+        <dd>No, and nobody honestly can. We make sure the right coaches can see your athlete, clearly and on time.</dd>
+      </dl>
+      <a class="btn" href={cta}>Get the free athlete page</a>
+    </section>
 
-    <h2>Not legal advice</h2>
-    <p>The assistant explains rules and dates and points to official sources. It does not give legal advice and does not decide anyone's eligibility.</p>
+    <section class="fine">
+      <h2>The fine print</h2>
+      <p><strong>How to start.</strong> {start} By texting START you agree to receive text messages from Sqwod Assistant at the number you text from. These are replies to your own messages, plus reminders you ask for, such as a recruiting date or a follow-up that is due.</p>
+      <ul>
+        <li><strong>How many messages:</strong> it depends on how much you use it. Message frequency varies.</li>
+        <li><strong>Cost of texting:</strong> message and data rates may apply.</li>
+        <li><strong>Stop:</strong> text STOP at any time. You get one confirmation and nothing after that.</li>
+        <li><strong>Help:</strong> text HELP, or write to <a href={`mailto:${A.email}`}>{A.email}</a>.</li>
+        <li>Carriers are not liable for delayed or undelivered messages.</li>
+        <li><strong>Age:</strong> under 18, a parent or guardian starts the account. The service is not for children under 13.</li>
+        <li><strong>Not legal advice:</strong> the assistant explains rules and dates and points to official sources.</li>
+      </ul>
+      <p class="links"><a href="/en/athletes/privacy/">Privacy policy</a> · <a href="/en/athletes/terms/">Terms</a></p>
+    </section>
+  </main>
 
-    <p class="links"><a href="/en/athletes/privacy/">Privacy policy</a> · <a href="/en/athletes/terms/">Terms</a></p>
-    <p class="who">Sqwod Assistant for student athletes is a service of {A.company}{A.address ? `, ${A.address}` : ''}, United States. Contact: <a href={`mailto:${A.email}`}>{A.email}</a></p>
-  </div>
+  <footer class="ath-foot">
+    <p>Sqwod Assistant for student athletes is a service of {A.company}{A.address ? `, ${A.address}` : ''}, United States. Contact: <a href={`mailto:${A.email}`}>{A.email}</a></p>
+    <p><a href="/en/athletes/privacy/">Privacy policy</a> · <a href="/en/athletes/terms/">Terms</a></p>
+  </footer>
 </Base>
 
 <style>
-  .ath{max-width:720px;margin:36px auto 64px}
-  .ath .kicker{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--g3);margin:0 0 10px}
-  .ath h1{margin:0 0 14px}
-  .ath .lead{font-size:18px;line-height:1.6;margin:0 0 8px}
-  .ath h2{font-size:20px;margin:32px 0 8px}
-  .ath p,.ath li{line-height:1.65}
-  .ath ul{padding-left:20px;margin:0}
-  .ath li{margin:0 0 6px}
-  .ath .start{font-size:18px;font-weight:700}
-  .ath a{color:var(--chalk);text-decoration:underline}
-  .ath .links{margin-top:36px;font-weight:700}
-  .ath .who{font-size:14px;color:var(--g3);margin-top:8px}
+  .ath-top{max-width:720px;margin:0 auto;padding:20px 20px 0;display:flex;gap:10px;align-items:baseline}
+  .ath-mark{font-weight:800;letter-spacing:-.01em;font-size:17px}
+  .ath-tag{font-size:13px;color:var(--g3)}
+  .ath{max-width:720px;margin:0 auto;padding:0 20px 48px}
+  .ath section{margin-top:44px}
+  .ath .hero{margin-top:36px}
+  .ath .kicker{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--g3);margin:0 0 12px}
+  .ath h1{margin:0 0 16px;font-size:clamp(32px,7vw,48px);line-height:1.08;letter-spacing:-.02em}
+  .ath .lead{font-size:18px;line-height:1.6;margin:0 0 22px}
+  .ath h2{font-size:22px;margin:0 0 12px}
+  .ath p,.ath li,.ath dd{line-height:1.65}
+  .ath .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:17px;padding:15px 22px;border-radius:10px;text-decoration:none;min-height:48px}
+  .ath .btn:hover{filter:brightness(1.08)}
+  .ath .note{font-size:14px;color:var(--g3);margin:12px 0 0}
+  .ath .steps{padding-left:22px;margin:0}
+  .ath .steps li{margin:0 0 12px}
+  .ath .story{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .ath .story p{font-size:17px;margin:0}
+  .ath .story .by{font-size:14px;color:var(--g3);margin-top:12px}
+  .ath .faq{margin:0 0 24px}
+  .ath .faq dt{font-weight:800;margin-top:16px}
+  .ath .faq dd{margin:4px 0 0}
+  .ath .fine{border-top:1px solid var(--line);padding-top:28px;font-size:14px;color:var(--g2)}
+  .ath .fine h2{font-size:15px;text-transform:uppercase;letter-spacing:.1em;color:var(--g3)}
+  .ath .fine ul{padding-left:18px;margin:10px 0 0}
+  .ath .fine li{margin:0 0 4px}
+  .ath .fine a,.ath-foot a{color:inherit;text-decoration:underline}
+  .ath .links{margin-top:16px;font-weight:700}
+  .ath-foot{max-width:720px;margin:0 auto;padding:24px 20px 56px;border-top:1px solid var(--line);font-size:13px;color:var(--g3)}
+  .ath-foot p{margin:0 0 6px;line-height:1.6}
 </style>
