@@ -52,8 +52,8 @@
       ],
       "noteDe": "Strava erreicht eine Bewertung von 3,2 Mrd. USD durch einen mitarbeiterexklusiven Secondary-Verkauf vor einem möglichen Börsengang.",
       "checked": "high",
-      "status": "pending",
-      "reason": "new"
+      "status": "approved",
+      "reason": "queue: approved"
     },
     {
       "date": "2026-12-07",
@@ -81,8 +81,8 @@
       "acquirer": "Equinox",
       "noteDe": "Equinox hat HEIMAT Los Angeles übernommen und das Studio als Equinox La Brea neu eröffnet.",
       "checked": "high",
-      "status": "pending",
-      "reason": "new"
+      "status": "approved",
+      "reason": "queue: approved"
     },
     {
       "date": "2026-12-06",
@@ -92,8 +92,8 @@
       "amountUsd": 50000000,
       "currency": "USD",
       "approx": false,
-      "note": "Cymbiotika raised $50M in a Series A led by Cambridge Companies SPG.",
-      "url": "https://insider.fitt.co/daily-brief-12-03-2026/#item-2",
+      "note": "Wellness supplement brand Cymbiotika raised $50M in a Series A led by Cambridge Companies SPG.",
+      "url": "https://www.prnewswire.com/news-releases/cymbiotika-closes-50-million-series-a-to-accelerate-growth-expand-distribution-fuel-innovation-and-solidify-trust-302956221.html",
       "source": "Fitt Insider",
       "issue": "/en/daily/2026-12-06",
       "region": "North America",
@@ -115,7 +115,7 @@
       "leads": [
         "Cambridge Companies SPG"
       ],
-      "noteDe": "Cymbiotika hat eine Series A über 50 Mio. USD aufgenommen, angeführt von Cambridge Companies SPG.",
+      "noteDe": "Wellness-Supplement-Marke Cymbiotika sammelte 50 Mio. USD in einer Series A unter Führung von Cambridge Companies SPG ein.",
       "checked": "high",
       "status": "pending",
       "reason": "queue: pending"
@@ -157,8 +157,8 @@
       ],
       "noteDe": "FoodMarble hat eine Series A über 8,9 Mio. USD erhalten, um seine Darmgesundheitsplattform auszubauen.",
       "checked": "high",
-      "status": "pending",
-      "reason": "queue: pending"
+      "status": "approved",
+      "reason": "queue: approved"
     },
     {
       "date": "2026-12-06",
@@ -187,7 +187,7 @@
       "noteDe": "Elixinol Wellness hat die geplante Übernahme von Vitable für 2,5 Mio. AUD nach gescheiterter Due Diligence abgebrochen.",
       "checked": "high",
       "status": "pending",
-      "reason": "queue: pending"
+      "reason": "queue: discarded"
     },
     {
       "date": "2026-12-04",
@@ -226,18 +226,18 @@
       "noteDe": "Die NBA startete eine Initiative mit einem Ziel von 10 Milliarden Euro für den Bau und die Modernisierung von Arenen in Europa.",
       "checked": "high",
       "status": "pending",
-      "reason": "queue: pending"
+      "reason": "queue: discarded"
     },
     {
       "date": "2026-12-03",
       "entity": "Tavo",
       "kind": "raise",
-      "amount": "€160,000",
+      "amount": "more than €160,000",
       "amountUsd": 172800,
       "currency": "EUR",
       "approx": false,
       "note": "Irish supplement and beverage brand Tavo raises over €160,000 for European expansion.",
-      "url": "https://app.dealroom.co/news/note/irish-wellness-brand-tavo-raises-160k-plans-european-push",
+      "url": "https://www.marketminute.com/article/marketersmedia-2026-12-2-tavo-announces-european-expansion-after-reaching-10000-customers-and-securing-160k-in-funding",
       "source": "Dealroom",
       "issue": "/en/daily/2026-12-03",
       "region": "Europe",
@@ -251,7 +251,7 @@
         }
       ],
       "country": "Ireland",
-      "noteDe": "Das irische Supplement- und Getränkelabel Tavo sammelt mehr als 160.000 Euro für die Europa-Expansion ein.",
+      "noteDe": "Irische Supplement- und Getränkemarke Tavo sammelt über 160.000 € für die europäische Expansion ein.",
       "checked": "medium",
       "status": "pending",
       "reason": "queue: pending"
@@ -282,8 +282,8 @@
       "acquirer": "Vesta Software Group",
       "noteDe": "Die Vesta Software Group übernimmt den Amsterdamer Fitnesssoftware-Anbieter Virtuagym.",
       "checked": "high",
-      "status": "pending",
-      "reason": "queue: pending"
+      "status": "approved",
+      "reason": "queue: approved"
     },
     {
       "date": "2026-12-02",
@@ -311,8 +311,8 @@
       "acquirer": "Genesis Health Clubs",
       "noteDe": "Genesis Health Clubs kaufte fünf MVP-Sports-Clubs-Standorte in Michigan und betreibt nun 90 Clubs.",
       "checked": "high",
-      "status": "pending",
-      "reason": "queue: pending"
+      "status": "approved",
+      "reason": "queue: approved"
     },
     {
       "date": "2026-12-02",
@@ -340,8 +340,8 @@
       "acquirer": "WHOOP",
       "noteDe": "WHOOP übernahm Motra, ein kanadisches KI-Startup für Krafttraining, das früher Train Fitness hieß.",
       "checked": "high",
-      "status": "pending",
-      "reason": "queue: pending"
+      "status": "approved",
+      "reason": "queue: approved"
     },
     {
       "date": "2026-12-01",
@@ -374,8 +374,8 @@
       ],
       "noteDe": "NRG Gyms hat £10 Mio. von Puma Growth Partners erhalten, um von 14 auf mehr als 30 Standorte zu wachsen.",
       "checked": "high",
-      "status": "pending",
-      "reason": "queue: pending"
+      "status": "approved",
+      "reason": "queue: approved"
     },
     {
       "date": "2026-11-27",
@@ -407,8 +407,8 @@
       "leads": [],
       "noteDe": "MUTO Longevity erhielt Angel-Investment von Fußballer Ben Davies und Medienmanager Shaun Gregory.",
       "checked": "high",
-      "status": "pending",
-      "reason": "queue: pending"
+      "status": "approved",
+      "reason": "queue: approved"
     },
     {
       "date": "2026-11-27",
@@ -441,13 +441,13 @@
       ],
       "noteDe": "The Carry erhielt strategisches Investment von Deep Blue Ventures zur Skalierung seiner Gewichtsweste für Frauen.",
       "checked": "high",
-      "status": "pending",
-      "reason": "queue: pending"
+      "status": "approved",
+      "reason": "queue: approved"
     },
     {
       "date": "2026-11-24",
       "entity": "Therme Manchester",
-      "kind": "valuation",
+      "kind": "raise",
       "amount": "£500m",
       "amountUsd": 635000000,
       "currency": "GBP",
@@ -466,6 +466,7 @@
           "issue": "/en/daily/2026-11-24"
         }
       ],
+      "noteDe": "präsentierte aktualisierte Pläne für sein £500-Mio.-Wellness-Resort auf dem 28-Acre-TraffordCity-Gelände, während der Bau voranschreitet",
       "status": "pending",
       "reason": "queue: pending"
     },
@@ -478,7 +479,7 @@
       "currency": null,
       "approx": false,
       "note": "sold seven Florida Planet Fitness clubs totalling nearly 134,000 square feet to Gulf Coast Fitness Management",
-      "url": "https://clubsolutionsmagazine.com/2026/11/ohana-growth-partners-sells-its-florida-portfolio/",
+      "url": "https://i95business.com/releases/8329",
       "source": "Club Solutions",
       "issue": "/en/daily/2026-11-24",
       "region": "Other",
@@ -491,6 +492,7 @@
           "issue": "/en/daily/2026-11-24"
         }
       ],
+      "noteDe": "verkaufte sieben Planet-Fitness-Clubs in Florida mit insgesamt fast 134.000 Quadratfuß an Gulf Coast Fitness Management",
       "status": "pending",
       "reason": "queue: pending"
     },
