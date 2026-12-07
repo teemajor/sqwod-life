@@ -1,0 +1,23 @@
+{
+  "id": "evidence-electrolytes-hydration-evidence-coach-playbook",
+  "kind": "evidence",
+  "status": "pending",
+  "slug": "electrolytes-hydration-evidence-coach-playbook",
+  "title": "Electrolytes and Hydration: What the Evidence Supports and What It Does Not",
+  "titleDe": "Elektrolyte und Trinken: Was die Evidenz stützt und was nicht",
+  "createdAt": "2026-12-07",
+  "sourceCount": 16,
+  "idCoverage": "15 of 16 sources with PMID (the 16th is the ClinicalTrials.gov registry search)",
+  "warnings": [
+    "Sodium-and-performance evidence is graded weak and conflicting: one positive RCT in 26 triathletes (Del Coso 2016) against one null trial in 413 Ironman athletes (Hew-Butler 2006). No trial tests electrolytes in ordinary gym sessions; the article says so.",
+    "The hyponatraemia section (graded strong for 'overdrinking is the main driver') rests on two observational race studies (Almond 2005, Hoffman & Stuempfle 2015) plus the Ironman trial. Both race studies sampled only part of the field (488 of 766 enrolled; about half of finishers).",
+    "Cramps: graded weak for the electrolyte theory on a single cohort (Schwellnus 2011, 210 triathletes, blood values only). One small lab study (Lau 2019, n=10, PMID 30899546) found an electrolyte drink lowered cramp susceptibility after dehydration; I left it out for space. Add it if you want the counter-evidence shown.",
+    "The sweat-loss figures (Barnes 2019) come from the Gatorade Sports Science Institute; the article states this. The '51.7 mmol/h is roughly 1.2 g sodium' and '113 mmol is about 2.6 g' conversions in the body text are mine (mmol x 23 mg), not numbers printed in the abstracts.",
+    "'Sodium replacement is only likely needed with sweat sodium above the 75th centile plus fluid replacement above 80% of losses' is one author's narrative review (McCubbin 2021), not an outcome trial. Graded weak.",
+    "The 2015 international hyponatraemia consensus statement (Hew-Butler, PMID 26102445) is not cited because PubMed carries no abstract and I could not check its wording; consider adding it after reading the full text.",
+    "The blood pressure point (Filippini 2021) is general-population trial data, not athletes. The article avoids naming products or sodium amounts per sachet because I had no citable source for them.",
+    "All numbers were taken from PubMed abstracts, not full texts. Savoie 2015: the 'trained people lose less' finding was p = 0.06, so the article says 'tended to'.",
+    "Trial count (10) comes from a broad ClinicalTrials.gov search verified against the registry API today; three hits are off-topic (stated in the article) and NCT07570238 is listed as not yet recruiting although its registered completion date (August 2026) has passed, so that record may be stale.",
+    "topic is set to 'supplements' and hero.kind to 'bars'; slug uses 'electrolytes-hydration'. Change if you prefer 'nutrition-metabolism'."
+  ]
+}
