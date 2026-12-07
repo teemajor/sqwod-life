@@ -1,10 +1,11 @@
 {
   "id": "deal-foodmarble-raise-2026-12",
   "kind": "deal",
-  "status": "pending",
+  "status": "approved",
   "title": "FoodMarble: raise $8.9M",
   "dealId": "foodmarble-raise-2026-12",
   "createdAt": "2026-12-06",
   "flags": [],
-  "checked": "high"
+  "checked": "high",
+  "decidedAt": "2026-12-07T08:26:49.660Z"
 }
