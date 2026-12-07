@@ -7,7 +7,7 @@
   "description": "The UK fitness industry hit 3,720 clubs by 2022 forecast while revenue remained 35% below its 2019 peak, exposing a structural gap between venue count and commercial recovery that every operator needs to plan around. If you are building, pricing, or investing right now, the floor and ceiling of this market are further apart than the headline numbers suggest. A living Sqwod Intelligence report.",
   "studyId": "39583",
   "study": "fitness industry in the united kingdom uk statista dossier",
-  "status": "pending",
+  "status": "revise",
   "createdAt": "2026-12-04",
   "wordsEn": 3324,
   "wordsDe": 4638,
@@ -29,5 +29,11 @@
   "approve": "https://sqwod-pr-intake.sqwodlife.workers.dev/intel?id=flagship-uk-fitness-in-2024-3-720-clubs-one-fractured-recovery&action=approve&exp=1798934400&sig=7306c8874819e9d539d2a1fc222904a42248c138e338e02c4eeeb5da3e700a7e",
   "reject": "https://sqwod-pr-intake.sqwodlife.workers.dev/intel?id=flagship-uk-fitness-in-2024-3-720-clubs-one-fractured-recovery&action=reject&exp=1798934400&sig=f6227032c2913be72be1508785b2abc0e599ce83781b49da4fa5951f2e1d63e7",
   "label": "UK Fitness in 2024: 3,720 Clubs, One Fractured Recovery",
-  "report": "UK Fitness in 2024: 3,720 Clubs, One Fractured Recovery"
+  "report": "UK Fitness in 2024: 3,720 Clubs, One Fractured Recovery",
+  "notes": [
+    {
+      "at": "2026-12-07T08:21:10.478Z",
+      "text": "fix it, find sources or dont publish"
+    }
+  ]
 }
