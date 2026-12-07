@@ -1,12 +1,18 @@
 {
   "id": "deal-cymbiotika-raise-2026-12",
   "kind": "deal",
-  "status": "pending",
+  "status": "revise",
   "title": "Cymbiotika: raise $50M",
   "dealId": "cymbiotika-raise-2026-12",
   "createdAt": "2026-12-06",
   "flags": [
     "may be off-topic"
   ],
-  "checked": "high"
+  "checked": "high",
+  "notes": [
+    {
+      "at": "2026-12-07T08:25:46.449Z",
+      "text": "tie into health, wellness, fitness, or remove"
+    }
+  ]
 }
