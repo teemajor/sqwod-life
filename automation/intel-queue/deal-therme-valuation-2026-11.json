@@ -1,7 +1,7 @@
 {
   "id": "deal-therme-valuation-2026-11",
   "kind": "deal",
-  "status": "pending",
+  "status": "revise",
   "title": "Therme Manchester: valuation £500m",
   "dealId": "therme-valuation-2026-11",
   "createdAt": "2026-11-24",
@@ -9,5 +9,11 @@
     "not web-checked",
     "no country found (every deal on the tracker shows a flag)"
   ],
-  "checked": ""
+  "checked": "",
+  "notes": [
+    {
+      "at": "2026-12-07T08:24:57.559Z",
+      "text": "web check, improve, publish"
+    }
+  ]
 }
