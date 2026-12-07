@@ -1,7 +1,7 @@
 {
   "id": "deal-ohana-acquisition-2026-11",
   "kind": "deal",
-  "status": "pending",
+  "status": "revise",
   "title": "Ohana Growth Partners: acquisition",
   "dealId": "ohana-acquisition-2026-11",
   "createdAt": "2026-11-24",
@@ -10,5 +10,11 @@
     "no country found (every deal on the tracker shows a flag)",
     "buyer not named"
   ],
-  "checked": ""
+  "checked": "",
+  "notes": [
+    {
+      "at": "2026-12-07T08:24:40.507Z",
+      "text": "web check and improve and publish"
+    }
+  ]
 }
