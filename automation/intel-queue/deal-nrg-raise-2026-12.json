@@ -1,10 +1,11 @@
 {
   "id": "deal-nrg-raise-2026-12",
   "kind": "deal",
-  "status": "pending",
+  "status": "approved",
   "title": "NRG Gyms: raise £10m",
   "dealId": "nrg-raise-2026-12",
   "createdAt": "2026-12-01",
   "flags": [],
-  "checked": "high"
+  "checked": "high",
+  "decidedAt": "2026-12-07T08:27:13.339Z"
 }
