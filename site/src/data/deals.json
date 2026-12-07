@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-07",
   "fx": {
     "USD": 1,
     "EUR": 1.08,
@@ -18,6 +18,72 @@
   },
   "mergeDays": 60,
   "deals": [
+    {
+      "date": "2026-12-07",
+      "entity": "Strava",
+      "kind": "valuation",
+      "amount": "$3.2B",
+      "amountUsd": 3200000000,
+      "currency": "USD",
+      "approx": false,
+      "note": "Strava reaches $3.2B valuation via employee-only secondary sale ahead of potential IPO.",
+      "url": "https://insider.fitt.co/daily-brief-12-03-2026/#item-1",
+      "source": "Fitt Insider",
+      "issue": "/en/daily/2026-12-07",
+      "region": "North America",
+      "category": "Software & AI",
+      "id": "strava-valuation-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-07",
+          "url": "https://insider.fitt.co/daily-brief-12-03-2026/#item-1",
+          "issue": "/en/daily/2026-12-07"
+        }
+      ],
+      "country": "United States",
+      "investors": [
+        "Durable Capital Partners",
+        "Sequoia Capital",
+        "TCV"
+      ],
+      "leads": [
+        "Durable Capital Partners",
+        "Sequoia Capital"
+      ],
+      "noteDe": "Strava erreicht eine Bewertung von 3,2 Mrd. USD durch einen mitarbeiterexklusiven Secondary-Verkauf vor einem möglichen Börsengang.",
+      "checked": "high",
+      "status": "pending",
+      "reason": "new"
+    },
+    {
+      "date": "2026-12-07",
+      "entity": "HEIMAT",
+      "kind": "acquisition",
+      "amount": "",
+      "amountUsd": null,
+      "currency": null,
+      "approx": false,
+      "note": "Equinox acquired HEIMAT Los Angeles and rebranded it as Equinox La Brea.",
+      "url": "https://insider.fitt.co/equinox-acquires-heimat-expands-in-la/",
+      "source": "Fitt Insider",
+      "issue": "/en/daily/2026-12-07",
+      "region": "North America",
+      "category": "Gyms & studios",
+      "id": "equinox-acquisition-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-07",
+          "url": "https://insider.fitt.co/equinox-acquires-heimat-expands-in-la/",
+          "issue": "/en/daily/2026-12-07"
+        }
+      ],
+      "country": "United States",
+      "acquirer": "Equinox",
+      "noteDe": "Equinox hat HEIMAT Los Angeles übernommen und das Studio als Equinox La Brea neu eröffnet.",
+      "checked": "high",
+      "status": "pending",
+      "reason": "new"
+    },
     {
       "date": "2026-12-06",
       "entity": "Cymbiotika",
@@ -52,7 +118,7 @@
       "noteDe": "Cymbiotika hat eine Series A über 50 Mio. USD aufgenommen, angeführt von Cambridge Companies SPG.",
       "checked": "high",
       "status": "pending",
-      "reason": "new · may be off-topic"
+      "reason": "queue: pending"
     },
     {
       "date": "2026-12-06",
@@ -92,7 +158,7 @@
       "noteDe": "FoodMarble hat eine Series A über 8,9 Mio. USD erhalten, um seine Darmgesundheitsplattform auszubauen.",
       "checked": "high",
       "status": "pending",
-      "reason": "new"
+      "reason": "queue: pending"
     },
     {
       "date": "2026-12-06",
@@ -121,7 +187,7 @@
       "noteDe": "Elixinol Wellness hat die geplante Übernahme von Vitable für 2,5 Mio. AUD nach gescheiterter Due Diligence abgebrochen.",
       "checked": "high",
       "status": "pending",
-      "reason": "new"
+      "reason": "queue: pending"
     },
     {
       "date": "2026-12-04",

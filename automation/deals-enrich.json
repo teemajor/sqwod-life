@@ -724,5 +724,52 @@
     "primarySource": false,
     "confidence": "high",
     "checkedAt": "2026-12-06"
+  },
+  "strava-valuation-2026-12": {
+    "id": "strava-valuation-2026-12",
+    "company": "Strava",
+    "dealCountry": "United States",
+    "category": "Software & AI",
+    "relevant": true,
+    "oneLineEn": "Strava reaches $3.2B valuation via employee-only secondary sale ahead of potential IPO.",
+    "oneLineDe": "Strava erreicht eine Bewertung von 3,2 Mrd. USD durch einen mitarbeiterexklusiven Secondary-Verkauf vor einem möglichen Börsengang.",
+    "amount": "$3.2B",
+    "amountIs": "valuation",
+    "investors": [
+      "Durable Capital Partners",
+      "Sequoia Capital",
+      "TCV"
+    ],
+    "leadInvestors": [
+      "Durable Capital Partners",
+      "Sequoia Capital"
+    ],
+    "acquirer": "",
+    "announcedOn": "2026-12-02",
+    "dealStatus": "done",
+    "url": "https://press.strava.com/articles/strava-reaches-a-quarter-billion-users-and-3-2b-valuation",
+    "primarySource": true,
+    "confidence": "high",
+    "checkedAt": "2026-12-07"
+  },
+  "equinox-acquisition-2026-12": {
+    "id": "equinox-acquisition-2026-12",
+    "company": "HEIMAT",
+    "dealCountry": "United States",
+    "category": "Gyms & studios",
+    "relevant": true,
+    "oneLineEn": "Equinox acquired HEIMAT Los Angeles and rebranded it as Equinox La Brea.",
+    "oneLineDe": "Equinox hat HEIMAT Los Angeles übernommen und das Studio als Equinox La Brea neu eröffnet.",
+    "amount": "",
+    "amountIs": "undisclosed",
+    "investors": [],
+    "leadInvestors": [],
+    "acquirer": "Equinox",
+    "announcedOn": "2026-12-03",
+    "dealStatus": "done",
+    "url": "https://www.morningstar.com/news/pr-newswire/20261203ph11211/equinox-expands-its-luxury-lifestyle-portfolio-with-the-acquisition-of-heimat-los-angeles-now-equinox-la-brea",
+    "primarySource": true,
+    "confidence": "high",
+    "checkedAt": "2026-12-07"
   }
 }
