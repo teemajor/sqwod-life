@@ -1,7 +1,7 @@
 {
   "id": "deal-therme-valuation-2026-11",
   "kind": "deal",
-  "status": "revise",
+  "status": "pending",
   "title": "Therme Manchester: valuation £500m",
   "dealId": "therme-valuation-2026-11",
   "createdAt": "2026-11-24",
@@ -13,7 +13,12 @@
   "notes": [
     {
       "at": "2026-12-07T08:24:57.559Z",
-      "text": "web check, improve, publish"
+      "text": "web check, improve, publish",
+      "appliedAt": "2026-12-07T08:43:49.609Z"
     }
-  ]
+  ],
+  "revisions": 1,
+  "revisedAt": "2026-12-07T08:43:49.609Z",
+  "lastChange": "Corrected kind from 'valuation' to 'raise' (£500m is project capex, not a company valuation); fixed date from 2026-11-24 to 2026-11-23 per article byline (Helen Andrews, 23 Nov 2026).",
+  "unresolved": "No kind option perfectly fits a construction-update/design-reveal story; 'raise' used as closest match to the £500m project investment figure."
 }

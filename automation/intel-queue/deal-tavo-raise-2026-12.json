@@ -1,7 +1,7 @@
 {
   "id": "deal-tavo-raise-2026-12",
   "kind": "deal",
-  "status": "revise",
+  "status": "pending",
   "title": "Tavo: raise €160,000",
   "dealId": "tavo-raise-2026-12",
   "createdAt": "2026-12-03",
@@ -13,7 +13,12 @@
   "notes": [
     {
       "at": "2026-12-07T08:25:11.007Z",
-      "text": "web check, improve, publish"
+      "text": "web check, improve, publish",
+      "appliedAt": "2026-12-07T08:42:36.397Z"
     }
-  ]
+  ],
+  "revisions": 1,
+  "revisedAt": "2026-12-07T08:42:36.397Z",
+  "lastChange": "Corrected amount to 'more than €160,000' per the company's own press release; replaced Dealroom aggregator URL with the primary MarketersMEDIA press release; added German note.",
+  "unresolved": ""
 }

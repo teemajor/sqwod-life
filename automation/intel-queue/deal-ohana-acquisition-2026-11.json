@@ -1,7 +1,7 @@
 {
   "id": "deal-ohana-acquisition-2026-11",
   "kind": "deal",
-  "status": "revise",
+  "status": "pending",
   "title": "Ohana Growth Partners: acquisition",
   "dealId": "ohana-acquisition-2026-11",
   "createdAt": "2026-11-24",
@@ -14,7 +14,12 @@
   "notes": [
     {
       "at": "2026-12-07T08:24:40.507Z",
-      "text": "web check and improve and publish"
+      "text": "web check and improve and publish",
+      "appliedAt": "2026-12-07T08:41:26.798Z"
     }
-  ]
+  ],
+  "revisions": 1,
+  "revisedAt": "2026-12-07T08:41:26.798Z",
+  "lastChange": "Added missing noteDe field; replaced trade-press URL with the company's own press release on i95business.com.",
+  "unresolved": ""
 }

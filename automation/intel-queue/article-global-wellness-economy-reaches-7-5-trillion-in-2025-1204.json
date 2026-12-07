@@ -1,14 +1,19 @@
 {
   "id": "article-global-wellness-economy-reaches-7-5-trillion-in-2025-1204",
   "kind": "article",
-  "status": "revise",
+  "status": "pending",
   "title": "Global Wellness Economy Reaches $7.5 Trillion in 2025",
   "slug": "global-wellness-economy-reaches-7-5-trillion-in-2025-1204",
   "createdAt": "2026-12-04",
   "notes": [
     {
       "at": "2026-12-07T08:23:58.657Z",
-      "text": "include this data in our reports as well"
+      "text": "include this data in our reports as well",
+      "appliedAt": "2026-12-07T08:39:03.537Z"
     }
-  ]
+  ],
+  "revisions": 1,
+  "revisedAt": "2026-12-07T08:39:03.537Z",
+  "lastChange": "In the German file, the Deal Tracker deal count was corrected from 16 to 20 to match the English, and the Wellness Monster undisclosed round (November 2026) was added alongside the Persona detail, bringing both files into alignment. The English file is unchanged.",
+  "unresolved": ""
 }

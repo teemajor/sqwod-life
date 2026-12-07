@@ -1,7 +1,7 @@
 {
   "id": "deal-cymbiotika-raise-2026-12",
   "kind": "deal",
-  "status": "revise",
+  "status": "pending",
   "title": "Cymbiotika: raise $50M",
   "dealId": "cymbiotika-raise-2026-12",
   "createdAt": "2026-12-06",
@@ -12,7 +12,12 @@
   "notes": [
     {
       "at": "2026-12-07T08:25:46.449Z",
-      "text": "tie into health, wellness, fitness, or remove"
+      "text": "tie into health, wellness, fitness, or remove",
+      "appliedAt": "2026-12-07T08:39:41.657Z"
     }
-  ]
+  ],
+  "revisions": 1,
+  "revisedAt": "2026-12-07T08:39:41.657Z",
+  "lastChange": "Added 'Wellness supplement brand' to the note to satisfy Tee's requirement to tie into health/wellness/fitness; updated URL to the official PRNewswire press release.",
+  "unresolved": ""
 }
