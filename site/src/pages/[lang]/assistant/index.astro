@@ -12,11 +12,16 @@ const live = Boolean(S.whatsapp);
 const to = (text: string) => live
   ? `https://wa.me/${S.whatsapp}?text=${encodeURIComponent(text)}`
   : `mailto:${S.email}?subject=${encodeURIComponent('Sqwod Assistant: ' + text)}`;
-const cta = to(live ? 'Hi' : 'tell me when a place opens');
-const label = live ? 'Text Sqwod Assistant' : 'Tell me when a place opens';
-const note = live
-  ? 'Opens WhatsApp. Say hi and it takes it from there.'
-  : 'It runs one business today. The button opens an email to us, and we write to you the day a place opens.';
+const cta = to(live ? 'Hi' : 'early access');
+const label = live ? 'Message Sqwod Assistant' : 'Ask for early access';
+const hint = live ? 'Opens WhatsApp.' : 'Opens an email to Tee.';
+// The four examples are links only once they can open a real chat. Until then the button is the one thing to tap.
+const jobs: [string, string][] = [
+  ['answer the emails that need you', 'answer the emails that need me'],
+  ['spot the member who is about to quit', 'spot the member who is about to quit'],
+  ['tell you whose pack runs out this week', 'tell me whose pack runs out this week'],
+  ['chase the lead who went quiet', 'chase the lead who went quiet'],
+];
 ---
 <Base lang="en" title="Sqwod Assistant | A manager for your fitness business, in WhatsApp" description="Sqwod Assistant knows your inbox and your bookings, tells you what needs you today, and does the work before it asks. It lives in WhatsApp." active="" altPath="/de/" monolingual noindex bare>
   <header class="as-top">
@@ -27,9 +32,11 @@ const note = live
   <main class="as">
     <h1>Sqwod Assistant is a manager for your fitness business. It knows your inbox and your bookings, and tells you what needs you today.</h1>
     <p class="say">There is no new app. It lives in WhatsApp. It does the work first, then asks.</p>
-    <p class="say">It can <a href={to('answer the emails that need me')}>answer the emails that need you</a>, <a href={to('spot the member who is about to quit')}>spot the member who is about to quit</a>, <a href={to('tell me whose pack runs out this week')}>tell you whose pack runs out this week</a>, or <a href={to('chase the lead who went quiet')}>chase the lead who went quiet</a>.</p>
+    <p class="say">It can {jobs.map(([shown, typed], i) => (
+      <>{i === jobs.length - 1 ? 'or ' : ''}{live ? <a href={to(typed)}>{shown}</a> : shown}{i < jobs.length - 1 ? ', ' : '.'}</>
+    ))}</p>
     <a class="btn" href={cta}>{label}</a>
-    <p class="note">{note}</p>
+    <p class="hint">{hint}</p>
   </main>
 
   <footer class="as-foot">
@@ -48,7 +55,7 @@ const note = live
   .as .say a:hover{color:var(--accent)}
   .as .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:17px;padding:15px 22px;border-radius:10px;text-decoration:none;min-height:48px;margin-top:6px}
   .as .btn:hover{filter:brightness(1.08)}
-  .as .note{font-size:14px;color:var(--g3);margin:12px 0 0;line-height:1.6}
+  .as .hint{font-size:13px;color:var(--g3);margin:10px 0 0}
   .as-foot{max-width:720px;margin:0 auto;padding:20px 20px 48px;font-size:13px;color:var(--g3)}
   .as-foot p{margin:0}
   .as-foot a{color:inherit;text-decoration:underline}
