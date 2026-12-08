@@ -1,83 +1,5 @@
 [
   {
-    "date": "2026-11-16",
-    "key": "the path from violence to selfacceptance",
-    "tokens": [
-      "path",
-      "violence",
-      "self",
-      "acceptance"
-    ]
-  },
-  {
-    "date": "2026-11-16",
-    "key": "crunch fitness seeks to borrow 800 million in abs bond sale",
-    "tokens": [
-      "crunch",
-      "seeks",
-      "borrow",
-      "million",
-      "bond",
-      "sale"
-    ]
-  },
-  {
-    "date": "2026-11-16",
-    "key": "budhagirls jessica jesse encourages wellness leaders to make",
-    "tokens": [
-      "budhagirl",
-      "jessica",
-      "jesse",
-      "encourages",
-      "leaders",
-      "make",
-      "everyday",
-      "rituals",
-      "intentional",
-      "during"
-    ]
-  },
-  {
-    "date": "2026-11-16",
-    "key": "hfa unveils threeyear strategic vision to strengthen member ",
-    "tokens": [
-      "unveils",
-      "three",
-      "year",
-      "strategic",
-      "vision",
-      "strengthen",
-      "member",
-      "value",
-      "advance",
-      "health"
-    ]
-  },
-  {
-    "date": "2026-11-16",
-    "key": "with 35m in funding betterness wants to turn miami neighborh",
-    "tokens": [
-      "funding",
-      "betterness",
-      "wants",
-      "turn",
-      "miami",
-      "neighborhoods",
-      "networks"
-    ],
-    "deal": "$3.5m"
-  },
-  {
-    "date": "2026-11-16",
-    "key": "fitvertise werbung in mehr als 2200 fitnessstudios",
-    "tokens": [
-      "fitvertise",
-      "werbung",
-      "mehr",
-      "fitnessstudios"
-    ]
-  },
-  {
     "date": "2026-11-17",
     "key": "shark tank star daymond john invests in ultimate longevity c",
     "tokens": [
@@ -1527,6 +1449,87 @@
     ],
     "entities": [
       "Equinox"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "key": "whoop buys another strengthtracking startup from toronto",
+    "tokens": [
+      "whoop",
+      "buys",
+      "another",
+      "strength",
+      "tracking",
+      "start",
+      "toronto"
+    ],
+    "entities": [
+      "Whoop"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "key": "stretch zone announces new ceo to build on extensive brand m",
+    "tokens": [
+      "stretch",
+      "zone",
+      "announces",
+      "build",
+      "extensive",
+      "brand",
+      "momentum"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "key": "alex hormozi to share business growth strategies at the hfa ",
+    "tokens": [
+      "alex",
+      "hormozi",
+      "share",
+      "business",
+      "growth",
+      "strategies",
+      "show",
+      "2027"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "key": "jetset pilates ramps up london expansion",
+    "tokens": [
+      "jetset",
+      "pilates",
+      "ramps",
+      "london",
+      "expansion"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "key": "gantner  digitaler checkin via smartphone effizient sicher u",
+    "tokens": [
+      "gantner",
+      "digitaler",
+      "check",
+      "smartphone",
+      "effizient",
+      "sicher",
+      "kontaktlos"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "key": "puregym celebrates its 100th site in london",
+    "tokens": [
+      "puregym",
+      "celebrates",
+      "100th",
+      "site",
+      "london"
+    ],
+    "entities": [
+      "PureGym"
     ]
   }
 ]
