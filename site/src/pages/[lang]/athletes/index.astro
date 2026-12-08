@@ -15,7 +15,8 @@ const cta = live
   : `mailto:${A.email}?subject=${encodeURIComponent('Free athlete page')}`;
 const ctaNote = live
   ? `Or text START to ${A.number}.`
-  : 'The text number goes live with the pilot in early 2027. Until then the button opens an email to us, and we build the page by hand.';
+  : 'The text number opens in early 2027. Until then the button opens an email to us, and we write to you the day it opens.';
+const ctaLabel = live ? 'Get the free athlete page' : 'Tell me when it opens';
 const start = live ? `Text START to ${A.number}.` : 'The number to text goes live with the pilot in early 2027.';
 ---
 <Base lang="en" title="Get your athlete in front of college coaches | Sqwod Assistant" description="A recruiting assistant by text message for families of high school athletes: a free one-page athlete profile, emails to college coaches in your athlete's own words, and the dates and rules that matter." active="" altPath="/de/" monolingual noindex bare>
@@ -27,20 +28,33 @@ const start = live ? `Text START to ${A.number}.` : 'The number to text goes liv
   <main class="ath">
     <section class="hero">
       <p class="kicker">For parents of high school athletes · United States</p>
-      <h1>Get your athlete in front of college coaches. By text.</h1>
-      <p class="lead">Send us the links you already have: the highlight video, the stats page, the profiles. You get back one page a college coach can read on a phone, and a first email to that coach in your athlete's own words. There is no app to learn.</p>
-      <a class="btn" href={cta}>Get the free athlete page</a>
+      <h1>Sqwod Assistant is a recruiting guide that gets your athlete in front of college coaches.</h1>
+      <p class="say">There is no app to learn. You text it. It asks one question at a time and does the work as you answer.</p>
+      <p class="say">It can <a href="#page">build a page a coach reads in 30 seconds</a>, <a href="#email">draft the first email to a college coach</a>, <a href="#rules">tell you when a coach may write back</a>, or <a href="#follow">remind you to follow up</a>.</p>
+      <a class="btn" href={cta}>{ctaLabel}</a>
       <p class="note">{ctaNote}</p>
     </section>
 
     <section>
-      <h2>How it works</h2>
-      <ol class="steps">
-        <li><strong>You send the links.</strong> Film, stats, grades, the schools your athlete dreams about.</li>
-        <li><strong>We build the page.</strong> One clean page with everything a coach looks for first. The first one is free.</li>
-        <li><strong>Your athlete writes to coaches.</strong> We draft each email. Your athlete sends it from their own address. We never send for them.</li>
-        <li><strong>You stay on the right side of the rules.</strong> When a coach is allowed to reply, what to register and by when, and what Texas high school rules do not allow.</li>
-      </ol>
+      <h2>What that looks like</h2>
+      <div class="ex" id="page">
+        <h3>A page a coach reads in 30 seconds</h3>
+        <p>Film first, then size, grades and honors. Your athlete picks a short link name, like a handle. The page is free and stays free.</p>
+      </div>
+      <div class="ex" id="email">
+        <h3>The first email to a college coach</h3>
+        <p class="q">You type: Rice University</p>
+        <p>You get a short email in your athlete's own words, and where to find the right coach on the school's own site. Your athlete sends it from their own address. We never send for them.</p>
+      </div>
+      <div class="ex" id="rules">
+        <h3>When a coach may write back</h3>
+        <p class="q">You ask: Can a coach call us now?</p>
+        <p>You get the date for your athlete's sport and class, and the NCAA rule it comes from. In Texas, the high school rule too. Silence before that date is not a no.</p>
+      </div>
+      <div class="ex" id="follow">
+        <h3>A reminder to follow up</h3>
+        <p>Ten days after an email with no answer, one short text. Never more than one message a day.</p>
+      </div>
     </section>
 
     <section class="story">
@@ -61,7 +75,7 @@ const start = live ? `Text START to ${A.number}.` : 'The number to text goes liv
         <dt>Do you promise a scholarship?</dt>
         <dd>No, and nobody honestly can. We make sure the right coaches can see your athlete, clearly and on time.</dd>
       </dl>
-      <a class="btn" href={cta}>Get the free athlete page</a>
+      <a class="btn" href={cta}>{ctaLabel}</a>
     </section>
 
     <section class="fine">
@@ -94,15 +108,20 @@ const start = live ? `Text START to ${A.number}.` : 'The number to text goes liv
   .ath section{margin-top:44px}
   .ath .hero{margin-top:36px}
   .ath .kicker{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--g3);margin:0 0 12px}
-  .ath h1{margin:0 0 16px;font-size:clamp(32px,7vw,48px);line-height:1.08;letter-spacing:-.02em}
-  .ath .lead{font-size:18px;line-height:1.6;margin:0 0 22px}
+  .ath h1{margin:0 0 20px;font-size:clamp(28px,6.4vw,42px);line-height:1.14;letter-spacing:-.02em}
+  .ath .say{font-size:clamp(20px,4.6vw,26px);line-height:1.4;letter-spacing:-.01em;margin:0 0 20px}
+  .ath .say a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+  .ath .say a:hover{color:var(--accent)}
+  .ath .hero .btn{margin-top:6px}
+  .ath .ex{border-top:1px solid var(--line);padding:16px 0 2px;scroll-margin-top:16px}
+  .ath .ex h3{font-size:18px;margin:0 0 6px}
+  .ath .ex p{margin:0 0 10px}
+  .ath .ex .q{font-weight:700}
   .ath h2{font-size:22px;margin:0 0 12px}
   .ath p,.ath li,.ath dd{line-height:1.65}
   .ath .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:17px;padding:15px 22px;border-radius:10px;text-decoration:none;min-height:48px}
   .ath .btn:hover{filter:brightness(1.08)}
   .ath .note{font-size:14px;color:var(--g3);margin:12px 0 0}
-  .ath .steps{padding-left:22px;margin:0}
-  .ath .steps li{margin:0 0 12px}
   .ath .story{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
   .ath .story p{font-size:17px;margin:0}
   .ath .story .by{font-size:14px;color:var(--g3);margin-top:12px}
