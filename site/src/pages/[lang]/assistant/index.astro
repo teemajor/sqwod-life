@@ -1,74 +1,38 @@
 ---
-// Landing page for Sqwod Assistant for fitness businesses. English only for now, kept out of search engines.
-// Every claim here must match what the assistant does today. The example message is invented and says so.
+// Landing page for Sqwod Assistant for fitness businesses. One screen: what it is, where it lives,
+// what it does, one button. English only for now, kept out of search engines.
+// Every action named here is something the assistant does today.
 import Base from '../../../layouts/Base.astro';
+import { ASSISTANT as S } from '../../../config/assistant';
 export function getStaticPaths() {
   return [{ params: { lang: 'en' } }];
 }
-const email = 'tee@sqwod.life';
-const cta = `mailto:${email}?subject=${encodeURIComponent('Sqwod Assistant: tell me when a place opens')}`;
+const live = Boolean(S.whatsapp);
+// With a number: every link opens WhatsApp with a first message already typed. Without: an email to us.
+const to = (text: string) => live
+  ? `https://wa.me/${S.whatsapp}?text=${encodeURIComponent(text)}`
+  : `mailto:${S.email}?subject=${encodeURIComponent('Sqwod Assistant: ' + text)}`;
+const cta = to(live ? 'Hi' : 'tell me when a place opens');
+const label = live ? 'Text Sqwod Assistant' : 'Tell me when a place opens';
+const note = live
+  ? 'Opens WhatsApp. Say hi and it takes it from there.'
+  : 'It runs one business today. The button opens an email to us, and we write to you the day a place opens.';
 ---
-<Base lang="en" title="Sqwod Assistant | A manager for your fitness business, in WhatsApp" description="Sqwod Assistant reads your inbox and your bookings, tells you what needs you today, and drafts the reply. You answer in WhatsApp." active="" altPath="/de/" monolingual noindex bare>
+<Base lang="en" title="Sqwod Assistant | A manager for your fitness business, in WhatsApp" description="Sqwod Assistant knows your inbox and your bookings, tells you what needs you today, and does the work before it asks. It lives in WhatsApp." active="" altPath="/de/" monolingual noindex bare>
   <header class="as-top">
     <span class="as-mark">Sqwod Assistant</span>
     <span class="as-tag">for fitness businesses</span>
   </header>
 
   <main class="as">
-    <section class="hero">
-      <h1>Sqwod Assistant is a manager for your fitness business. It knows your inbox and your bookings, and tells you what needs you today.</h1>
-      <p class="say">There is no new app. It lives in WhatsApp. It does the work first, then asks.</p>
-      <p class="say">It can <a href="#example">pick out the emails that need you</a>, <a href="#example">draft the reply in your voice</a>, <a href="#yes">send it when you say send</a>, <a href="#chase">chase a lead who went quiet</a>, or <a href="#packs">tell you whose pack is about to run out</a>.</p>
-      <a class="btn" href={cta}>Tell me when a place opens</a>
-      <p class="note">It runs one business today: two unstaffed studios in Berlin. The button opens an email to us.</p>
-    </section>
-
-    <section id="example">
-      <h2>What a message looks like</h2>
-      <div class="msg">
-        <p>Anna from the studio next door asked if you want to share a cleaning service from January. She needs an answer this week.</p>
-        <p>Here is the draft. Tell me if you want any changes.</p>
-        <p class="draft">Hi Anna,<br>yes, I am interested. Can you send me the offer you got?<br>Best,<br>Tee</p>
-        <p>Should I send it?</p>
-      </div>
-      <p class="small">One thing at a time. The next message comes after you answer. The example is invented for this page.</p>
-    </section>
-
-    <section>
-      <h2>More of what it does</h2>
-      <div class="ex" id="yes">
-        <h3>Sends when you say send</h3>
-        <p>The reply goes out from your own address, in the same email thread. Then it tells you when they answer.</p>
-      </div>
-      <div class="ex" id="chase">
-        <h3>Chases what went quiet</h3>
-        <p>"Marco has not replied to your offer from 2 December." You decide if it asks again.</p>
-      </div>
-      <div class="ex" id="packs">
-        <h3>Watches your bookings</h3>
-        <p>Who is on their last visits, who stopped coming, which hours stay empty. Works today with Momence.</p>
-      </div>
-    </section>
-
-    <section>
-      <h2>You stay in charge</h2>
-      <ul class="keep">
-        <li><strong>Nothing is sent without your yes.</strong> Every email waits for you.</li>
-        <li><strong>No passwords stored.</strong> You connect with Google sign-in.</li>
-        <li><strong>Stored in Germany.</strong> Your emails and members are never used to train AI.</li>
-        <li><strong>Leave any time.</strong> You delete your data yourself.</li>
-      </ul>
-    </section>
-
-    <section class="story">
-      <h2>Who built it</h2>
-      <p>Tee Major runs Sqwod Pod, two unstaffed training studios in Berlin. He built the assistant because running them meant living in his inbox.</p>
-      <a class="btn" href={cta}>Tell me when a place opens</a>
-    </section>
+    <h1>Sqwod Assistant is a manager for your fitness business. It knows your inbox and your bookings, and tells you what needs you today.</h1>
+    <p class="say">There is no new app. It lives in WhatsApp. It does the work first, then asks.</p>
+    <p class="say">It can <a href={to('answer the emails that need me')}>answer the emails that need you</a>, <a href={to('spot the member who is about to quit')}>spot the member who is about to quit</a>, <a href={to('tell me whose pack runs out this week')}>tell you whose pack runs out this week</a>, or <a href={to('chase the lead who went quiet')}>chase the lead who went quiet</a>.</p>
+    <a class="btn" href={cta}>{label}</a>
+    <p class="note">{note}</p>
   </main>
 
   <footer class="as-foot">
-    <p>Sqwod Assistant is in use at one business and not yet open to others. Contact: <a href={`mailto:${email}`}>{email}</a></p>
     <p><a href="/en/impressum/">Imprint</a> · <a href="/en/datenschutz/">Privacy</a></p>
   </footer>
 </Base>
@@ -77,29 +41,15 @@ const cta = `mailto:${email}?subject=${encodeURIComponent('Sqwod Assistant: tell
   .as-top{max-width:720px;margin:0 auto;padding:20px 20px 0;display:flex;gap:10px;align-items:baseline}
   .as-mark{font-weight:800;letter-spacing:-.01em;font-size:17px}
   .as-tag{font-size:13px;color:var(--g3)}
-  .as{max-width:720px;margin:0 auto;padding:0 20px 48px}
-  .as section{margin-top:44px}
-  .as .hero{margin-top:36px}
+  .as{max-width:720px;margin:0 auto;padding:36px 20px 56px}
   .as h1{margin:0 0 20px;font-size:clamp(28px,6.4vw,42px);line-height:1.14;letter-spacing:-.02em}
   .as .say{font-size:clamp(20px,4.6vw,26px);line-height:1.4;letter-spacing:-.01em;margin:0 0 20px}
   .as .say a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
   .as .say a:hover{color:var(--accent)}
-  .as h2{font-size:22px;margin:0 0 12px}
-  .as p,.as li{line-height:1.65}
   .as .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:17px;padding:15px 22px;border-radius:10px;text-decoration:none;min-height:48px;margin-top:6px}
   .as .btn:hover{filter:brightness(1.08)}
-  .as .note,.as .small{font-size:14px;color:var(--g3);margin:12px 0 0}
-  .as .msg{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-  .as .msg p{margin:0 0 12px}.as .msg p:last-child{margin:0}
-  .as .msg .draft{border-left:3px solid var(--line);padding-left:12px;font-style:italic}
-  .as .ex{border-top:1px solid var(--line);padding:16px 0 2px;scroll-margin-top:16px}
-  .as .ex h3{font-size:18px;margin:0 0 6px}
-  .as .ex p{margin:0 0 10px}
-  .as .keep{padding-left:20px;margin:0}
-  .as .keep li{margin:0 0 8px}
-  .as .story{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
-  .as .story p{font-size:17px;margin:0 0 16px}
-  .as-foot{max-width:720px;margin:0 auto;padding:24px 20px 56px;border-top:1px solid var(--line);font-size:13px;color:var(--g3)}
-  .as-foot p{margin:0 0 6px;line-height:1.6}
+  .as .note{font-size:14px;color:var(--g3);margin:12px 0 0;line-height:1.6}
+  .as-foot{max-width:720px;margin:0 auto;padding:20px 20px 48px;font-size:13px;color:var(--g3)}
+  .as-foot p{margin:0}
   .as-foot a{color:inherit;text-decoration:underline}
 </style>
