@@ -1,0 +1,200 @@
+[
+  {
+    "id": "news-2026-12-09-1",
+    "entity": "Health Club Management",
+    "topic": "Third Space adds a second location in London's Battersea",
+    "pillar": "signal",
+    "conversion": "pods",
+    "provenance": "Health Club Management (Tue, 08 Dec 2026 10:00:00 GMT)",
+    "facts": [
+      {
+        "label": "Story",
+        "value": "Third Space adds a second location in London's Battersea"
+      },
+      {
+        "label": "Outlet",
+        "value": "Health Club Management"
+      }
+    ],
+    "thin": true,
+    "en": {
+      "headline": "Third Space adds a second location in London's Battersea",
+      "dek": "Via Health Club Management.",
+      "readMore": "https://www.healthclubmanagement.co.uk/health-club-management-news/Third-Space-expands-Battersea-club-with-dedicated-training-and-recovery-studios/364108"
+    },
+    "de": {
+      "headline": "Third Space adds a second location in London's Battersea",
+      "dek": "Via Health Club Management.",
+      "readMore": "https://www.healthclubmanagement.co.uk/health-club-management-news/Third-Space-expands-Battersea-club-with-dedicated-training-and-recovery-studios/364108"
+    }
+  },
+  {
+    "id": "news-2026-12-09-2",
+    "entity": "Athletech News",
+    "topic": "Snap Fitness, Merrithew Strike Global Pilates Reformer Distribution Deal",
+    "pillar": "move",
+    "conversion": "products",
+    "provenance": "Athletech News (Tue, 08 Dec 2026 19:00:00 +0000)",
+    "facts": [
+      {
+        "label": "Story",
+        "value": "Snap Fitness, Merrithew Strike Global Pilates Reformer Distribution Deal"
+      },
+      {
+        "label": "Outlet",
+        "value": "Athletech News"
+      },
+      {
+        "label": "Article",
+        "value": "The 24/7 gym franchise is looking to bring reformer Pilates to more of its clubs through a global equipment and digital programming partnership with Merrithew Snap Fitness is doubling down on reformer Pilates as the popular workout modality continues to make its way into traditional gyms. The global gym franchise has struck a preferred-supplier agreement with Merrithew, giving Snap Fitness clubs and the wider Lift Brands network access to Pilates reformers, accessories and dedicated support across all markets. Snap Fitness , which operates more than 1,000 gyms across 18 countries, has increasingly incorporated dedicated reformer Pilates spaces into its club layouts amid growing member demand. Under the agreement, franchisees can order equipment directly from Merrithew , including the company’s SPX Max and V2 Max reformers and its commercial-grade Align-Pilates equipment. A dedicated account manager will oversee orders, delivery and service. The partnership also includes a digital programming component, with Snap Fitness and Merrithew working together to develop guided, on-demand reformer Pilates workouts for the Merrithew Move and Align-Pilates Move platforms. The digital offerings could prove particularly valuable for Snap Fitness given its 24/7 operating model, allowing members to participate in guided reformer Pilates workouts outside of scheduled instructor-led classes."
+      }
+    ],
+    "thin": false,
+    "en": {
+      "headline": "Snap Fitness, Merrithew Strike Global Pilates Reformer Distribution Deal",
+      "dek": "Via Athletech News.",
+      "readMore": "https://athletechnews.com/snap-fitness-merrithew-global-pilates-reformer-distribution-deal/"
+    },
+    "de": {
+      "headline": "Snap Fitness, Merrithew Strike Global Pilates Reformer Distribution Deal",
+      "dek": "Via Athletech News.",
+      "readMore": "https://athletechnews.com/snap-fitness-merrithew-global-pilates-reformer-distribution-deal/"
+    }
+  },
+  {
+    "id": "news-2026-12-09-3",
+    "entity": "Fitt Insider",
+    "topic": "Lululemon Targets Hybrid Fitness, David Protein Enters Apparel, Lilly Bets on What’s Next",
+    "pillar": "signal",
+    "conversion": "sqwod-os",
+    "provenance": "Fitt Insider (2026-12-08T14:00:05+00:00)",
+    "facts": [
+      {
+        "label": "Story",
+        "value": "Lululemon Targets Hybrid Fitness, David Protein Enters Apparel, Lilly Bets on What’s Next"
+      },
+      {
+        "label": "Outlet",
+        "value": "Fitt Insider"
+      },
+      {
+        "label": "Article",
+        "value": "Lululemon Targets Hybrid Fitness, David Protein Enters Apparel, Lilly Bets on What’s Next The activewear brand announced a new partnership with METRIX, a functional fitness competition and live entertainment experience. The move comes as competition formats like HYROX and other hybrid events continue to grow. Brands are looking to connect with consumers beyond apparel, reaching them through training, community, competition, and recovery. The protein bar brand launched its first clothing subbrand, Diet & Exercise. The move adds apparel to a growing portfolio of businesses under parent company Medici Brands, which recently launched better-for-you candy brand HallPass and low-calorie chips brand Rowdy. For a protein brand building a lifestyle around its products, apparel is another way to turn consumer interest into a brand identity. The company has generated more than $100B in combined revenue from GLP-1s, including Mounjaro and Zepbound. That windfall is helping fuel a research operation whose annual spending has increased 92% since 2021, reaching more than $13B. Now, the pharma giant is targeting Alzheimer’s disease, addiction, cancer, cardiovascular disease, and women’s health. Building beyond blockbuster drugs, the company is betting that the next generation of growth will come from breakthroughs across a wider range of diseases."
+      }
+    ],
+    "thin": false,
+    "en": {
+      "headline": "Lululemon Targets Hybrid Fitness, David Protein Enters Apparel, Lilly Bets on What’s Next",
+      "dek": "Via Fitt Insider.",
+      "readMore": "https://insider.fitt.co/daily-brief-12-08-2026/"
+    },
+    "de": {
+      "headline": "Lululemon Targets Hybrid Fitness, David Protein Enters Apparel, Lilly Bets on What’s Next",
+      "dek": "Via Fitt Insider.",
+      "readMore": "https://insider.fitt.co/daily-brief-12-08-2026/"
+    }
+  },
+  {
+    "id": "news-2026-12-09-4",
+    "entity": "Club Solutions",
+    "topic": "Purpose Brands Welcomes Drew Alfano as Senior Director of Franchise Development",
+    "pillar": "build",
+    "conversion": "pods",
+    "provenance": "Club Solutions (Tue, 08 Dec 2026 18:16:53 +0000)",
+    "facts": [
+      {
+        "label": "Story",
+        "value": "Purpose Brands Welcomes Drew Alfano as Senior Director of Franchise Development"
+      },
+      {
+        "label": "Outlet",
+        "value": "Club Solutions"
+      },
+      {
+        "label": "Article",
+        "value": "Purpose Brands appointed Drew Alfano as its new senior director of franchise development. Alfano’s position was created to further strengthen the company as it looks to accelerate nationwide growth of its boutique wellness brands. Alfano is a seasoned franchise development professional with extensive experience scaling brands within the health and wellness industry. He joins Purpose Brands following more than seven years with Retro Fitness, where he played an integral part in the brand’s transformation. As director of business development, he focused on building the brand’s franchise infrastructure, attracting new franchise investors and supporting its expansion into new states. During his tenure, Alfano helped shift Retro Fitness toward an area developer model, prioritizing strategic market development to drive sustainable franchise growth. Beyond his professional accomplishments, Alfano actively advocates for the franchising industry. A Certified Franchise Executive (CFE), he serves on the board of the Titus Center for Franchising at Palm Beach Atlantic University and leads a networking organization for franchise executives under 35. In his role, Alfano assists in fostering industry connections, thought leadership and professional development among the next generation of franchise leaders."
+      }
+    ],
+    "thin": false,
+    "en": {
+      "headline": "Purpose Brands Welcomes Drew Alfano as Senior Director of Franchise Development",
+      "dek": "Via Club Solutions.",
+      "readMore": "https://clubsolutionsmagazine.com/2026/12/purpose-brands-welcomes-drew-alfano-as-senior-director-of-franchise-development/"
+    },
+    "de": {
+      "headline": "Purpose Brands Welcomes Drew Alfano as Senior Director of Franchise Development",
+      "dek": "Via Club Solutions.",
+      "readMore": "https://clubsolutionsmagazine.com/2026/12/purpose-brands-welcomes-drew-alfano-as-senior-director-of-franchise-development/"
+    }
+  },
+  {
+    "id": "news-2026-12-09-5",
+    "entity": "Nasdaq",
+    "topic": "AIFU Inc. Announces Proposed Acquisition of Ginseng Assets to Accelerate Expansion in the Longevity and Wellness Sector",
+    "pillar": "signal",
+    "conversion": "sqwod-os",
+    "provenance": "Nasdaq (Tue, 08 Dec 2026 17:08:00 GMT)",
+    "facts": [
+      {
+        "label": "Story",
+        "value": "AIFU Inc. Announces Proposed Acquisition of Ginseng Assets to Accelerate Expansion in the Longevity and Wellness Sector"
+      },
+      {
+        "label": "Outlet",
+        "value": "Nasdaq"
+      },
+      {
+        "label": "Deal",
+        "value": "acquisition"
+      },
+      {
+        "label": "Article",
+        "value": "AIFU Inc. Announces Proposed Acquisition of Ginseng Assets to Accelerate Expansion in the Longevity and Wellness Sector Nasdaq"
+      }
+    ],
+    "thin": false,
+    "en": {
+      "headline": "AIFU Inc. Announces Proposed Acquisition of Ginseng Assets to Accelerate Expansion in the Longevity and Wellness Sector",
+      "dek": "Via Nasdaq.",
+      "readMore": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOGEzRHF1U2p5VGxxUGJneFVaRkN1RGNzb2NQak91N0M4bDNYTVktLXVNY1FCbVFQNDRVVTI0cHByZzdDTnRvRmpISnUtTm1NUDFoV0VHTUw5aXQzd3pER0RZcVczUFpMV1ZPX1JySmY0RGVqNnJXbXdiOVRZTnBGUVpGWF9ZbHNoSHNQcGNWRHN0Yy1TSHhNZHhmMWR4dHJqRl94VVU3YllrMzU1MkgzWUlSamdTNUF1UXhBbmVB?oc=5"
+    },
+    "de": {
+      "headline": "AIFU Inc. Announces Proposed Acquisition of Ginseng Assets to Accelerate Expansion in the Longevity and Wellness Sector",
+      "dek": "Via Nasdaq.",
+      "readMore": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOGEzRHF1U2p5VGxxUGJneFVaRkN1RGNzb2NQak91N0M4bDNYTVktLXVNY1FCbVFQNDRVVTI0cHByZzdDTnRvRmpISnUtTm1NUDFoV0VHTUw5aXQzd3pER0RZcVczUFpMV1ZPX1JySmY0RGVqNnJXbXdiOVRZTnBGUVpGWF9ZbHNoSHNQcGNWRHN0Yy1TSHhNZHhmMWR4dHJqRl94VVU3YllrMzU1MkgzWUlSamdTNUF1UXhBbmVB?oc=5"
+    }
+  },
+  {
+    "id": "news-2026-12-09-6",
+    "entity": "Athletech News",
+    "topic": "Stop Paying Twice for Event Marketing",
+    "pillar": "build",
+    "conversion": "pods",
+    "provenance": "Athletech News (Tue, 08 Dec 2026 14:00:00 +0000)",
+    "facts": [
+      {
+        "label": "Story",
+        "value": "Stop Paying Twice for Event Marketing"
+      },
+      {
+        "label": "Outlet",
+        "value": "Athletech News"
+      },
+      {
+        "label": "Article",
+        "value": "When your sales goals include consumers and business buyers, look for one event that can serve both If your sales goals include both business-to-consumer and business-to-business growth, your events team should start with a different question. Not “Which consumer show should we attend, and which trade event should we book?” but “Where can we pursue both goals under one roof?” Stop treating two audiences as an automatic reason to pay for two separate event-marketing efforts. Before committing to separate calendars, challenge your team to find a one-stop-shop event: a place to engage consumers while creating meaningful opportunities for business buyers, affiliates and collaborators. That does not mean every event can do both. It means duplication should be a choice you justify, not a default you fund. A consumer-facing event can give a prospective business buyer something a pitch alone cannot: the opportunity to watch people interact with a product. Invite your B-to-B pipeline as your guests. Let them see your activation, hear the questions consumers ask and observe how your offering is received by the demographic you want to reach. That is the opportunity I want brands to consider at TheFitExpo. Our B2C Channel Marketing Options connect brands with fitness enthusiasts and wellness seekers through exhibit booths, activations, product sampling, sales and client acquisition."
+      }
+    ],
+    "thin": false,
+    "en": {
+      "headline": "Stop Paying Twice for Event Marketing",
+      "dek": "Via Athletech News.",
+      "readMore": "https://athletechnews.com/stop-paying-twice-for-event-marketing/"
+    },
+    "de": {
+      "headline": "Stop Paying Twice for Event Marketing",
+      "dek": "Via Athletech News.",
+      "readMore": "https://athletechnews.com/stop-paying-twice-for-event-marketing/"
+    }
+  }
+]
