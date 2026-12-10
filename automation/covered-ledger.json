@@ -1,89 +1,5 @@
 [
   {
-    "date": "2026-11-18",
-    "key": "australian pilates franchise pilates 247 sets sights on us e",
-    "tokens": [
-      "australian",
-      "pilates",
-      "franchise",
-      "sets",
-      "sights",
-      "expansion"
-    ]
-  },
-  {
-    "date": "2026-11-18",
-    "key": "orangetheory fitness becomes first fitness brand to train al",
-    "tokens": [
-      "orangetheory",
-      "becomes",
-      "first",
-      "brand",
-      "train",
-      "coaches",
-      "nasm"
-    ],
-    "entities": [
-      "Orangetheory"
-    ]
-  },
-  {
-    "date": "2026-11-18",
-    "key": "yttp erffnet fnftes reformerstudio in berlin",
-    "tokens": [
-      "yttp",
-      "eroffnet",
-      "funftes",
-      "reformer",
-      "studio",
-      "berlin"
-    ]
-  },
-  {
-    "date": "2026-11-18",
-    "key": "with the launch of its ai fitness coach ifit makes a bold be",
-    "tokens": [
-      "launch",
-      "coach",
-      "ifit",
-      "makes",
-      "bold",
-      "future"
-    ],
-    "entities": [
-      "iFit"
-    ]
-  },
-  {
-    "date": "2026-11-18",
-    "key": "wellness monster lands first seed round for canadian kids sn",
-    "tokens": [
-      "monster",
-      "lands",
-      "first",
-      "seed",
-      "round",
-      "canadian",
-      "kids",
-      "snacks"
-    ]
-  },
-  {
-    "date": "2026-11-18",
-    "key": "only one in six uk teenagers meets daily physical activity t",
-    "tokens": [
-      "only",
-      "teenagers",
-      "meets",
-      "daily",
-      "physical",
-      "activity",
-      "target",
-      "research",
-      "finds"
-    ]
-  },
-  {
     "date": "2026-11-19",
     "key": "triathlon training app stamina raises 2m backed by olympic c",
     "tokens": [
@@ -1538,6 +1454,93 @@
       "twice",
       "event",
       "marketing"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "key": "ro secures up to 2b in growth capital",
+    "tokens": [
+      "secures",
+      "growth",
+      "capital"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "key": "orangetheory joins the microboutique movement with smaller s",
+    "tokens": [
+      "orangetheory",
+      "joins",
+      "micro",
+      "boutique",
+      "movement",
+      "smaller",
+      "studio",
+      "concept"
+    ],
+    "entities": [
+      "Orangetheory"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "key": "basicfit rolls out major club transformation created in part",
+    "tokens": [
+      "basic",
+      "rolls",
+      "major",
+      "club",
+      "transformation",
+      "created",
+      "partnership",
+      "futurebrand"
+    ],
+    "entities": [
+      "Basic-Fit"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "key": "wave active plans 4m dementia hub to extend its integrated h",
+    "tokens": [
+      "wave",
+      "active",
+      "dementia",
+      "extend",
+      "integrated",
+      "healthcare",
+      "model"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "key": "94 million americans plan to set fitness goals for 2027 how ",
+    "tokens": [
+      "million",
+      "americans",
+      "goals",
+      "2027",
+      "help",
+      "them",
+      "succeed"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "key": "strength training racket sports  team sports surge among gar",
+    "tokens": [
+      "strength",
+      "training",
+      "racket",
+      "sports",
+      "team",
+      "surge",
+      "among",
+      "garmin",
+      "users"
+    ],
+    "entities": [
+      "Garmin"
     ]
   }
 ]
