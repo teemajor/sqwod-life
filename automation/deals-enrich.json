@@ -771,5 +771,27 @@
     "primarySource": true,
     "confidence": "high",
     "checkedAt": "2026-12-07"
+  },
+  "ro-raise-2026-12": {
+    "id": "ro-raise-2026-12",
+    "company": "Ro",
+    "dealCountry": "United States",
+    "category": "Health & longevity",
+    "relevant": true,
+    "oneLineEn": "Ro secured up to $2B in non-dilutive financing from General Catalyst's Customer Value Fund.",
+    "oneLineDe": "Ro sicherte sich bis zu 2 Mrd. USD nicht-verwässernde Finanzierung vom Customer Value Fund von General Catalyst.",
+    "amount": "up to $2B",
+    "amountIs": "facility",
+    "investors": [
+      "General Catalyst"
+    ],
+    "leadInvestors": [],
+    "acquirer": "",
+    "announcedOn": "2026-12-09",
+    "dealStatus": "done",
+    "url": "https://www.fiercehealthcare.com/finance/ro-secures-2b-financing-commitment-general-catalyst-fuel-growth",
+    "primarySource": false,
+    "confidence": "high",
+    "checkedAt": "2026-12-10"
   }
 }

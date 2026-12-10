@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09",
+  "generatedAt": "2026-12-10",
   "fx": {
     "USD": 1,
     "EUR": 1.08,
@@ -18,6 +18,38 @@
   },
   "mergeDays": 60,
   "deals": [
+    {
+      "date": "2026-12-10",
+      "entity": "Ro",
+      "kind": "raise",
+      "amount": "$2B",
+      "amountUsd": 2000000000,
+      "currency": "USD",
+      "approx": false,
+      "note": "Ro secured up to $2B in non-dilutive financing from General Catalyst's Customer Value Fund.",
+      "url": "https://insider.fitt.co/ro-secures-up-to-2b-in-growth-capital/",
+      "source": "Fitt Insider",
+      "issue": "/en/daily/2026-12-10",
+      "region": "North America",
+      "category": "Health & longevity",
+      "id": "ro-raise-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-10",
+          "url": "https://insider.fitt.co/ro-secures-up-to-2b-in-growth-capital/",
+          "issue": "/en/daily/2026-12-10"
+        }
+      ],
+      "country": "United States",
+      "investors": [
+        "General Catalyst"
+      ],
+      "leads": [],
+      "noteDe": "Ro sicherte sich bis zu 2 Mrd. USD nicht-verwässernde Finanzierung vom Customer Value Fund von General Catalyst.",
+      "checked": "high",
+      "status": "pending",
+      "reason": "new · may be off-topic"
+    },
     {
       "date": "2026-12-07",
       "entity": "Strava",

@@ -1,0 +1,13 @@
+{
+  "id": "deal-ro-raise-2026-12",
+  "kind": "deal",
+  "status": "pending",
+  "title": "Ro: raise $2B",
+  "dealId": "ro-raise-2026-12",
+  "createdAt": "2026-12-10",
+  "flags": [
+    "stored amount looks like a facility figure, not the deal size",
+    "may be off-topic"
+  ],
+  "checked": "high"
+}
