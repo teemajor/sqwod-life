@@ -1,7 +1,7 @@
 {
   "id": "evidence-electrolytes-hydration-evidence-coach-playbook",
   "kind": "evidence",
-  "status": "pending",
+  "status": "approved",
   "slug": "electrolytes-hydration-evidence-coach-playbook",
   "title": "Electrolytes and Hydration: What the Evidence Supports and What It Does Not",
   "titleDe": "Elektrolyte und Trinken: Was die Evidenz stützt und was nicht",
@@ -19,5 +19,6 @@
     "All numbers were taken from PubMed abstracts, not full texts. Savoie 2015: the 'trained people lose less' finding was p = 0.06, so the article says 'tended to'.",
     "Trial count (10) comes from a broad ClinicalTrials.gov search verified against the registry API today; three hits are off-topic (stated in the article) and NCT07570238 is listed as not yet recruiting although its registered completion date (August 2026) has passed, so that record may be stale.",
     "topic is set to 'supplements' and hero.kind to 'bars'; slug uses 'electrolytes-hydration'. Change if you prefer 'nutrition-metabolism'."
-  ]
+  ],
+  "decidedAt": "2026-12-11T18:09:34.250Z"
 }
