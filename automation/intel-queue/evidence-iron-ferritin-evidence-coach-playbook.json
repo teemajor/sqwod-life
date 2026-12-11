@@ -1,7 +1,7 @@
 {
   "id": "evidence-iron-ferritin-evidence-coach-playbook",
   "kind": "evidence",
-  "status": "approved",
+  "status": "applied",
   "slug": "iron-ferritin-evidence-coach-playbook",
   "title": "Iron and Ferritin in Female Athletes: What the Evidence Supports and What It Does Not",
   "titleDe": "Eisen und Ferritin bei Sportlerinnen: Was die Evidenz stützt und was nicht",
@@ -19,5 +19,6 @@
     "DE version adds one line noting the authorised EU claim 'Eisen trägt zur Verringerung von Müdigkeit und Ermüdung bei' as a general nutrient statement; this is not sourced in the sources list. Check or delete.",
     "topic is set to 'supplements' (like the vitamin D piece); change to 'nutrition-metabolism' if you prefer it under that chip. Slug uses 'iron-ferritin'."
   ],
-  "decidedAt": "2026-12-11T18:09:20.568Z"
+  "decidedAt": "2026-12-11T18:09:20.568Z",
+  "appliedAt": "2026-12-11"
 }
