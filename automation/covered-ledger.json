@@ -1,86 +1,5 @@
 [
   {
-    "date": "2026-11-19",
-    "key": "triathlon training app stamina raises 2m backed by olympic c",
-    "tokens": [
-      "triathlon",
-      "training",
-      "stamina",
-      "raises",
-      "backed",
-      "olympic",
-      "champion"
-    ],
-    "deal": "$2m"
-  },
-  {
-    "date": "2026-11-19",
-    "key": "therabody acquires embr labs thermal tech",
-    "tokens": [
-      "therabody",
-      "acquires",
-      "embr",
-      "labs",
-      "thermal",
-      "tech"
-    ],
-    "entities": [
-      "Therabody"
-    ]
-  },
-  {
-    "date": "2026-11-19",
-    "key": "ditching the fat scanner label to boost retention and revenu",
-    "tokens": [
-      "ditching",
-      "scanner",
-      "label",
-      "boost",
-      "retention",
-      "revenue",
-      "ashley",
-      "ziegler",
-      "henzler",
-      "seca"
-    ]
-  },
-  {
-    "date": "2026-11-19",
-    "key": "mckinsey values wellness at 27t but says key markets are und",
-    "tokens": [
-      "mckinsey",
-      "values",
-      "markets",
-      "underserved"
-    ]
-  },
-  {
-    "date": "2026-11-19",
-    "key": "aciso gewinnspiel ein jahr beratung und onlinemarketing",
-    "tokens": [
-      "aciso",
-      "gewinnspiel",
-      "jahr",
-      "beratung",
-      "online",
-      "marketing"
-    ]
-  },
-  {
-    "date": "2026-11-19",
-    "key": "hone health secures 228m enters peptides and pmos care",
-    "tokens": [
-      "hone",
-      "health",
-      "secures",
-      "228m",
-      "enters",
-      "peptides",
-      "pmos",
-      "care"
-    ]
-  },
-  {
     "date": "2026-11-20",
     "key": "fitnation mnchen am 25 november",
     "tokens": [
@@ -1541,6 +1460,81 @@
     ],
     "entities": [
       "Garmin"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "key": "boutique fitness is becoming more social mariana tek data sh",
+    "tokens": [
+      "boutique",
+      "becoming",
+      "social",
+      "mariana",
+      "data",
+      "shows"
+    ],
+    "entities": [
+      "Mariana Tek"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "key": "oura completes acquisition of aienabled virtual care company",
+    "tokens": [
+      "oura",
+      "completes",
+      "acquisition",
+      "enabled",
+      "virtual",
+      "care",
+      "company"
+    ],
+    "entities": [
+      "Oura"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "key": "paris hilton bets on wellness",
+    "tokens": [
+      "paris",
+      "hilton",
+      "bets"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "key": "fitnessstudios knnen zurckgezahlte hilfen zurckfordern",
+    "tokens": [
+      "fitnessstudios",
+      "konnen",
+      "zuruckgezahlte",
+      "hilfen",
+      "zuruckfordern"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "key": "classpass look back report recovery wchst um 86 prozent",
+    "tokens": [
+      "classpass",
+      "look",
+      "back",
+      "recovery",
+      "wachst",
+      "prozent"
+    ],
+    "entities": [
+      "ClassPass"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "key": "ro scales beyond telehealth",
+    "tokens": [
+      "scales",
+      "beyond",
+      "telehealth"
     ]
   }
 ]
