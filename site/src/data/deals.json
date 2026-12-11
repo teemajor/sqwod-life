@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-11",
   "fx": {
     "USD": 1,
     "EUR": 1.08,
@@ -18,6 +18,35 @@
   },
   "mergeDays": 60,
   "deals": [
+    {
+      "date": "2026-12-11",
+      "entity": "Counsel Health",
+      "kind": "acquisition",
+      "amount": "$625M",
+      "amountUsd": 625000000,
+      "currency": "USD",
+      "approx": false,
+      "note": "Oura completed its $625M all-cash acquisition of AI primary care company Counsel Health.",
+      "url": "https://www.modernhealthcare.com/health-tech/mh-oura-counsel-health/",
+      "source": "Modern Healthcare",
+      "issue": "/en/daily/2026-12-11",
+      "region": "North America",
+      "category": "Health & longevity",
+      "id": "oura-acquisition-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-11",
+          "url": "https://www.modernhealthcare.com/health-tech/mh-oura-counsel-health/",
+          "issue": "/en/daily/2026-12-11"
+        }
+      ],
+      "country": "United States",
+      "acquirer": "Oura",
+      "noteDe": "Oura schloss die Übernahme des KI-Erstversorgungsunternehmens Counsel Health für 625 Mio. USD ab.",
+      "checked": "high",
+      "status": "pending",
+      "reason": "new"
+    },
     {
       "date": "2026-12-10",
       "entity": "Ro",
@@ -38,6 +67,11 @@
           "date": "2026-12-10",
           "url": "https://insider.fitt.co/ro-secures-up-to-2b-in-growth-capital/",
           "issue": "/en/daily/2026-12-10"
+        },
+        {
+          "date": "2026-12-11",
+          "url": "https://athletechnews.com/boutique-fitness-is-becoming-more-social-mariana-tek-data/",
+          "issue": "/en/daily/2026-12-11"
         }
       ],
       "country": "United States",

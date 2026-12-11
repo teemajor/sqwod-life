@@ -793,5 +793,25 @@
     "primarySource": false,
     "confidence": "high",
     "checkedAt": "2026-12-10"
+  },
+  "oura-acquisition-2026-12": {
+    "id": "oura-acquisition-2026-12",
+    "company": "Counsel Health",
+    "dealCountry": "United States",
+    "category": "Health & longevity",
+    "relevant": true,
+    "oneLineEn": "Oura completed its $625M all-cash acquisition of AI primary care company Counsel Health.",
+    "oneLineDe": "Oura schloss die Übernahme des KI-Erstversorgungsunternehmens Counsel Health für 625 Mio. USD ab.",
+    "amount": "$625 million",
+    "amountIs": "round",
+    "investors": [],
+    "leadInvestors": [],
+    "acquirer": "Oura",
+    "announcedOn": "2026-11-10",
+    "dealStatus": "done",
+    "url": "https://techcrunch.com/2026/11/10/oura-to-acquire-ai-native-primary-care-startup-counsel-health-for-625m/",
+    "primarySource": false,
+    "confidence": "high",
+    "checkedAt": "2026-12-11"
   }
 }
