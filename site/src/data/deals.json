@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11",
+  "generatedAt": "2026-12-13",
   "fx": {
     "USD": 1,
     "EUR": 1.08,
@@ -45,7 +45,7 @@
       "noteDe": "Oura schloss die Übernahme des KI-Erstversorgungsunternehmens Counsel Health für 625 Mio. USD ab.",
       "checked": "high",
       "status": "pending",
-      "reason": "new"
+      "reason": "queue: pending"
     },
     {
       "date": "2026-12-10",
