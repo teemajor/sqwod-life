@@ -1,81 +1,5 @@
 [
   {
-    "date": "2026-11-20",
-    "key": "fitnation mnchen am 25 november",
-    "tokens": [
-      "fitnation",
-      "munchen",
-      "november"
-    ]
-  },
-  {
-    "date": "2026-11-20",
-    "key": "fitx neues studio in dsseldorffriedrichstadt erffnet",
-    "tokens": [
-      "fitx",
-      "neues",
-      "studio",
-      "dusseldorf",
-      "friedrichstadt",
-      "eroffnet"
-    ]
-  },
-  {
-    "date": "2026-11-20",
-    "key": "stripes beauty raises 5m to push into sexual wellness",
-    "tokens": [
-      "stripes",
-      "beauty",
-      "raises",
-      "push",
-      "sexual"
-    ],
-    "deal": "$5m"
-  },
-  {
-    "date": "2026-11-20",
-    "key": "interactive strength grows revenue following acquisitions ey",
-    "tokens": [
-      "interactive",
-      "strength",
-      "grows",
-      "revenue",
-      "following",
-      "acquisitions",
-      "eyes",
-      "deals"
-    ]
-  },
-  {
-    "date": "2026-11-20",
-    "key": "munich ravens tryout day leistungsdiagnostik mit egym",
-    "tokens": [
-      "munich",
-      "ravens",
-      "tryout",
-      "leistungsdiagnostik",
-      "egym"
-    ],
-    "entities": [
-      "EGYM"
-    ]
-  },
-  {
-    "date": "2026-11-20",
-    "key": "workout anytime signs 15club deal to expand across southeast",
-    "tokens": [
-      "workout",
-      "anytime",
-      "signs",
-      "club",
-      "deal",
-      "expand",
-      "across",
-      "southeast",
-      "states"
-    ]
-  },
-  {
     "date": "2026-11-22",
     "key": "chris hemsworth launches kinsyn a personalized longevity pla",
     "tokens": [
@@ -1535,6 +1459,83 @@
       "scales",
       "beyond",
       "telehealth"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "key": "fitcompany bilanz 2026 und ausbau des b2bgeschfts",
+    "tokens": [
+      "fitcompany",
+      "bilanz",
+      "2026",
+      "ausbau",
+      "geschafts"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "key": "the hybrid reformer playbook how gyms run reformer pilates w",
+    "tokens": [
+      "hybrid",
+      "reformer",
+      "playbook",
+      "gyms",
+      "pilates",
+      "without",
+      "full",
+      "time",
+      "instructor"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "key": "equinox acquires heimat los angeles",
+    "tokens": [
+      "equinox",
+      "acquires",
+      "heimat",
+      "angeles"
+    ],
+    "entities": [
+      "Equinox"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "key": "more brits are exercising regularly according to puregym int",
+    "tokens": [
+      "brits",
+      "exercising",
+      "regularly",
+      "according",
+      "puregym",
+      "intel"
+    ],
+    "entities": [
+      "PureGym"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "key": "24 hour fitness appoints former company president brian boum",
+    "tokens": [
+      "hour",
+      "appoints",
+      "former",
+      "company",
+      "president",
+      "brian",
+      "bouma"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "key": "wir begren unser neues frdermitglied",
+    "tokens": [
+      "begrussen",
+      "unser",
+      "neues",
+      "fordermitglied"
     ]
   }
 ]
