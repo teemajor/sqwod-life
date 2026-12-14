@@ -1,84 +1,5 @@
 [
   {
-    "date": "2026-11-22",
-    "key": "chris hemsworth launches kinsyn a personalized longevity pla",
-    "tokens": [
-      "chris",
-      "hemsworth",
-      "launches",
-      "kinsyn",
-      "personalized",
-      "longevity",
-      "platform"
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "key": "mckinsey recovery and biohacking fuel wellness markets us27 ",
-    "tokens": [
-      "mckinsey",
-      "recovery",
-      "biohacking",
-      "fuel",
-      "market",
-      "trillion",
-      "boom"
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "key": "crunch fitness introduces a new training zone with specialty",
-    "tokens": [
-      "crunch",
-      "introduces",
-      "training",
-      "zone",
-      "specialty",
-      "equipment",
-      "space",
-      "create",
-      "share",
-      "connect"
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "key": "nike to sell 2199 smart strength trainer as performance push",
-    "tokens": [
-      "nike",
-      "sell",
-      "smart",
-      "strength",
-      "trainer",
-      "performance",
-      "push",
-      "continues"
-    ],
-    "entities": [
-      "Nike"
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "key": "seed oilfree is a selling point",
-    "tokens": [
-      "seed",
-      "free",
-      "selling",
-      "point"
-    ]
-  },
-  {
-    "date": "2026-11-22",
-    "key": "how seca is making longevity measurable",
-    "tokens": [
-      "seca",
-      "making",
-      "longevity",
-      "measurable"
-    ]
-  },
-  {
     "date": "2026-11-23",
     "key": "world gym passes 300 locations as q3 profit jumps",
     "tokens": [
@@ -1536,6 +1457,83 @@
       "unser",
       "neues",
       "fordermitglied"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "key": "pilates tops classpass trends",
+    "tokens": [
+      "pilates",
+      "tops",
+      "classpass",
+      "trends"
+    ],
+    "entities": [
+      "ClassPass"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "key": "orangetheory fitness canada debuts neverbeforeseen studio de",
+    "tokens": [
+      "orangetheory",
+      "canada",
+      "debuts",
+      "never",
+      "before",
+      "seen",
+      "studio",
+      "design"
+    ],
+    "entities": [
+      "Orangetheory"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "key": "clovis wellness business touts peptides as action news inves",
+    "tokens": [
+      "clovis",
+      "business",
+      "touts",
+      "peptides",
+      "action",
+      "news",
+      "investigation",
+      "raises",
+      "safety",
+      "concerns"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "key": "chatgpt eyes healthcare",
+    "tokens": [
+      "chatgpt",
+      "eyes",
+      "healthcare"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "key": "americans expect to spend 98b on fitness goals in 2027 hfa p",
+    "tokens": [
+      "americans",
+      "expect",
+      "spend",
+      "goals",
+      "2027",
+      "projects"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "key": "onefuture 2027 dsbonenetzwerktreffen vor der fibo",
+    "tokens": [
+      "future",
+      "2027",
+      "netzwerktreffen",
+      "fibo"
     ]
   }
 ]
