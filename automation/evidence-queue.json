@@ -172,16 +172,18 @@
       "status": "drafted (awaiting review)",
       "slug": "electrolytes-hydration-evidence-coach-playbook",
       "date": "2026-12-07"
-    }
-  ],
-  "queue": [
+    },
     {
       "topic": "HMB — the muscle-preservation supplement getting a second look on GLP-1",
       "pillar": "move",
       "conversion": "products",
       "angle": "supplement; weak evidence in trained lifters vs. the new trial pipeline testing it against medication-driven muscle loss",
-      "status": "pending"
-    },
+      "status": "drafted (awaiting review)",
+      "slug": "hmb-evidence-coach-playbook",
+      "date": "2026-12-14"
+    }
+  ],
+  "queue": [
     {
       "topic": "Training volume — how many sets a week actually change anything",
       "pillar": "move",

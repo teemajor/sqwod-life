@@ -1,0 +1,23 @@
+{
+  "id": "evidence-hmb-evidence-coach-playbook",
+  "kind": "evidence",
+  "status": "pending",
+  "slug": "hmb-evidence-coach-playbook",
+  "title": "HMB: What the Evidence Supports and What It Does Not",
+  "titleDe": "HMB: Was die Evidenz stützt und was nicht",
+  "createdAt": "2026-12-14",
+  "sourceCount": 16,
+  "idCoverage": "15 of 16 sources with PMID (the 16th is the ClinicalTrials.gov registry search)",
+  "warnings": [
+    "The queue angle promised a 'new trial pipeline' for HMB on GLP-1. The registry shows only two such trials: Vanderbilt MUSCLE-HMB (NCT07760948, 90 older adults with type 2 diabetes, results due late 2029) and Redefine (NCT07447843, supplement-company sponsor, HMB inside a blend, safety as primary outcome). The article says the pipeline is thin. I found no published human trial of HMB in people on a GLP-1 drug; that 'none found' rests on my PubMed search today, not on a systematic review.",
+    "The GLP-1 section is graded 'untested'. It leans on two indirect studies: Jiang 2026 (diet-induced weight loss, muscle by bioimpedance, supplement also had 24 g protein vs maltodextrin) and Botella Martínez 2025 (24 bariatric patients, Spanish-language journal, design described only as an 'intervention study', so it may not be randomised). 'Protein was doing the work' is my reading of the two together, not a tested finding.",
+    "Wilson 2014 (7.4 kg vs 2.1 kg lean mass): I cite the Gentles & Phillips 2017 letter on 'discrepancies in publications related to HMB-FA and ATP supplementation'. PubMed's abstract is one sentence and does not name the papers, so please confirm from the full text that Wilson 2014 is among them before publishing. There is also a 2017 JSCR comment by Phillips and 17 co-authors (PMID 28301440) with no abstract; not cited.",
+    "ISSN position stand (Rathmacher 2025): the article states that its first two authors list MTI Biotech Inc as affiliation (verified in PubMed) and tells readers to check the conflict-of-interest section. I did not read that section and did not state what MTI's commercial interest in HMB is. Check the wording is fair.",
+    "The 'no benefit for lifters' grade is moderate, not strong: the meta-analyses are small (302 and 193 participants). One recent Bayesian network meta-analysis (Sun 2026, PMID 42821324) reports HMB improving peak power with moderate certainty, and one meta-analysis reports endurance benefits (Fernández-Landa 2024, PMID 38090973). Both are left out because the article is about muscle and strength; add a line if you want the counter-evidence shown.",
+    "One older-adult meta-analysis (García-Alonso 2025, PMID 41305674) found borderline gains in grip strength and SPPB when HMB was added to resistance training, with half its trials at high risk of bias. Not cited; the article relies on Wang 2026 (13 RCTs, null). Consider adding for balance.",
+    "All numbers come from PubMed abstracts, not full texts. Effect sizes are quoted as printed (SMD or ES) without converting to kg or percent.",
+    "Trial count (12) is the ClinicalTrials.gov intervention search for 'beta-hydroxy-beta-methylbutyrate', recruiting plus not yet recruiting, checked today. Several are blends or clinical nutrition products. The Redefine record still says 'not yet recruiting' although its registered dates (April to October 2026) have passed, so it may be stale; the article says so.",
+    "German version: a few short quotes from English abstracts appear translated inside quotation marks ('gemischt', 'eine Reihe von Unstimmigkeiten'). Longer quotes were turned into indirect speech.",
+    "topic is 'supplements', hero.kind 'bars', conversion 'products' (from the queue). publishedAt, updatedAt and asOf are quoted strings."
+  ]
+}
