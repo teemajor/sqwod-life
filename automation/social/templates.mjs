@@ -294,6 +294,19 @@ function articleStory(u, t, { cta }) {
   });
 }
 
+// The Daily ships a figure in `stat` that no board used to render, which left a
+// hole where the strongest number of the week should be. One rule above, one
+// below, so it reads as a row of the same family as the three lines underneath.
+function statBlock(t, s, size, rule = 'both') {
+  if (!s || !s.value) return '';
+  return `<div style="display:flex;flex-direction:column;gap:16px;padding:36px 0;border-top:1.5px solid ${t.rule}${
+    rule === 'both' ? `;border-bottom:1.5px solid ${t.rule}` : ''
+  }">
+  <span style="font-family:${MONO};font-variant-numeric:tabular-nums;font-size:${size}px;line-height:0.82;letter-spacing:-0.055em;color:${t.fg}">${esc(s.value)}</span>
+  <span style="font-size:${Math.round(size * 0.2)}px;line-height:1.36;color:${t.muted};text-wrap:pretty">${esc(clamp(s.label, 78))}</span>
+</div>`;
+}
+
 // The Daily keeps the canvas's full-bleed masthead. With the accent gone the bar
 // is the inverse of the board, which is what makes it readable at thumbnail size.
 function dailyPost(u, t) {
@@ -303,10 +316,13 @@ function dailyPost(u, t) {
   ${mastheadMark(t, 26, 'DAILY')}
   <span style="font-family:${MONO};font-size:28px;letter-spacing:0.06em">${esc(dateLabel(u.date))}</span>
 </div>
-<div style="flex:1;padding:56px 64px 0;display:flex;flex-direction:column;justify-content:space-between;gap:40px">
+<div style="flex:1;padding:56px 64px 0;display:flex;flex-direction:column;justify-content:space-between;gap:44px">
+<div style="display:flex;flex-direction:column;gap:30px">
 <div style="display:flex;flex-direction:column;gap:18px">
   <div style="font-size:60px;font-weight:600;letter-spacing:-0.034em;line-height:1.06;color:${t.fg};text-wrap:pretty">The fitness industry, in five minutes</div>
   <div style="font-family:${MONO};font-size:25px;color:${t.muted};letter-spacing:0.08em">MONEY MOVEMENT · THE LESSON · ONE THING TO DO</div>
+</div>
+${statBlock(t, u.stat, 170, 'top')}
 </div>
 <div style="display:flex;flex-direction:column">
 ${lines
@@ -336,6 +352,7 @@ function dailyStory(u, t) {
   <span style="font-family:${MONO};font-size:26px;letter-spacing:0.06em">${esc(dateLabel(u.date))}</span>
 </div>
 <div style="flex:1;padding:0 64px 64px;display:flex;flex-direction:column;justify-content:flex-end;gap:44px">
+  ${statBlock(t, u.stat, 200)}
   <div style="font-size:72px;font-weight:600;letter-spacing:-0.038em;line-height:1.04;color:${t.fg};text-wrap:pretty">Get smarter in five minutes</div>
   <div style="display:flex;flex-direction:column">
 ${lines
