@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-15",
   "fx": {
     "USD": 1,
     "EUR": 1.08,
@@ -18,6 +18,91 @@
   },
   "mergeDays": 60,
   "deals": [
+    {
+      "date": "2026-12-15",
+      "entity": "Bodyset",
+      "kind": "acquisition",
+      "amount": "",
+      "amountUsd": null,
+      "currency": null,
+      "approx": false,
+      "note": "Bodyset acquired six TEN Health & Fitness studios out of administration, saving 60+ jobs.",
+      "url": "https://www.healthclubmanagement.co.uk/health-club-management-news/Bodyset-buys-reformer-Pilates-pioneer-Ten-out-of-administration/364121",
+      "source": "Health Club Management",
+      "issue": "/en/daily/2026-12-15",
+      "region": "UK",
+      "category": "Gyms & studios",
+      "id": "bodyset-acquisition-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-15",
+          "url": "https://www.healthclubmanagement.co.uk/health-club-management-news/Bodyset-buys-reformer-Pilates-pioneer-Ten-out-of-administration/364121",
+          "issue": "/en/daily/2026-12-15"
+        }
+      ],
+      "country": "United Kingdom",
+      "acquirer": "Bodyset",
+      "noteDe": "Bodyset übernahm sechs TEN Health & Fitness Studios aus der Insolvenz und rettete über 60 Jobs.",
+      "checked": "high",
+      "status": "pending",
+      "reason": "new"
+    },
+    {
+      "date": "2026-12-15",
+      "entity": "TEN Health & Fitness",
+      "kind": "shutdown",
+      "amount": "",
+      "amountUsd": null,
+      "currency": null,
+      "approx": false,
+      "note": "TEN Health & Fitness entered administration in November 2026; six studios later sold to Bodyset.",
+      "url": "https://tech.yahoo.com/wearables/articles/ifit-ceo-kevin-duffy-launch-120001464.html",
+      "source": "Yahoo Tech",
+      "issue": "/en/daily/2026-12-15",
+      "region": "UK",
+      "category": "Gyms & studios",
+      "id": "ten-shutdown-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-15",
+          "url": "https://tech.yahoo.com/wearables/articles/ifit-ceo-kevin-duffy-launch-120001464.html",
+          "issue": "/en/daily/2026-12-15"
+        }
+      ],
+      "country": "United Kingdom",
+      "noteDe": "TEN Health & Fitness ging im November 2026 in die Insolvenz; sechs Studios wurden danach an Bodyset verkauft.",
+      "checked": "medium",
+      "status": "pending",
+      "reason": "new"
+    },
+    {
+      "date": "2026-12-15",
+      "entity": "Castle Point Fitness NZ",
+      "kind": "shutdown",
+      "amount": "",
+      "amountUsd": null,
+      "currency": null,
+      "approx": false,
+      "note": "Castle Point Fitness NZ was liquidated in March 2026 owing NZ$10.14m to 26 creditors, never opening a gym.",
+      "url": "https://www.nzherald.co.nz/business/companies/retail/planet-fitness-opens-first-new-zealand-gym-at-aucklands-westgate-after-earlier-franchise-attempt-collapsed/premium/DCNDVKH63VDOXL53HL6XGF752Y/",
+      "source": "NZ Herald",
+      "issue": "/en/daily/2026-12-15",
+      "region": "Asia-Pacific",
+      "category": "Gyms & studios",
+      "id": "castle-shutdown-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-15",
+          "url": "https://www.nzherald.co.nz/business/companies/retail/planet-fitness-opens-first-new-zealand-gym-at-aucklands-westgate-after-earlier-franchise-attempt-collapsed/premium/DCNDVKH63VDOXL53HL6XGF752Y/",
+          "issue": "/en/daily/2026-12-15"
+        }
+      ],
+      "country": "New Zealand",
+      "noteDe": "Castle Point Fitness NZ wurde im März 2026 liquidiert, schuldete 26 Gläubigern NZ$ 10,14 Mio. und eröffnete kein einziges Studio.",
+      "checked": "high",
+      "status": "pending",
+      "reason": "new"
+    },
     {
       "date": "2026-12-11",
       "entity": "Counsel Health",
