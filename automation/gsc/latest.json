@@ -1,11 +1,11 @@
 {
   "site": "sc-domain:sqwod.life",
   "window": {
-    "start": "2026-11-13",
-    "end": "2026-12-11",
+    "start": "2026-11-14",
+    "end": "2026-12-12",
     "days": 28
   },
-  "generatedAt": "2026-12-14T06:31:37.138Z",
+  "generatedAt": "2026-12-15T02:05:29.844Z",
   "totals": {
     "clicks": 0,
     "impressions": 8,
@@ -47,10 +47,10 @@
     {
       "page": "https://sqwod.life/de/",
       "lang": "de",
-      "clicks": 0,
-      "impressions": 12,
-      "ctr": 0,
-      "position": 2.3
+      "clicks": 1,
+      "impressions": 13,
+      "ctr": 7.7,
+      "position": 2.2
     },
     {
       "page": "https://sqwod.life/en/intelligence/deals/",
@@ -149,6 +149,13 @@
       "impressions": 2,
       "ctr": 0,
       "position": 4.5
+    },
+    {
+      "country": "aut",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 100,
+      "position": 1
     },
     {
       "country": "rus",
