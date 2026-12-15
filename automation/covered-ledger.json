@@ -1,88 +1,5 @@
 [
   {
-    "date": "2026-11-23",
-    "key": "world gym passes 300 locations as q3 profit jumps",
-    "tokens": [
-      "world",
-      "passes",
-      "locations",
-      "profit",
-      "jumps"
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "key": "hone health raises 228m for longevity play",
-    "tokens": [
-      "hone",
-      "health",
-      "raises",
-      "228m",
-      "longevity",
-      "play"
-    ],
-    "deal": "$228m"
-  },
-  {
-    "date": "2026-11-23",
-    "key": "the oura black friday deals have dropped  and the oura ring ",
-    "tokens": [
-      "oura",
-      "black",
-      "friday",
-      "deals",
-      "have",
-      "dropped",
-      "ring",
-      "lowest",
-      "ever",
-      "price"
-    ],
-    "entities": [
-      "Oura"
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "key": "zing coach  ai fitness coaching platform adaptive workouts  ",
-    "tokens": [
-      "zing",
-      "coach",
-      "coaching",
-      "platform",
-      "adaptive",
-      "workouts",
-      "integration"
-    ],
-    "entities": [
-      "Zing Coach"
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "key": "touchbay kostenfreie werbeflchen fr gesundheitsinitiativen",
-    "tokens": [
-      "touch",
-      "kostenfreie",
-      "werbeflachen",
-      "gesundheitsinitiativen"
-    ]
-  },
-  {
-    "date": "2026-11-23",
-    "key": "zygos underwater headphones are a gamechanger for swimmers  ",
-    "tokens": [
-      "zygo",
-      "underwater",
-      "headphones",
-      "game",
-      "changer",
-      "swimmers",
-      "black",
-      "friday"
-    ]
-  },
-  {
     "date": "2026-11-24",
     "key": "mounjaro funding squeeze threatens access to obesity treatme",
     "tokens": [
@@ -1534,6 +1451,94 @@
       "2027",
       "netzwerktreffen",
       "fibo"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "key": "ifit ceo kevin duffy on the launch of ai fitness coach tailo",
+    "tokens": [
+      "ifit",
+      "kevin",
+      "duffy",
+      "launch",
+      "coach",
+      "tailor"
+    ],
+    "entities": [
+      "iFit"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "key": "radcliffe launches 425m leisure centre as part of town regen",
+    "tokens": [
+      "radcliffe",
+      "launches",
+      "leisure",
+      "centre",
+      "part",
+      "town",
+      "regeneration"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "key": "bodyset buys reformer pilates pioneer ten out of administrat",
+    "tokens": [
+      "bodyset",
+      "buys",
+      "reformer",
+      "pilates",
+      "pioneer",
+      "administration"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "key": "planet fitness opens first new zealand gym at aucklands west",
+    "tokens": [
+      "planet",
+      "opens",
+      "first",
+      "zealand",
+      "auckland",
+      "westgate",
+      "earlier",
+      "franchise",
+      "attempt",
+      "collapsed"
+    ],
+    "entities": [
+      "Planet Fitness"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "key": "garmin and whoop data put strength in the lead",
+    "tokens": [
+      "garmin",
+      "whoop",
+      "data",
+      "strength",
+      "lead"
+    ],
+    "entities": [
+      "Garmin",
+      "Whoop"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "key": "operators have six weeks to build a lasting member study fin",
+    "tokens": [
+      "operators",
+      "have",
+      "weeks",
+      "build",
+      "lasting",
+      "member",
+      "study",
+      "finds"
     ]
   }
 ]
