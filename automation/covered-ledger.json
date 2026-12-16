@@ -1,87 +1,5 @@
 [
   {
-    "date": "2026-11-24",
-    "key": "mounjaro funding squeeze threatens access to obesity treatme",
-    "tokens": [
-      "mounjaro",
-      "funding",
-      "squeeze",
-      "threatens",
-      "access",
-      "obesity",
-      "treatment",
-      "referral",
-      "programmes"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "key": "superpower is on sale for black friday is the biomarker test",
-    "tokens": [
-      "superpower",
-      "sale",
-      "black",
-      "friday",
-      "biomarker",
-      "test",
-      "health",
-      "coach",
-      "worth",
-      "buying"
-    ],
-    "entities": [
-      "Superpower"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "key": "ohana growth partners sells its florida portfolio",
-    "tokens": [
-      "ohana",
-      "growth",
-      "partners",
-      "sells",
-      "florida",
-      "portfolio"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "key": "die fitnesskampagne united lets move bricht alle rekorde",
-    "tokens": [
-      "fitnesskampagne",
-      "united",
-      "move",
-      "bricht",
-      "alle",
-      "rekorde"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "key": "the best gifts for men who love fitness  wellness",
-    "tokens": [
-      "best",
-      "gifts",
-      "love"
-    ]
-  },
-  {
-    "date": "2026-11-24",
-    "key": "therme refines resort plans for manchester uk and calls for ",
-    "tokens": [
-      "therme",
-      "refines",
-      "resort",
-      "manchester",
-      "calls",
-      "wellbeing",
-      "become",
-      "social",
-      "infrastructure"
-    ]
-  },
-  {
     "date": "2026-11-25",
     "key": "club pilates unveils refreshed studio design ahead of 20th a",
     "tokens": [
@@ -1539,6 +1457,99 @@
       "member",
       "study",
       "finds"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "key": "government backs fitness sector with 159m msk funding as nhs",
+    "tokens": [
+      "government",
+      "backs",
+      "sector",
+      "funding",
+      "return",
+      "work",
+      "inquiry",
+      "launches"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "key": "trainer talks pelotons jess sims on having a coach staying c",
+    "tokens": [
+      "trainer",
+      "talks",
+      "peloton",
+      "jess",
+      "sims",
+      "having",
+      "coach",
+      "staying",
+      "consistent",
+      "keeping",
+      "personal"
+    ],
+    "entities": [
+      "Peloton"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "key": "trailblazing sports agent and bestselling author molly fletc",
+    "tokens": [
+      "trailblazing",
+      "sports",
+      "agent",
+      "best",
+      "selling",
+      "author",
+      "molly",
+      "fletcher",
+      "deliver",
+      "closing",
+      "keynote",
+      "show",
+      "2027"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "key": "neuer gesamtvertrag mit corint media fr vier jahre",
+    "tokens": [
+      "neuer",
+      "gesamtvertrag",
+      "corint",
+      "media",
+      "vier",
+      "jahre"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "key": "life time opens 200th club amid luxury fitness boom",
+    "tokens": [
+      "life",
+      "time",
+      "opens",
+      "200th",
+      "club",
+      "luxury",
+      "boom"
+    ],
+    "entities": [
+      "Life Time"
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "key": "disqtest dhfpg auf platz 1 der privaten hochschulen",
+    "tokens": [
+      "disq",
+      "test",
+      "dhfpg",
+      "platz",
+      "privaten",
+      "hochschulen"
     ]
   }
 ]
