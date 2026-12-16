@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "fx": {
     "USD": 1,
     "EUR": 1.08,
@@ -45,7 +45,7 @@
       "noteDe": "Bodyset übernahm sechs TEN Health & Fitness Studios aus der Insolvenz und rettete über 60 Jobs.",
       "checked": "high",
       "status": "pending",
-      "reason": "new"
+      "reason": "queue: pending"
     },
     {
       "date": "2026-12-15",
@@ -73,7 +73,7 @@
       "noteDe": "TEN Health & Fitness ging im November 2026 in die Insolvenz; sechs Studios wurden danach an Bodyset verkauft.",
       "checked": "medium",
       "status": "pending",
-      "reason": "new"
+      "reason": "queue: pending"
     },
     {
       "date": "2026-12-15",
@@ -101,7 +101,7 @@
       "noteDe": "Castle Point Fitness NZ wurde im März 2026 liquidiert, schuldete 26 Gläubigern NZ$ 10,14 Mio. und eröffnete kein einziges Studio.",
       "checked": "high",
       "status": "pending",
-      "reason": "new"
+      "reason": "queue: pending"
     },
     {
       "date": "2026-12-11",
