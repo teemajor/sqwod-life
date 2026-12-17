@@ -1,11 +1,11 @@
 {
- "startedAt": "2026-11-19T22:48:56.498Z",
+ "startedAt": "2026-12-17T20:06:17.304Z",
  "sinceDays": 14,
  "sources": {
   "ba": {
    "enabled": true,
-   "fetched": 317,
-   "kept": 263,
+   "fetched": 433,
+   "kept": 345,
    "diag": {
     "tried": [
      {
@@ -17,7 +17,7 @@
        "size",
        "facetten"
       ],
-      "maxErgebnisse": 81,
+      "maxErgebnisse": 95,
       "items": 50,
       "sample": {
        "stellenangebotsart": "ARBEIT",
@@ -30,7 +30,7 @@
        "arbeitszeitTeilzeitFlexibel": false,
        "arbeitszeitVollzeit": true,
        "eintrittszeitraum": {
-        "von": "2026-11-20"
+        "von": "2026-12-21"
        },
        "verguetungsangabe": "KEINE_ANGABEN",
        "vertragsdauer": "UNBEFRISTET",
@@ -38,23 +38,23 @@
        "stellenlokationen": [
         {
          "adresse": {
-          "plz": "1200",
-          "ort": "Wien,Brigittenau",
-          "region": "WIEN",
+          "plz": "7400",
+          "ort": "Oberwart",
+          "region": "BURGENLAND",
           "land": "OESTERREICH"
          }
         }
        ],
        "homeofficemoeglich": false,
        "veroeffentlichungszeitraum": {
-        "von": "2026-11-19"
+        "von": "2026-12-16"
        },
-       "datumErsteVeroeffentlichung": "2026-11-19",
-       "aenderungsdatum": "2026-11-19T17:51:25.977",
-       "externeURL": "https://jobs.ams.at/public/emps/jobs/4b378c4c-1ced-3e60-ba69-36e4367ad95e",
+       "datumErsteVeroeffentlichung": "2026-12-16",
+       "aenderungsdatum": "2026-12-16T17:04:51.429",
+       "externeURL": "https://jobs.ams.at/public/emps/jobs/d2b571f9-8e31-36fe-99a7-2f9007419bbe",
        "hauptberuf": "Fitnesstrainer/in",
-       "firma": "Mrs.Sporty Club Wien Brigit tenau",
-       "referenznummer": "11949-17411521-S",
+       "firma": "Opitz Fitness GmbH",
+       "referenznummer": "11949-17449004-S",
        "alleBerufe": [
         "Fitnesstrainer/in"
        ]
@@ -88,21 +88,21 @@
      "alleBerufe"
     ],
     "pay": {
-     "KEINE_ANGABEN": 244,
-     "JAHRESGEHALT": 35,
-     "STUNDENLOHN": 38
+     "KEINE_ANGABEN": 363,
+     "JAHRESGEHALT": 37,
+     "STUNDENLOHN": 33
     },
     "detail": {
-     "wanted": 27,
-     "fetched": 27,
-     "withFigure": 27,
+     "wanted": 28,
+     "fetched": 28,
+     "withFigure": 28,
      "textOnly": 0,
      "failed": 0,
      "path": "/pc/v4/jobdetails/",
      "sampleKeys": [
       "stellenangebotsart",
       "stellenangebotsTitel",
-      "quereinstiegGeeignet",
+      "weitereBerufe",
       "stellenangebotsBeschreibung",
       "arbeitszeitSchichtNachtWochenende",
       "arbeitszeitTeilzeitAbend",
@@ -122,8 +122,7 @@
       "aenderungsdatum",
       "istBetreut",
       "hauptberuf",
-      "alternativBeruf1",
-      "alternativBeruf2",
+      "hauptberufId",
       "firma",
       "arbeitgeberKundennummerHash",
       "allianzpartnerUrl",
@@ -131,20 +130,20 @@
       "referenznummer"
      ],
      "samples": [
-      "20.000 € – 30.000 € / Jahr (Arbeitsagentur)",
-      "14 € – 15 € / Std. (Arbeitsagentur)",
-      "30.000 € – 36.000 € / Jahr (Arbeitsagentur)",
-      "14 € – 15 € / Std. (Arbeitsagentur)",
-      "28.800 € – 38.400 € / Jahr (Arbeitsagentur)",
-      "36.000 € / Jahr (Arbeitsagentur)"
+      "35.000 € – 40.000 € / Jahr (Arbeitsagentur)",
+      "18,5 € – 22,5 € / Std. (Arbeitsagentur)",
+      "15.187,76 € – 18.433,27 € / Jahr (Arbeitsagentur)",
+      "7.236 € – 16.200 € / Jahr (Arbeitsagentur)",
+      "7.800 € – 14.400 € / Jahr (Arbeitsagentur)",
+      "18.000 € – 36.000 € / Jahr (Arbeitsagentur)"
      ]
     }
    }
   },
   "adzuna": {
    "enabled": true,
-   "fetched": 357,
-   "kept": 222
+   "fetched": 483,
+   "kept": 321
   },
   "career-page": {
    "enabled": true,
@@ -177,12 +176,12 @@
  },
  "hosts": {
   "rest.arbeitsagentur.de": {
-   "requests": 66,
+   "requests": 68,
    "failures": 0,
    "errors": []
   },
   "api.adzuna.com": {
-   "requests": 12,
+   "requests": 15,
    "failures": 0,
    "errors": []
   },
@@ -260,8 +259,10 @@
   },
   "jobs.lifesum.com": {
    "requests": 1,
-   "failures": 0,
-   "errors": []
+   "failures": 1,
+   "errors": [
+    "HTTP 404 /"
+   ]
   },
   "playlist.com": {
    "requests": 1,
@@ -274,18 +275,21 @@
    "errors": []
   },
   "myequilibria.com": {
-   "requests": 1,
+   "requests": 0,
    "failures": 0,
-   "errors": []
+   "errors": [
+    "robots.txt: This operation was aborted",
+    "robots.txt disallows /careers"
+   ]
   },
   "boards-api.greenhouse.io": {
    "requests": 29,
-   "failures": 13,
+   "failures": 14,
    "errors": [
+    "HTTP 404 /v1/boards/hs/jobs",
     "HTTP 404 /v1/boards/calibratecareers/jobs",
     "HTTP 404 /v1/boards/embed/jobs",
     "HTTP 404 /v1/boards/cerebral/jobs",
-    "HTTP 404 /v1/boards/embed/jobs",
     "HTTP 404 /v1/boards/embed/jobs",
     "HTTP 404 /v1/boards/embed/jobs",
     "HTTP 404 /v1/boards/embed/jobs",
@@ -341,9 +345,12 @@
    "errors": []
   },
   "careers.ulta.com": {
-   "requests": 1,
+   "requests": 0,
    "failures": 0,
-   "errors": []
+   "errors": [
+    "robots.txt: This operation was aborted",
+    "robots.txt disallows /careers/"
+   ]
   },
   "careers.hellofresh.com": {
    "requests": 1,
@@ -590,9 +597,11 @@
    "errors": []
   },
   "kieser-training.de": {
-   "requests": 1,
+   "requests": 0,
    "failures": 0,
-   "errors": []
+   "errors": [
+    "robots.txt disallows /de-de/unternehmen/karriere/stellenangebote/"
+   ]
   },
   "www.mrssporty.de": {
    "requests": 1,
@@ -730,18 +739,18 @@
   ]
  },
  "found": {
-  "fetchedAfterGate": 485,
-  "unique": 252,
-  "withPay": 34
+  "fetchedAfterGate": 666,
+  "unique": 321,
+  "withPay": 32
  },
  "summary": {
-  "live": 562,
-  "newThisWeek": 121,
-  "withPay": 67,
-  "newWithPay": 9,
-  "hostsFailed": 2,
+  "live": 321,
+  "newThisWeek": 223,
+  "withPay": 32,
+  "newWithPay": 24,
+  "hostsFailed": 3,
   "sourcesFailed": []
  },
- "finishedAt": "2026-11-19T22:55:32.352Z",
- "payLinesAppended": 9
+ "finishedAt": "2026-12-17T20:16:09.438Z",
+ "payLinesAppended": 24
 }
