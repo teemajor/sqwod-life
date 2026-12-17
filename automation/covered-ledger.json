@@ -1,90 +1,5 @@
 [
   {
-    "date": "2026-11-25",
-    "key": "club pilates unveils refreshed studio design ahead of 20th a",
-    "tokens": [
-      "club",
-      "pilates",
-      "unveils",
-      "refreshed",
-      "studio",
-      "design",
-      "ahead",
-      "20th",
-      "anniversary"
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "key": "midtown athletic club launches forge an innovative new stren",
-    "tokens": [
-      "midtown",
-      "athletic",
-      "club",
-      "launches",
-      "forge",
-      "innovative",
-      "strength",
-      "training",
-      "experience"
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "key": "im8 taps diplo body hot pilates scales wellness goes undergr",
-    "tokens": [
-      "taps",
-      "diplo",
-      "body",
-      "pilates",
-      "scales",
-      "goes",
-      "underground"
-    ],
-    "entities": [
-      "IM8"
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "key": "pd savage raises 10000 in community fitness event",
-    "tokens": [
-      "savage",
-      "raises",
-      "community",
-      "event"
-    ],
-    "deal": "£10,000"
-  },
-  {
-    "date": "2026-11-25",
-    "key": "the best black 2026 friday activewear deals alo vuori nike  ",
-    "tokens": [
-      "best",
-      "black",
-      "2026",
-      "friday",
-      "activewear",
-      "deals",
-      "vuori",
-      "nike"
-    ],
-    "entities": [
-      "Vuori",
-      "Nike"
-    ]
-  },
-  {
-    "date": "2026-11-25",
-    "key": "new wellness third places are taking shape",
-    "tokens": [
-      "third",
-      "places",
-      "taking",
-      "shape"
-    ]
-  },
-  {
     "date": "2026-11-26",
     "key": "sona raises 1m to advance ai in its vagus nerve stimulation ",
     "tokens": [
@@ -1550,6 +1465,88 @@
       "platz",
       "privaten",
       "hochschulen"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "key": "dssvmitgliederversammlung in hamburg",
+    "tokens": [
+      "dssv",
+      "mitgliederversammlung",
+      "hamburg"
+    ],
+    "entities": [
+      "DSSV"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "key": "gymshark tests the gym membership business model with first ",
+    "tokens": [
+      "gymshark",
+      "tests",
+      "membership",
+      "business",
+      "model",
+      "first",
+      "public",
+      "club",
+      "miami"
+    ],
+    "entities": [
+      "Gymshark"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "key": "tremble inks 30studio franchise deal as luxury pilates brand",
+    "tokens": [
+      "tremble",
+      "inks",
+      "studio",
+      "franchise",
+      "deal",
+      "luxury",
+      "pilates",
+      "brand",
+      "scales"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "key": "mark wahlbergs municipal gym to take over planned eos lux lo",
+    "tokens": [
+      "mark",
+      "wahlberg",
+      "municipal",
+      "take",
+      "planned",
+      "location",
+      "west",
+      "hollywood"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "key": "absolute recomp expands to arizona",
+    "tokens": [
+      "absolute",
+      "recomp",
+      "expands",
+      "arizona"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "key": "uk government outlines decade of change plans to fix gender ",
+    "tokens": [
+      "government",
+      "outlines",
+      "decade",
+      "change",
+      "gender",
+      "inequalities",
+      "sport"
     ]
   }
 ]
