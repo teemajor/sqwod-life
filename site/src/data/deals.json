@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "fx": {
     "USD": 1,
     "EUR": 1.08,
@@ -18,6 +18,46 @@
   },
   "mergeDays": 60,
   "deals": [
+    {
+      "date": "2026-12-18",
+      "entity": "Noho",
+      "kind": "raise",
+      "amount": "$20M",
+      "amountUsd": 20000000,
+      "currency": "USD",
+      "approx": false,
+      "note": "Noho raised a $20M seed round to build a vertically integrated peptide telehealth platform.",
+      "url": "https://insider.fitt.co/system-raises-20m-for-vertically-integrated-peptide-platform/",
+      "source": "Fitt Insider",
+      "issue": "/en/daily/2026-12-18",
+      "region": "North America",
+      "category": "Health & longevity",
+      "id": "noho-raise-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-18",
+          "url": "https://insider.fitt.co/system-raises-20m-for-vertically-integrated-peptide-platform/",
+          "issue": "/en/daily/2026-12-18"
+        }
+      ],
+      "country": "United States",
+      "investors": [
+        "8VC",
+        "Diffusion",
+        "Verified Capital",
+        "Elad Gil",
+        "K5 Global",
+        "Next Ventures"
+      ],
+      "leads": [
+        "8VC",
+        "Diffusion"
+      ],
+      "noteDe": "Noho hat eine Seed-Runde über 20 Mio. USD erhalten, um eine vertikal integrierte Peptid-Telehealth-Plattform aufzubauen.",
+      "checked": "high",
+      "status": "pending",
+      "reason": "new"
+    },
     {
       "date": "2026-12-15",
       "entity": "Bodyset",

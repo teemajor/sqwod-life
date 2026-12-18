@@ -873,5 +873,35 @@
     "primarySource": true,
     "confidence": "high",
     "checkedAt": "2026-12-15"
+  },
+  "noho-raise-2026-12": {
+    "id": "noho-raise-2026-12",
+    "company": "Noho",
+    "dealCountry": "United States",
+    "category": "Health & longevity",
+    "relevant": true,
+    "oneLineEn": "Noho raised a $20M seed round to build a vertically integrated peptide telehealth platform.",
+    "oneLineDe": "Noho hat eine Seed-Runde über 20 Mio. USD erhalten, um eine vertikal integrierte Peptid-Telehealth-Plattform aufzubauen.",
+    "amount": "$20M",
+    "amountIs": "round",
+    "investors": [
+      "8VC",
+      "Diffusion",
+      "Verified Capital",
+      "Elad Gil",
+      "K5 Global",
+      "Next Ventures"
+    ],
+    "leadInvestors": [
+      "8VC",
+      "Diffusion"
+    ],
+    "acquirer": "",
+    "announcedOn": "2026-12-15",
+    "dealStatus": "done",
+    "url": "https://www.axios.com/pro/health-tech-deals/2026/12/15/noho-20m-seed-round",
+    "primarySource": false,
+    "confidence": "high",
+    "checkedAt": "2026-12-18"
   }
 }
