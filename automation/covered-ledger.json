@@ -1,87 +1,5 @@
 [
   {
-    "date": "2026-11-26",
-    "key": "sona raises 1m to advance ai in its vagus nerve stimulation ",
-    "tokens": [
-      "sona",
-      "raises",
-      "advance",
-      "vagus",
-      "nerve",
-      "stimulation",
-      "wearable"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "key": "hyrox expands uk gym presence with nuffield deal",
-    "tokens": [
-      "hyrox",
-      "expands",
-      "presence",
-      "nuffield",
-      "deal"
-    ],
-    "entities": [
-      "Hyrox"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "key": "milon velocity based training  wenn training nicht mehr gesc",
-    "tokens": [
-      "milon",
-      "velocity",
-      "based",
-      "training",
-      "wenn",
-      "nicht",
-      "mehr",
-      "geschatzt",
-      "sondern",
-      "gemessen",
-      "wird"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "key": "dssv schliet sich der kampagne an",
-    "tokens": [
-      "dssv",
-      "schliesst",
-      "sich",
-      "kampagne"
-    ],
-    "entities": [
-      "DSSV"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "key": "shohei ohtani signs landmark deal",
-    "tokens": [
-      "shohei",
-      "ohtani",
-      "signs",
-      "landmark",
-      "deal"
-    ]
-  },
-  {
-    "date": "2026-11-26",
-    "key": "lifefit group acquires womensonly munich club my sportlady",
-    "tokens": [
-      "lifefit",
-      "group",
-      "acquires",
-      "women",
-      "only",
-      "munich",
-      "club",
-      "sportlady"
-    ]
-  },
-  {
     "date": "2026-11-27",
     "key": "the carry raises funding",
     "tokens": [
@@ -1547,6 +1465,89 @@
       "gender",
       "inequalities",
       "sport"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "key": "f45 scraps cardioonly class as boutiques embrace strength hy",
+    "tokens": [
+      "scraps",
+      "cardio",
+      "only",
+      "class",
+      "boutiques",
+      "embrace",
+      "strength",
+      "hybrid",
+      "training"
+    ],
+    "entities": [
+      "F45"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "key": "denbighshire leisure jumps into reformer pilates with new st",
+    "tokens": [
+      "denbighshire",
+      "leisure",
+      "jumps",
+      "reformer",
+      "pilates",
+      "studio",
+      "club",
+      "rhyl"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "key": "aufruf zur teilnahme an der eckdatenstudie",
+    "tokens": [
+      "aufruf",
+      "teilnahme",
+      "eckdatenstudie"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "key": "noho raises 20m to build a peptide platform",
+    "tokens": [
+      "noho",
+      "raises",
+      "build",
+      "peptide",
+      "platform"
+    ],
+    "deal": "$20m"
+  },
+  {
+    "date": "2026-12-18",
+    "key": "solidcores 330 am classes could be a sign of things to come ",
+    "tokens": [
+      "solidcore",
+      "classes",
+      "could",
+      "sign",
+      "things",
+      "come",
+      "boutique"
+    ],
+    "entities": [
+      "Solidcore"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "key": "one playground debuts apex running studio at ninth sydney fa",
+    "tokens": [
+      "playground",
+      "debuts",
+      "apex",
+      "running",
+      "studio",
+      "ninth",
+      "sydney",
+      "facility"
     ]
   }
 ]
