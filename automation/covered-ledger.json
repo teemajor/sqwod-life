@@ -1,83 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "key": "the carry raises funding",
-    "tokens": [
-      "carry",
-      "raises",
-      "funding"
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "key": "bowflex bets that ryan reynolds  and the rise of strength tr",
-    "tokens": [
-      "bowflex",
-      "bets",
-      "ryan",
-      "reynolds",
-      "rise",
-      "strength",
-      "training",
-      "fuel",
-      "comeback"
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "key": "urban gym group opens first uk trainmore health club in marl",
-    "tokens": [
-      "urban",
-      "group",
-      "opens",
-      "first",
-      "trainmore",
-      "health",
-      "club",
-      "marlow"
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "key": "spurs captain ben davies backs uk longevity brand muto",
-    "tokens": [
-      "spurs",
-      "captain",
-      "davies",
-      "backs",
-      "longevity",
-      "brand",
-      "muto"
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "key": "tottenham star acquires stake in british midlife supplements",
-    "tokens": [
-      "tottenham",
-      "star",
-      "acquires",
-      "stake",
-      "british",
-      "midlife",
-      "supplements",
-      "brand",
-      "muto"
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "key": "five heimat event 2026 muskellngentraining im fokus",
-    "tokens": [
-      "five",
-      "heimat",
-      "event",
-      "2026",
-      "muskellangentraining",
-      "fokus"
-    ]
-  },
-  {
     "date": "2026-11-29",
     "key": "garmin q4 2026 update dog profiles cycling coach groupride",
     "tokens": [
@@ -1549,5 +1471,89 @@
       "sydney",
       "facility"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "key": "all inclusive fitness  community events im fitnessmarkt waru",
+    "tokens": [
+      "inclusive",
+      "community",
+      "events",
+      "fitnessmarkt",
+      "warum",
+      "zugehorigkeit",
+      "mehr",
+      "bewegt",
+      "jedes",
+      "trainingsgerat"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "key": "whoop links health data to food delivery",
+    "tokens": [
+      "whoop",
+      "links",
+      "health",
+      "data",
+      "food",
+      "delivery"
+    ],
+    "entities": [
+      "Whoop"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "key": "spin wars director boutique studios are only as great as the",
+    "tokens": [
+      "spin",
+      "wars",
+      "director",
+      "boutique",
+      "studios",
+      "only",
+      "great",
+      "their",
+      "best",
+      "instructors"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "key": "smash kitchen raises 38m",
+    "tokens": [
+      "smash",
+      "kitchen",
+      "raises"
+    ],
+    "deal": "$38m"
+  },
+  {
+    "date": "2026-12-20",
+    "key": "londons jab boxing opens flagship eyes new york expansion",
+    "tokens": [
+      "london",
+      "boxing",
+      "opens",
+      "flagship",
+      "eyes",
+      "york",
+      "expansion"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "key": "startup bean raises 15m to bring glp1s obesity care to adole",
+    "tokens": [
+      "startup",
+      "bean",
+      "raises",
+      "bring",
+      "obesity",
+      "care",
+      "adolescents"
+    ],
+    "deal": "$15m"
   }
 ]
