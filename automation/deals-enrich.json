@@ -903,5 +903,31 @@
     "primarySource": false,
     "confidence": "high",
     "checkedAt": "2026-12-18"
+  },
+  "bean-raise-2026-12": {
+    "id": "bean-raise-2026-12",
+    "company": "Bean",
+    "dealCountry": "United States",
+    "category": "Health & longevity",
+    "relevant": true,
+    "oneLineEn": "Bean raises $15M seed round to expand insurance-covered pediatric obesity telehealth nationwide.",
+    "oneLineDe": "Bean sammelt 15 Mio. USD in einer Seed-Runde, um telemedizinische Adipositas-Versorgung für Kinder landesweit auszubauen.",
+    "amount": "$15 million",
+    "amountIs": "round",
+    "investors": [
+      "Headline",
+      "SpringTide Ventures",
+      "Mother Ventures"
+    ],
+    "leadInvestors": [
+      "Headline"
+    ],
+    "acquirer": "",
+    "announcedOn": "2026-12-17",
+    "dealStatus": "done",
+    "url": "https://insider.fitt.co/press-release/bean-raises-15-million-to-expand-insurance-covered-childhood-obesity-care-nationwide/",
+    "primarySource": true,
+    "confidence": "high",
+    "checkedAt": "2026-12-20"
   }
 }

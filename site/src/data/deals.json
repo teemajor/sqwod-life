@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18",
+  "generatedAt": "2026-12-20",
   "fx": {
     "USD": 1,
     "EUR": 1.08,
@@ -18,6 +18,42 @@
   },
   "mergeDays": 60,
   "deals": [
+    {
+      "date": "2026-12-20",
+      "entity": "Bean",
+      "kind": "raise",
+      "amount": "$15 million",
+      "amountUsd": 15000000,
+      "currency": "USD",
+      "approx": false,
+      "note": "Bean raises $15M seed round to expand insurance-covered pediatric obesity telehealth nationwide.",
+      "url": "https://athletechnews.com/bean-raises-15-million-to-bring-glp-1s-obesity-care-to-adolescents/",
+      "source": "Athletech News",
+      "issue": "/en/daily/2026-12-20",
+      "region": "North America",
+      "category": "Health & longevity",
+      "id": "bean-raise-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-20",
+          "url": "https://athletechnews.com/bean-raises-15-million-to-bring-glp-1s-obesity-care-to-adolescents/",
+          "issue": "/en/daily/2026-12-20"
+        }
+      ],
+      "country": "United States",
+      "investors": [
+        "Headline",
+        "SpringTide Ventures",
+        "Mother Ventures"
+      ],
+      "leads": [
+        "Headline"
+      ],
+      "noteDe": "Bean sammelt 15 Mio. USD in einer Seed-Runde, um telemedizinische Adipositas-Versorgung für Kinder landesweit auszubauen.",
+      "checked": "high",
+      "status": "pending",
+      "reason": "new"
+    },
     {
       "date": "2026-12-18",
       "entity": "Noho",
@@ -56,7 +92,7 @@
       "noteDe": "Noho hat eine Seed-Runde über 20 Mio. USD erhalten, um eine vertikal integrierte Peptid-Telehealth-Plattform aufzubauen.",
       "checked": "high",
       "status": "pending",
-      "reason": "new"
+      "reason": "queue: pending"
     },
     {
       "date": "2026-12-15",
