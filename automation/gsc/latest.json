@@ -1,25 +1,25 @@
 {
   "site": "sc-domain:sqwod.life",
   "window": {
-    "start": "2026-11-14",
-    "end": "2026-12-12",
+    "start": "2026-11-20",
+    "end": "2026-12-18",
     "days": 28
   },
-  "generatedAt": "2026-12-15T02:05:29.844Z",
+  "generatedAt": "2026-12-21T06:31:40.373Z",
   "totals": {
     "clicks": 0,
     "impressions": 8,
     "ctr": 0,
-    "queries": 4,
+    "queries": 5,
     "pages": 10
   },
   "topQueries": [
     {
       "query": "sqwod pod",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 3,
       "ctr": 0,
-      "position": 1.8
+      "position": 2
     },
     {
       "query": "sq nutrition",
@@ -36,6 +36,13 @@
       "position": 58
     },
     {
+      "query": "skwod",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 51
+    },
+    {
       "query": "workout price history",
       "clicks": 0,
       "impressions": 1,
@@ -48,25 +55,25 @@
       "page": "https://sqwod.life/de/",
       "lang": "de",
       "clicks": 1,
-      "impressions": 13,
-      "ctr": 7.7,
-      "position": 2.2
+      "impressions": 11,
+      "ctr": 9.1,
+      "position": 2.4
     },
     {
       "page": "https://sqwod.life/en/intelligence/deals/",
       "lang": "en",
       "clicks": 0,
-      "impressions": 12,
+      "impressions": 28,
       "ctr": 0,
-      "position": 13
+      "position": 9.2
     },
     {
       "page": "https://sqwod.life/en/",
       "lang": "en",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 8,
       "ctr": 0,
-      "position": 32.8
+      "position": 27.3
     },
     {
       "page": "https://sqwod.life/de/intelligence/deals/",
@@ -132,23 +139,23 @@
     {
       "country": "usa",
       "clicks": 0,
-      "impressions": 11,
+      "impressions": 27,
       "ctr": 0,
-      "position": 17.8
+      "position": 10.8
     },
     {
       "country": "deu",
       "clicks": 0,
-      "impressions": 10,
+      "impressions": 9,
       "ctr": 0,
-      "position": 2
+      "position": 2.1
     },
     {
       "country": "gbr",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 3,
       "ctr": 0,
-      "position": 4.5
+      "position": 20
     },
     {
       "country": "aut",
@@ -156,6 +163,13 @@
       "impressions": 1,
       "ctr": 100,
       "position": 1
+    },
+    {
+      "country": "ind",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
     },
     {
       "country": "rus",
