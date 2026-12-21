@@ -929,5 +929,28 @@
     "primarySource": true,
     "confidence": "high",
     "checkedAt": "2026-12-20"
+  },
+  "positive-raise-2026-12": {
+    "id": "positive-raise-2026-12",
+    "company": "Positive Hotel",
+    "dealCountry": "South Korea",
+    "category": "Health & longevity",
+    "relevant": true,
+    "oneLineEn": "South Korean K-wellness brand Positive Hotel raised KRW 7bn from LB Investment and Samsung Ventures.",
+    "oneLineDe": "Das südkoreanische K-Wellness-Unternehmen Positive Hotel hat 7 Mrd. KRW von LB Investment und Samsung Ventures eingesammelt.",
+    "amount": "70억원",
+    "amountIs": "estimate",
+    "investors": [
+      "LB Investment",
+      "Samsung Ventures"
+    ],
+    "leadInvestors": [],
+    "acquirer": "",
+    "announcedOn": "2026-12-21",
+    "dealStatus": "done",
+    "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02164806645680816",
+    "primarySource": false,
+    "confidence": "high",
+    "checkedAt": "2026-12-21"
   }
 }

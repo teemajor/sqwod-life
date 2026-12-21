@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-21",
   "fx": {
     "USD": 1,
     "EUR": 1.08,
@@ -18,6 +18,39 @@
   },
   "mergeDays": 60,
   "deals": [
+    {
+      "date": "2026-12-21",
+      "entity": "Positive Hotel",
+      "kind": "raise",
+      "amount": "$5.21M",
+      "amountUsd": 5210000,
+      "currency": "USD",
+      "approx": false,
+      "note": "South Korean K-wellness brand Positive Hotel raised KRW 7bn from LB Investment and Samsung Ventures.",
+      "url": "https://app.dealroom.co/news/note/positive-hotel-raises-5-21m-as-samsung-lb-back-wellness-brand",
+      "source": "Dealroom",
+      "issue": "/en/daily/2026-12-21",
+      "region": "Asia-Pacific",
+      "category": "Health & longevity",
+      "id": "positive-raise-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-21",
+          "url": "https://app.dealroom.co/news/note/positive-hotel-raises-5-21m-as-samsung-lb-back-wellness-brand",
+          "issue": "/en/daily/2026-12-21"
+        }
+      ],
+      "country": "South Korea",
+      "investors": [
+        "LB Investment",
+        "Samsung Ventures"
+      ],
+      "leads": [],
+      "noteDe": "Das südkoreanische K-Wellness-Unternehmen Positive Hotel hat 7 Mrd. KRW von LB Investment und Samsung Ventures eingesammelt.",
+      "checked": "high",
+      "status": "pending",
+      "reason": "new"
+    },
     {
       "date": "2026-12-20",
       "entity": "Bean",
@@ -52,7 +85,7 @@
       "noteDe": "Bean sammelt 15 Mio. USD in einer Seed-Runde, um telemedizinische Adipositas-Versorgung für Kinder landesweit auszubauen.",
       "checked": "high",
       "status": "pending",
-      "reason": "new"
+      "reason": "queue: pending"
     },
     {
       "date": "2026-12-18",
