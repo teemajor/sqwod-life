@@ -1,88 +1,5 @@
 [
   {
-    "date": "2026-11-29",
-    "key": "garmin q4 2026 update dog profiles cycling coach groupride",
-    "tokens": [
-      "garmin",
-      "2026",
-      "update",
-      "profiles",
-      "cycling",
-      "coach",
-      "groupride"
-    ],
-    "entities": [
-      "Garmin"
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "key": "johnson winter slattery advises kirin on accc clearance for ",
-    "tokens": [
-      "johnson",
-      "winter",
-      "slattery",
-      "advises",
-      "kirin",
-      "accc",
-      "clearance",
-      "billion",
-      "jamieson",
-      "acquisition"
-    ],
-    "deal": "$2b"
-  },
-  {
-    "date": "2026-11-29",
-    "key": "consumers seek outdoor unoptimization",
-    "tokens": [
-      "consumers",
-      "seek",
-      "outdoor",
-      "optimization"
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "key": "therabody invests in womens health technology",
-    "tokens": [
-      "therabody",
-      "invests",
-      "women",
-      "health",
-      "technology"
-    ],
-    "entities": [
-      "Therabody"
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "key": "jamieson wellness inc announces closing of acquisition by ki",
-    "tokens": [
-      "jamieson",
-      "announces",
-      "closing",
-      "acquisition",
-      "kirin",
-      "holdings",
-      "company",
-      "limited"
-    ]
-  },
-  {
-    "date": "2026-11-29",
-    "key": "was bewegt die fitnessbranche die highlights der neuen fitne",
-    "tokens": [
-      "bewegt",
-      "fitnessbranche",
-      "highlights",
-      "neuen",
-      "management",
-      "international"
-    ]
-  },
-  {
     "date": "2026-11-30",
     "key": "purehealth and whoop partner to bring wearable health insigh",
     "tokens": [
@@ -1555,5 +1472,84 @@
       "adolescents"
     ],
     "deal": "$15m"
+  },
+  {
+    "date": "2026-12-21",
+    "key": "planet fitness opens its 3000th location",
+    "tokens": [
+      "planet",
+      "opens",
+      "000th",
+      "location"
+    ],
+    "entities": [
+      "Planet Fitness"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "key": "why hims  hers integrated apple health into its aipowered we",
+    "tokens": [
+      "hims",
+      "hers",
+      "integrated",
+      "apple",
+      "health",
+      "powered",
+      "weight",
+      "loss",
+      "platform"
+    ],
+    "entities": [
+      "Hims"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "key": "positive hotel raises 521m as samsung lb back wellness brand",
+    "tokens": [
+      "positive",
+      "hotel",
+      "raises",
+      "samsung",
+      "back",
+      "brand"
+    ],
+    "deal": "$5.21m"
+  },
+  {
+    "date": "2026-12-21",
+    "key": "ai lifeguard provider lynxight completes 15m investment for ",
+    "tokens": [
+      "lifeguard",
+      "provider",
+      "lynxight",
+      "completes",
+      "investment",
+      "further",
+      "expansion"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "key": "fda approves cancerdetecting blood test",
+    "tokens": [
+      "approves",
+      "cancer",
+      "detecting",
+      "blood",
+      "test"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "key": "nearly one in four people worldwide meditate",
+    "tokens": [
+      "nearly",
+      "four",
+      "people",
+      "worldwide",
+      "meditate"
+    ]
   }
 ]

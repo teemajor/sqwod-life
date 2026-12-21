@@ -1,0 +1,200 @@
+[
+  {
+    "id": "news-2026-12-21-1",
+    "entity": "Club Solutions",
+    "topic": "Planet Fitness Opens Its 3,000th Location",
+    "pillar": "signal",
+    "conversion": "pods",
+    "provenance": "Club Solutions (Wed, 16 Dec 2026 13:57:01 +0000)",
+    "facts": [
+      {
+        "label": "Story",
+        "value": "Planet Fitness Opens Its 3,000th Location"
+      },
+      {
+        "label": "Outlet",
+        "value": "Club Solutions"
+      },
+      {
+        "label": "Article",
+        "value": "Planet Fitness announced the opening of its 3,000th club in Rock Hill, South Carolina. Operated by National Fitness Partners, the new Rock Hill South club underscores Planet Fitness’s commitment to delivering a high-quality, affordable fitness experience in a welcoming Judgement Free Zone where members of all fitness levels can feel comfortable pursuing their individual goals. “Opening our 3,000th club is about more than expansion — it’s about bringing our welcoming, affordable fitness experience to more communities, so more people can get started and feel supported on their fitness journeys,” said Chip Ohlsson, the chief development officer at Planet Fitness. “Reaching this milestone is also a testament to the strong relationships we’ve built with our franchisees and the dedication of our Club Support Center and club team members, who work every day to put our members first and bring the Planet Fitness experience to communities around the world.” “We’re thrilled to bring Planet Fitness’s 3,000th club to Rock Hill, South Carolina,” said Stephen Kindler Jr., the president and CEO of National Fitness Partners. “Rock Hill has welcomed us since we opened our first club here, and we’re excited to grow alongside this community with our new South location."
+      }
+    ],
+    "thin": false,
+    "en": {
+      "headline": "Planet Fitness Opens Its 3,000th Location",
+      "dek": "Via Club Solutions.",
+      "readMore": "https://clubsolutionsmagazine.com/2026/12/planet-fitness-opens-its-3000th-location/"
+    },
+    "de": {
+      "headline": "Planet Fitness Opens Its 3,000th Location",
+      "dek": "Via Club Solutions.",
+      "readMore": "https://clubsolutionsmagazine.com/2026/12/planet-fitness-opens-its-3000th-location/"
+    }
+  },
+  {
+    "id": "news-2026-12-21-2",
+    "entity": "Athletech News",
+    "topic": "Why Hims & Hers Integrated Apple Health Into Its AI-Powered Weight Loss Platform",
+    "pillar": "build",
+    "conversion": "sqwod-ai",
+    "provenance": "Athletech News (Fri, 18 Dec 2026 02:11:38 +0000)",
+    "facts": [
+      {
+        "label": "Story",
+        "value": "Why Hims & Hers Integrated Apple Health Into Its AI-Powered Weight Loss Platform"
+      },
+      {
+        "label": "Outlet",
+        "value": "Athletech News"
+      },
+      {
+        "label": "Article",
+        "value": "The telehealth giant is bringing Apple’s sleep, activity and other health metrics into its weight-loss programs, with plans to integrate additional digital health platforms Hims & Hers is looking to bridge the gap between the health data consumers collect on their wearables and the information available to their healthcare providers. The telehealth giant is integrating Apple HealthKit into its weight loss platform. Customers using iOS devices can now share eight health metrics, including step counts, active and resting energy expenditure, exercise minutes, distance traveled, flights climbed, sleep patterns and weight. The integration will let Hims & Hers’ AI and healthcare providers interpret consumers’ daily health data alongside their prescriptions, dosage changes, reported side effects and treatment outcomes. “These deeply personalized insights can give a critical view into why a customer is or isn’t progressing, but that data lived in a separate app that the providers on our platform couldn’t see and our customers couldn’t share,” Mo Elshenawy, chief technology officer of Hims & Hers, told Athletech News. Connecting Wearable Data & Clinical Care Rather than simply displaying Apple Health data within its apps, Hims & Hers is incorporating the information into its AI-powered care experience."
+      }
+    ],
+    "thin": false,
+    "en": {
+      "headline": "Why Hims & Hers Integrated Apple Health Into Its AI-Powered Weight Loss Platform",
+      "dek": "Via Athletech News.",
+      "readMore": "https://athletechnews.com/why-hims-hers-integrated-apple-health-into-its-ai-powered-weight-loss-platform/"
+    },
+    "de": {
+      "headline": "Why Hims & Hers Integrated Apple Health Into Its AI-Powered Weight Loss Platform",
+      "dek": "Via Athletech News.",
+      "readMore": "https://athletechnews.com/why-hims-hers-integrated-apple-health-into-its-ai-powered-weight-loss-platform/"
+    }
+  },
+  {
+    "id": "news-2026-12-21-3",
+    "entity": "Dealroom",
+    "topic": "Positive Hotel raises $5.21M as Samsung, LB back wellness brand",
+    "pillar": "build",
+    "conversion": "pods",
+    "provenance": "Dealroom (Mon, 21 Dec 2026 02:56:11 GMT)",
+    "facts": [
+      {
+        "label": "Story",
+        "value": "Positive Hotel raises $5.21M as Samsung, LB back wellness brand"
+      },
+      {
+        "label": "Outlet",
+        "value": "Dealroom"
+      },
+      {
+        "label": "Deal",
+        "value": "raise $5.21M"
+      }
+    ],
+    "thin": true,
+    "en": {
+      "headline": "Positive Hotel raises $5.21M as Samsung, LB back wellness brand",
+      "dek": "Via Dealroom.",
+      "readMore": "https://app.dealroom.co/news/note/positive-hotel-raises-5-21m-as-samsung-lb-back-wellness-brand"
+    },
+    "de": {
+      "headline": "Positive Hotel raises $5.21M as Samsung, LB back wellness brand",
+      "dek": "Via Dealroom.",
+      "readMore": "https://app.dealroom.co/news/note/positive-hotel-raises-5-21m-as-samsung-lb-back-wellness-brand"
+    }
+  },
+  {
+    "id": "news-2026-12-21-4",
+    "entity": "Health Club Management",
+    "topic": "AI lifeguard provider, Lynxight, completes $15m investment for further expansion",
+    "pillar": "build",
+    "conversion": "sqwod-ai",
+    "provenance": "Health Club Management (Fri, 18 Dec 2026 10:00:00 GMT)",
+    "facts": [
+      {
+        "label": "Story",
+        "value": "AI lifeguard provider, Lynxight, completes $15m investment for further expansion"
+      },
+      {
+        "label": "Outlet",
+        "value": "Health Club Management"
+      },
+      {
+        "label": "Article",
+        "value": "Lynxight, a global provider of AI-powered technology for aquatic safety and operations, has completed a $15 million investment led by US-based Egis Capital Partners."
+      }
+    ],
+    "thin": false,
+    "en": {
+      "headline": "AI lifeguard provider, Lynxight, completes $15m investment for further expansion",
+      "dek": "Via Health Club Management.",
+      "readMore": "https://www.healthclubmanagement.co.uk/health-club-management-news/AI-lifeguard-provider-Lynxight-completes-15m-investment-for-further-expansion/364100"
+    },
+    "de": {
+      "headline": "AI lifeguard provider, Lynxight, completes $15m investment for further expansion",
+      "dek": "Via Health Club Management.",
+      "readMore": "https://www.healthclubmanagement.co.uk/health-club-management-news/AI-lifeguard-provider-Lynxight-completes-15m-investment-for-further-expansion/364100"
+    }
+  },
+  {
+    "id": "news-2026-12-21-5",
+    "entity": "Fitt Insider",
+    "topic": "FDA approves cancer-detecting blood test",
+    "pillar": "signal",
+    "conversion": "sqwod-os",
+    "provenance": "Fitt Insider (Thu, 17 Dec 2026 05:02:07 GMT)",
+    "facts": [
+      {
+        "label": "Story",
+        "value": "FDA approves cancer-detecting blood test"
+      },
+      {
+        "label": "Outlet",
+        "value": "Fitt Insider"
+      },
+      {
+        "label": "Article",
+        "value": "The FDA has approved GRAIL’s Galleri, a blood test designed to detect signals from ~100 types of cancer, potentially opening the door to wider adoption and insurance coverage. The test is the first of its kind to be approved by US regulators for adults 50+ who are not suspected of having cancer. The self-pay price will be $799, with Medicare coverage projected in 2029. Controversial, the FDA review established that the test can detect cancer signals versus reduces cancer deaths. A major UK trial failed to meet its primary goal of finding more early-stage cancers, and specialists warn that false negatives could create dangerous reassurance. The opportunity is significant, but proving that earlier detection actually improves outcomes remains the central question."
+      }
+    ],
+    "thin": false,
+    "en": {
+      "headline": "FDA approves cancer-detecting blood test",
+      "dek": "Via Fitt Insider.",
+      "readMore": "https://insider.fitt.co/daily-brief-12-17-2026/#item-1"
+    },
+    "de": {
+      "headline": "FDA approves cancer-detecting blood test",
+      "dek": "Via Fitt Insider.",
+      "readMore": "https://insider.fitt.co/daily-brief-12-17-2026/#item-1"
+    }
+  },
+  {
+    "id": "news-2026-12-21-6",
+    "entity": "Fitt Insider",
+    "topic": "Nearly one in four people worldwide meditate",
+    "pillar": "signal",
+    "conversion": "sqwod-os",
+    "provenance": "Fitt Insider (Thu, 17 Dec 2026 05:02:07 GMT)",
+    "facts": [
+      {
+        "label": "Story",
+        "value": "Nearly one in four people worldwide meditate"
+      },
+      {
+        "label": "Outlet",
+        "value": "Fitt Insider"
+      },
+      {
+        "label": "Article",
+        "value": "New research from Gallup and the Art of Living Foundation estimates that 1.3B adults worldwide meditate at least once a month—roughly 23% of the global population—with 5% engaging daily. In the US, meditation is more commonly associated with breath-based practice; globally, emotions and thoughts are the most frequently cited focus. The research also found a positive association between meditation frequency and optimism about the future — with frequent meditators reporting higher life-evaluation scores than non-meditators."
+      }
+    ],
+    "thin": false,
+    "en": {
+      "headline": "Nearly one in four people worldwide meditate",
+      "dek": "Via Fitt Insider.",
+      "readMore": "https://insider.fitt.co/daily-brief-12-17-2026/#item-2"
+    },
+    "de": {
+      "headline": "Nearly one in four people worldwide meditate",
+      "dek": "Via Fitt Insider.",
+      "readMore": "https://insider.fitt.co/daily-brief-12-17-2026/#item-2"
+    }
+  }
+]
