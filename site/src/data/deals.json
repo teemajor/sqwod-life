@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-22",
   "fx": {
     "USD": 1,
     "EUR": 1.08,
@@ -3535,7 +3535,7 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakFDX09jNzdkdVZ3amFqSERKTm1rRUl1elh4VHhLWWloYzNlU1ZzVVV5X2FyQjZsZkxWSmFQM0d2NTVpQmVWSy1ibzd6RklrQThHRjVEOWNrdFM1VXVFT3djNWp4Y2lLYWIxa2ZBU0s2X2NfN0MzTjhTYU8xOUFIcXZXRmJ2MUlPSEcxanlPNjg0Mml1cGVTbDJ3?oc=5",
       "source": "streamlinefeed.co.ke",
       "issue": "/en/daily/2026-08-06",
-      "region": "Other",
+      "region": "North America",
       "category": "Wearables & devices",
       "id": "whoop-valuation-2026-08",
       "reports": [
@@ -3553,6 +3553,11 @@
           "date": "2026-10-27",
           "url": "https://www.fastcompany.com/91629965/whoop-oura-wellness-healthcare-medical-devices-future",
           "issue": "/en/daily/2026-10-27"
+        },
+        {
+          "date": "2026-12-22",
+          "url": "https://sports.ndtv.com/us/nfl/patrick-mahomes-early-whoop-investment-gets-a-major-boost-as-company-hits-10-1-billion-valuation-12480649",
+          "issue": "/en/daily/2026-12-22"
         }
       ],
       "status": "hidden",
