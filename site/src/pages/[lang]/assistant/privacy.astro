@@ -1,27 +1,51 @@
 ---
-// Privacy policy for Sqwod Assistant for fitness businesses (text message service, US, English only).
-// Every statement here mirrors what the assistant's own "What your assistant keeps" page says.
+// Privacy policy for Sqwod Assistant for fitness businesses (English only).
+// Every statement here must match what the assistant does and what its own "What your assistant keeps" page says.
+// Rewritten 22 Dec 2026 against the privacy gap analysis. Legal basis, transfers, and who counts as "established in the EU"
+// are Sqwod's stated position and have NOT been confirmed by a lawyer yet.
 import Base from '../../../layouts/Base.astro';
 import { ASSISTANT as S } from '../../../config/assistant';
 export function getStaticPaths() {
   return [{ params: { lang: 'en' } }];
 }
+const EFFECTIVE = 'December 22, 2026';
 ---
-<Base lang="en" title="Privacy policy: Sqwod Assistant for fitness businesses | Sqwod" description="What Sqwod Assistant for fitness businesses collects when you text it, what it is used for, and what never happens to your mobile number." active="" altPath="/de/" monolingual noindex>
+<Base lang="en" title="Privacy policy: Sqwod Assistant for fitness businesses | Sqwod" description="What Sqwod Assistant for fitness businesses reads, what it keeps and for how long, who helps run it, and your rights." active="" altPath="/de/" monolingual noindex>
   <div class="ast">
     <p class="kicker">Sqwod Assistant · for fitness businesses</p>
     <h1>Privacy Policy</h1>
-    <p>This policy covers Sqwod Assistant for fitness businesses, a service of Sqwod ({S.company}), United States. It does not cover the rest of sqwod.life, which has its <a href="/en/datenschutz/">own privacy policy</a>.</p>
+    <p class="date">Effective {EFFECTIVE}</p>
+    <p>This policy covers Sqwod Assistant for fitness businesses, a service of Sqwod ({S.company}), a United States company run from Berlin, Germany. It does not cover the rest of sqwod.life, which has its <a href="/en/datenschutz/">own privacy policy</a>.</p>
+
+    <h2>Who is responsible for what</h2>
+    <ul>
+      <li><strong>Your account.</strong> For your own details (your name, your number, your chat with the assistant, your settings), Sqwod is responsible.</li>
+      <li><strong>Your business's data.</strong> Your inbox, your booking system and your calendar contain details about other people: your members, partners, suppliers and staff. You remain responsible for that data. Sqwod handles it only on your instructions, to run the assistant for you, under a data agreement with your business.</li>
+    </ul>
 
     <h2>What we collect</h2>
     <ul>
-      <li>Your mobile number and the messages you send to the assistant.</li>
-      <li>Your name, your business name and your time zone.</li>
-      <li>From the accounts you choose to connect (your email inbox, your booking system, your calendar): what the assistant needs to tell you what needs you and to draft replies. It reads only the accounts you connect.</li>
+      <li><strong>About you:</strong> your name, your business name, your time zone, your language, your mobile number, and the messages you send to the assistant on WhatsApp or by text message.</li>
+      <li><strong>From an email inbox you connect:</strong> the assistant reads incoming and sent email to tell you what needs you and to draft replies. Once a night it reads new PDF contracts in your email (for example insurance, leases, subscriptions) to remind you of dates. It never deletes or moves an email.</li>
+      <li><strong>From a booking system you connect:</strong> classes, bookings, sales and memberships, to answer your questions about your business.</li>
+      <li><strong>From a calendar you connect:</strong> your appointments, to answer you and to find free times. You choose in your settings what the AI may read: nothing, business appointments only, or everything.</li>
+      <li><strong>People you work with:</strong> name, company, role and one line on who they are, learned from your email.</li>
+      <li><strong>Your team, if you invite them:</strong> each person's name and mobile number, and what they report to the assistant.</li>
+      <li><strong>Documents the assistant makes for you,</strong> such as a proposal or a meeting follow-up.</li>
     </ul>
+    <p>The assistant reads only the accounts you connect. Giving us this information is your choice, but the assistant cannot work without your number and at least one connected account.</p>
 
     <h2>What we use it for</h2>
-    <p>To answer you, to tell you what needs you in your business, to draft replies and documents for you to approve, and to send the reminders you ask for. An email goes out from your inbox only after you say yes to that exact draft.</p>
+    <p>To answer you, to tell you what needs you in your business, to draft replies and documents for you to approve, and to send the reminders you ask for. An email goes out from your inbox only after you say yes to that exact draft. A calendar entry is added, moved or removed only after you say yes to that exact change.</p>
+    <p>No decision about you or anyone else is made by automated means alone. The assistant drafts and suggests. You decide.</p>
+
+    <h2>Our legal basis (for people in the EU and the UK)</h2>
+    <ul>
+      <li><strong>Running the assistant for you:</strong> our contract with you.</li>
+      <li><strong>Keeping the service secure, counting how the service is used without names, and remembering the people you work with:</strong> our legitimate interest in a service that works and is safe. You can object, and you can switch off remembering people in your settings.</li>
+      <li><strong>Text messages:</strong> your consent, which you give by texting START and take back by texting STOP.</li>
+      <li><strong>Your business's data:</strong> we act for your business. The legal basis is the one your business has for holding that data.</li>
+    </ul>
 
     <h2>What we never do</h2>
     <ul>
@@ -30,6 +54,7 @@ export function getStaticPaths() {
       <li>We do not share mobile numbers or text message consent with third parties or affiliates for their marketing or promotional purposes.</li>
       <li>We do not use your emails, your customers' data or your messages to train AI models.</li>
       <li>We do not send marketing texts.</li>
+      <li>We do not message your members or guests.</li>
       <li>We do not store card numbers or bank logins, and we never see the password you use to sign in to Google or to your booking system.</li>
     </ul>
 
@@ -37,13 +62,44 @@ export function getStaticPaths() {
     <p>When you connect an account, the provider gives the assistant a sign-in key for that account. We store these keys encrypted. For a mailbox that is not Gmail, this is the app password you create for the assistant. You can disconnect an account at any time, which deletes its key.</p>
 
     <h2>Who helps us run the service</h2>
-    <p>A text message provider (Twilio, United States) delivers text messages. An AI provider (Mistral, France) processes text to draft replies, under terms that it does not train on it. The server (DigitalOcean) and the database (Neon) are in Frankfurt, Germany. These providers act on our instructions only.</p>
+    <ul>
+      <li><strong>WhatsApp (Meta Platforms, Ireland and United States)</strong> delivers your chat with the assistant.</li>
+      <li><strong>Twilio (United States)</strong> delivers text messages.</li>
+      <li><strong>Mistral (France)</strong> is the AI provider. It processes text to draft replies and summaries, under terms that it does not train on it.</li>
+      <li><strong>DigitalOcean</strong> runs the server and <strong>Neon</strong> the database, both in Frankfurt, Germany.</li>
+    </ul>
+    <p>These providers act on our instructions. Google or your email provider, and your booking system, are your own providers: the assistant reads from them because you connected them.</p>
+
+    <h2>Where your data goes</h2>
+    <p>Your data is stored in Frankfurt, Germany. Two providers are in the United States: Twilio and Meta. Both take part in the EU-U.S. Data Privacy Framework. Twilio's terms also provide for the European Commission's standard contractual clauses as a fallback. Sqwod is a United States company whose work is done from Germany.</p>
 
     <h2>How long we keep it</h2>
-    <p>While your account is active. Working notes built from your email or calendar are deleted after 30 days at most from 1 February 2027, except people you asked the assistant to remember. You can download your data, pause the assistant or delete your account at any time from your account page, or by writing to <a href={`mailto:${S.email}`}>{S.email}</a>.</p>
+    <ul>
+      <li><strong>Your account and your chat:</strong> while your account is active.</li>
+      <li><strong>Working notes built from your email or calendar</strong> (open items, a short note per email thread, what the AI read): from 1 February 2027, deleted after 30 days at most.</li>
+      <li><strong>People you work with:</strong> someone you asked the assistant about, or wrote to through the assistant, is kept until you say "forget" and their name, or until 2 years have passed without email with them. Everyone else follows the 30-day rule. Switching this off in your settings deletes all of them.</li>
+      <li><strong>Documents the assistant made:</strong> 30 days.</li>
+      <li><strong>Sign-in keys:</strong> until you disconnect the account.</li>
+      <li><strong>After you delete your account:</strong> everything above is deleted.</li>
+    </ul>
+
+    <h2>Your rights</h2>
+    <p>You can ask us for a copy of your data, to correct it, to delete it, to restrict or object to how we use it, and to receive it in a form you can take elsewhere. You can download your data, pause the assistant or delete your account yourself from your account page, or write to <a href={`mailto:${S.email}`}>{S.email}</a>. We answer within one month.</p>
+    <p>If you are in the EU or the UK, you can also complain to your data protection authority. In Berlin this is the Berliner Beauftragte für Datenschutz und Informationsfreiheit.</p>
+    <p>If you are a member, partner or employee of a business that uses the assistant, please ask that business first. It is responsible for your data, and we will help it answer you.</p>
+
+    <h2>How we protect it</h2>
+    <p>Sign-in keys are stored encrypted. Our logs do not contain names, message wording or email content. Nothing is sent from your inbox without your yes to that exact draft. If we learn of a breach that affects your data, we tell you without undue delay.</p>
 
     <h2>Google user data</h2>
-    <p>When you connect a Google account, the assistant uses your Gmail and Calendar data only to provide the features described here. It is not transferred to others except as needed to provide these features, and it is not used for advertising or to train AI models.</p>
+    <p>When you connect a Google account, the assistant reads your Gmail messages and attachments and your Google Calendar appointments. It uses them only to provide the features described in this policy, which you see in your chat and on your account page. It stores the notes described under "How long we keep it" on our servers in Frankfurt. It shares this data only with the AI provider named above, and only to provide these features to you. No person at Sqwod reads your Google data unless you ask us to in order to fix a problem, or the law requires it.</p>
+    <p>Sqwod Assistant's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. Google user data is not used for advertising, is not sold, and is not used to create, train or improve AI models.</p>
+
+    <h2>This website</h2>
+    <p>This site counts page visits with our own analytics tool, which sets no cookies and does not follow you across other websites. No other party collects information about you on these pages. Because we do not track you across sites, the site does not change its behavior when your browser sends a "Do Not Track" signal.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If we change this policy in a way that matters, we tell you in your chat with the assistant before the change takes effect and update the date at the top. If a change affects how we use your Google data, we ask for your agreement first.</p>
 
     <h2>Who we are</h2>
     <p>{S.company}, {S.address}, United States. Contact: <a href={`mailto:${S.email}`}>{S.email}</a></p>
@@ -55,7 +111,8 @@ export function getStaticPaths() {
 <style>
   .ast{max-width:720px;margin:36px auto 64px;padding:0 20px}
   .ast .kicker{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--g3);margin:0 0 10px}
-  .ast h1{margin:0 0 14px}
+  .ast h1{margin:0 0 6px}
+  .ast .date{margin:0 0 14px;color:var(--g3);font-size:14px}
   .ast h2{margin:30px 0 8px;font-size:20px}
   .ast p,.ast li{line-height:1.65}
   .ast ul,.ast ol{padding-left:22px;margin:0}
