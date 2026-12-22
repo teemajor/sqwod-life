@@ -1,17 +1,51 @@
 ---
-// Terms for the Sqwod Assistant text message service for fitness businesses (US, English only).
+// Terms for Sqwod Assistant for fitness businesses (English only). Sections 1 to 10 are a first draft of 22 Dec 2026, NOT checked by a lawyer.
+// The "SMS Terms" section is what US carriers reviewed: do not change its wording.
 import Base from '../../../layouts/Base.astro';
 import { ASSISTANT as S } from '../../../config/assistant';
 export function getStaticPaths() {
   return [{ params: { lang: 'en' } }];
 }
+const EFFECTIVE = 'December 22, 2026';
 const stop = S.textNumber ? `Text STOP to ${S.textNumber}.` : 'Text STOP to the number you signed up with.';
 ---
 <Base lang="en" title="Terms: Sqwod Assistant for fitness businesses | Sqwod" description="Terms for the Sqwod Assistant text message service for fitness businesses." active="" altPath="/de/" monolingual noindex>
   <div class="ast">
     <p class="kicker">Sqwod Assistant · for fitness businesses</p>
     <h1>Terms &amp; Conditions</h1>
-    <p>These terms cover the Sqwod Assistant text message service of Sqwod ({S.company}), United States.</p>
+    <p class="date">Effective {EFFECTIVE}</p>
+    <p>These terms are the agreement between your business and Sqwod ({S.company}, {S.address}, United States) for Sqwod Assistant for fitness businesses. You accept them when you start the assistant.</p>
+
+    <h2>1. The service</h2>
+    <p>Sqwod Assistant tells the owner or manager of a fitness business what needs them, drafts replies and documents, and sends the reminders they ask for, on WhatsApp or by text message. It reads only the accounts you connect.</p>
+
+    <h2>2. Who can use it</h2>
+    <p>The service is for businesses. You must be 18 or over and allowed to act for the business you sign up. You connect only accounts you are allowed to connect.</p>
+
+    <h2>3. You approve, we draft</h2>
+    <p>Emails and documents are drafts. Nothing is sent from your inbox and nothing is changed in your calendar unless you approve that exact draft or change. What is sent in your name is your message, and you are responsible for it.</p>
+
+    <h2>4. The assistant can be wrong</h2>
+    <p>The assistant uses AI. It can misread an email, miss a date or get a number wrong. Read every draft before you approve it, and check anything that matters against the original. The assistant does not give legal, tax, medical or financial advice. It points out dates and quotes what your documents say.</p>
+
+    <h2>5. Price</h2>
+    <p>The pilot is free for 8 weeks. After that the price is 249 US dollars a month for each location, plus any tax that applies. We ask you before the first charge. Without your yes, nothing is charged and the service stops at the end of the pilot.</p>
+
+    <h2>6. Your data</h2>
+    <p>Your data stays yours. Our <a href="/en/assistant/privacy/">Privacy Policy</a> says what we collect and keep. For the data about other people in your accounts (your members, partners and staff), the <a href="/en/assistant/dpa/">Data Processing Agreement</a> applies and is part of these terms.</p>
+
+    <h2>7. Ending</h2>
+    <p>You can stop at any time by deleting your account on your account page or by writing to <a href={`mailto:${S.email}`}>{S.email}</a>. We can end the service with 30 days' notice, or at once if it is misused. After the end we delete your data as the Data Processing Agreement says.</p>
+
+    <h2>8. Our liability</h2>
+    <p>We are liable without limit for intent, for gross negligence, and for injury to life, body or health. Otherwise our total liability is limited to what you paid us in the 12 months before the claim, and to 100 US dollars during the free pilot. We are not liable for lost profit or for a message you approved. Nothing in these terms limits liability that the law does not allow to be limited.</p>
+
+    <h2>9. Changes</h2>
+    <p>If we change these terms in a way that matters, we tell you in your chat with the assistant at least 30 days before. If you do not agree, you can stop before the change takes effect.</p>
+
+    <h2>10. Law</h2>
+    <p>These terms are governed by the laws of the State of Wyoming, United States. Rights that the law of your own country gives you and that cannot be set aside by contract stay in place.</p>
+
     <h2>SMS Terms</h2>
     <ol>
       <li><strong>Program name.</strong> Sqwod Assistant, a service of {S.company}, United States.</li>
@@ -25,7 +59,7 @@ const stop = S.textNumber ? `Text STOP to ${S.textNumber}.` : 'Text STOP to the 
       <li><strong>Not legal, tax or financial advice.</strong> The assistant points out dates and quotes what your documents say. Check anything that matters with a professional.</li>
       <li><strong>Carriers.</strong> Carriers are not liable for delayed or undelivered messages.</li>
     </ol>
-    <p class="links"><a href="/en/assistant/text/">Sqwod Assistant by text message</a> · <a href="/en/assistant/privacy/">Privacy policy</a></p>
+    <p class="links"><a href="/en/assistant/text/">Sqwod Assistant by text message</a> · <a href="/en/assistant/privacy/">Privacy policy</a> · <a href="/en/assistant/dpa/">Data Processing Agreement</a></p>
   </div>
 </Base>
 
@@ -33,6 +67,7 @@ const stop = S.textNumber ? `Text STOP to ${S.textNumber}.` : 'Text STOP to the 
   .ast{max-width:720px;margin:36px auto 64px;padding:0 20px}
   .ast .kicker{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--g3);margin:0 0 10px}
   .ast h1{margin:0 0 14px}
+  .ast .date{margin:0 0 14px;color:var(--g3);font-size:14px}
   .ast h2{margin:30px 0 8px;font-size:20px}
   .ast p,.ast li{line-height:1.65}
   .ast ul,.ast ol{padding-left:22px;margin:0}
