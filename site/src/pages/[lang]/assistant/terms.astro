@@ -1,0 +1,41 @@
+---
+// Terms for the Sqwod Assistant text message service for fitness businesses (US, English only).
+import Base from '../../../layouts/Base.astro';
+import { ASSISTANT as S } from '../../../config/assistant';
+export function getStaticPaths() {
+  return [{ params: { lang: 'en' } }];
+}
+const stop = S.textNumber ? `Text STOP to ${S.textNumber}.` : 'Text STOP to the number you signed up with.';
+---
+<Base lang="en" title="Terms: Sqwod Assistant for fitness businesses | Sqwod" description="Terms for the Sqwod Assistant text message service for fitness businesses." active="" altPath="/de/" monolingual noindex>
+  <div class="ast">
+    <p class="kicker">Sqwod Assistant · for fitness businesses</p>
+    <h1>Terms</h1>
+    <ol>
+      <li><strong>Program name.</strong> Sqwod Assistant, a service of {S.company}, United States.</li>
+      <li><strong>What it is.</strong> A conversational assistant for owners and managers of fitness businesses, by text message: what needs you today, drafts of replies, and reminders you ask for.</li>
+      <li><strong>Message frequency.</strong> It varies with how much you use the service.</li>
+      <li><strong>Cost.</strong> Message and data rates may apply.</li>
+      <li><strong>Opt out.</strong> {stop} You get one confirmation and no further messages.</li>
+      <li><strong>Help.</strong> Text HELP, or write to <a href={`mailto:${S.email}`}>{S.email}</a>.</li>
+      <li><strong>For businesses.</strong> The service is for people acting for a business, aged 18 or over.</li>
+      <li><strong>You approve, we draft.</strong> Emails and documents are drafts. Nothing is sent to anyone else unless you approve that exact draft.</li>
+      <li><strong>Not legal, tax or financial advice.</strong> The assistant points out dates and quotes what your documents say. Check anything that matters with a professional.</li>
+      <li><strong>Carriers.</strong> Carriers are not liable for delayed or undelivered messages.</li>
+    </ol>
+    <p class="links"><a href="/en/assistant/text/">Sqwod Assistant by text message</a> · <a href="/en/assistant/privacy/">Privacy policy</a></p>
+  </div>
+</Base>
+
+<style>
+  .ast{max-width:720px;margin:36px auto 64px;padding:0 20px}
+  .ast .kicker{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--g3);margin:0 0 10px}
+  .ast h1{margin:0 0 14px}
+  .ast h2{margin:30px 0 8px;font-size:20px}
+  .ast p,.ast li{line-height:1.65}
+  .ast ul,.ast ol{padding-left:22px;margin:0}
+  .ast li{margin:0 0 8px}
+  .ast a{color:var(--chalk);text-decoration:underline}
+  .ast .box{border:1px solid var(--line,#333);border-radius:14px;padding:16px 18px;margin:18px 0}
+  .ast .links{margin-top:36px;font-weight:700}
+</style>

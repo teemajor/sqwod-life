@@ -1,0 +1,55 @@
+---
+// Sqwod Assistant for fitness businesses by text message (US only, English only).
+// US carriers read this page before they approve the text number. It must keep showing: who sends, what is sent,
+// how an owner starts, how they stop, message frequency, rates, help, and the links to the privacy policy and the terms.
+import Base from '../../../layouts/Base.astro';
+import { ASSISTANT as S } from '../../../config/assistant';
+export function getStaticPaths() {
+  return [{ params: { lang: 'en' } }];
+}
+const live = Boolean(S.textNumber);
+const start = live ? `Text START to ${S.textNumber}.` : 'Text START to the Sqwod Assistant number. The number is shown here as soon as US carriers have approved it.';
+const stop = live ? `Text STOP to ${S.textNumber} at any time.` : 'Text STOP at any time.';
+---
+<Base lang="en" title="Sqwod Assistant by text message | Sqwod" description="How Sqwod Assistant for fitness businesses works by text message in the United States: how to start, what you get, how to stop." active="" altPath="/de/" monolingual noindex>
+  <div class="ast">
+    <p class="kicker">Sqwod Assistant · for fitness businesses · United States</p>
+    <h1>Sqwod Assistant, by text message.</h1>
+    <p>Sqwod Assistant is a manager for your fitness business. It reads the inbox and the booking system you connect, tells you what needs you, and drafts the replies for you to approve. In the United States it works by text message. There is no app.</p>
+
+    <h2>How to start</h2>
+    <div class="box">
+      <p><strong>{start}</strong></p>
+      <p>By texting START you agree to receive text messages from Sqwod Assistant, a service of {S.company}, at the number you text from. These are replies to your own messages, a short morning summary of what needs you in your business, and the reminders and updates you ask for. Consent is not a condition of buying anything.</p>
+    </div>
+
+    <h2>What to expect</h2>
+    <ul>
+      <li><strong>Who it is for.</strong> Owners and managers of fitness studios and gyms, and the staff they invite. Not for members of the public.</li>
+      <li><strong>How many messages.</strong> Message frequency varies with how much you use it.</li>
+      <li><strong>Cost.</strong> Message and data rates may apply.</li>
+      <li><strong>Stop.</strong> {stop} You get one confirmation and nothing after that.</li>
+      <li><strong>Help.</strong> Text HELP, or write to <a href={`mailto:${S.email}`}>{S.email}</a>.</li>
+      <li><strong>No marketing texts.</strong> We do not send advertising by text message.</li>
+      <li>Carriers are not liable for delayed or undelivered messages.</li>
+    </ul>
+
+    <h2>Who sends the messages</h2>
+    <p>{S.company}, {S.address}, United States. Contact: <a href={`mailto:${S.email}`}>{S.email}</a></p>
+
+    <p class="links"><a href="/en/assistant/privacy/">Privacy policy</a> · <a href="/en/assistant/terms/">Terms</a> · <a href="/en/assistant/">About Sqwod Assistant</a></p>
+  </div>
+</Base>
+
+<style>
+  .ast{max-width:720px;margin:36px auto 64px;padding:0 20px}
+  .ast .kicker{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--g3);margin:0 0 10px}
+  .ast h1{margin:0 0 14px}
+  .ast h2{margin:30px 0 8px;font-size:20px}
+  .ast p,.ast li{line-height:1.65}
+  .ast ul,.ast ol{padding-left:22px;margin:0}
+  .ast li{margin:0 0 8px}
+  .ast a{color:var(--chalk);text-decoration:underline}
+  .ast .box{border:1px solid var(--line,#333);border-radius:14px;padding:16px 18px;margin:18px 0}
+  .ast .links{margin-top:36px;font-weight:700}
+</style>

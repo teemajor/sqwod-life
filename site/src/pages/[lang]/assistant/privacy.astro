@@ -1,0 +1,62 @@
+---
+// Privacy policy for Sqwod Assistant for fitness businesses (text message service, US, English only).
+// Every statement here mirrors what the assistant's own "What your assistant keeps" page says.
+import Base from '../../../layouts/Base.astro';
+import { ASSISTANT as S } from '../../../config/assistant';
+export function getStaticPaths() {
+  return [{ params: { lang: 'en' } }];
+}
+---
+<Base lang="en" title="Privacy policy: Sqwod Assistant for fitness businesses | Sqwod" description="What Sqwod Assistant for fitness businesses collects when you text it, what it is used for, and what never happens to your mobile number." active="" altPath="/de/" monolingual noindex>
+  <div class="ast">
+    <p class="kicker">Sqwod Assistant · for fitness businesses</p>
+    <h1>Privacy policy</h1>
+    <p>This policy covers Sqwod Assistant for fitness businesses, a service of {S.company}, United States. It does not cover the rest of sqwod.life, which has its <a href="/en/datenschutz/">own privacy policy</a>.</p>
+
+    <h2>What we collect</h2>
+    <ul>
+      <li>Your mobile number and the messages you send to the assistant.</li>
+      <li>Your name, your business name and your time zone.</li>
+      <li>From the accounts you choose to connect (your email inbox, your booking system, your calendar): what the assistant needs to tell you what needs you and to draft replies. It reads only the accounts you connect.</li>
+    </ul>
+
+    <h2>What we use it for</h2>
+    <p>To answer you, to tell you what needs you in your business, to draft replies and documents for you to approve, and to send the reminders you ask for. An email goes out from your inbox only after you say yes to that exact draft.</p>
+
+    <h2>What we never do</h2>
+    <ul>
+      <li>We do not sell your mobile number or your messages.</li>
+      <li>We do not share mobile numbers or text message consent with third parties or affiliates for their marketing or promotional purposes.</li>
+      <li>We do not use your emails, your customers' data or your messages to train AI models.</li>
+      <li>We do not send marketing texts.</li>
+      <li>We do not store passwords, cards or bank logins.</li>
+    </ul>
+
+    <h2>Who helps us run the service</h2>
+    <p>A text message provider (Twilio, United States) delivers text messages. An AI provider (Mistral, France) processes text to draft replies, under terms that it does not train on it. The server (DigitalOcean) and the database (Neon) are in Frankfurt, Germany. These providers act on our instructions only.</p>
+
+    <h2>How long we keep it</h2>
+    <p>While your account is active. Working notes built from your email or calendar are deleted after 30 days at most from 1 February 2027, except people you asked the assistant to remember. You can download your data, pause the assistant or delete your account at any time from your account page, or by writing to <a href={`mailto:${S.email}`}>{S.email}</a>.</p>
+
+    <h2>Google user data</h2>
+    <p>When you connect a Google account, the assistant uses your Gmail and Calendar data only to provide the features described here. It is not transferred to others except as needed to provide these features, and it is not used for advertising or to train AI models.</p>
+
+    <h2>Who we are</h2>
+    <p>{S.company}, {S.address}, United States. Contact: <a href={`mailto:${S.email}`}>{S.email}</a></p>
+
+    <p class="links"><a href="/en/assistant/text/">Sqwod Assistant by text message</a> · <a href="/en/assistant/terms/">Terms</a></p>
+  </div>
+</Base>
+
+<style>
+  .ast{max-width:720px;margin:36px auto 64px;padding:0 20px}
+  .ast .kicker{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--g3);margin:0 0 10px}
+  .ast h1{margin:0 0 14px}
+  .ast h2{margin:30px 0 8px;font-size:20px}
+  .ast p,.ast li{line-height:1.65}
+  .ast ul,.ast ol{padding-left:22px;margin:0}
+  .ast li{margin:0 0 8px}
+  .ast a{color:var(--chalk);text-decoration:underline}
+  .ast .box{border:1px solid var(--line,#333);border-radius:14px;padding:16px 18px;margin:18px 0}
+  .ast .links{margin-top:36px;font-weight:700}
+</style>
