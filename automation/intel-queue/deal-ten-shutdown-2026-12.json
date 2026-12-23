@@ -1,12 +1,13 @@
 {
   "id": "deal-ten-shutdown-2026-12",
   "kind": "deal",
-  "status": "pending",
+  "status": "approved",
   "title": "TEN Health & Fitness: shutdown",
   "dealId": "ten-shutdown-2026-12",
   "createdAt": "2026-12-15",
   "flags": [
     "web check is only medium confidence"
   ],
-  "checked": "medium"
+  "checked": "medium",
+  "decidedAt": "2026-12-23T09:40:15.251Z"
 }
