@@ -95,7 +95,7 @@ charts:
     kind: categorical
     categories: ["Gym membership","Online services (website or apps)","Wellness services (e.g., massage)","Individual sports course / class","Sports club membership","Personal trainer","I haven't spent any money on fitness or health services","Other"]
     series:
-      - { name: "Spalte1", points: [0.19,0.1,0.09,0.07,0.07,0.06,0.72,0.01] }
+      - { name: "Spalte1", points: [19,10,9,7,7,6,72,1] }
     note: "Gym membership leads all paid categories at 19%; 72% spent nothing."
     source: "Statista Consumer Insights Share of respondents via Statista"
     url: "https://www.statista.com/study/39583/"
@@ -104,8 +104,8 @@ charts:
     kind: categorical
     categories: ["India","China (Mainland)","United Kingdom","Sweden","Germany","South Korea","Netherlands","United States of America","Canada","Brazil"]
     series:
-      - { name: "Wearables usage", points: [0.5,0.46,0.42,0.37,0.35,0.34,0.34,0.32,0.32,0.28] }
-      - { name: "No wearables usage", points: [0.5,0.54,0.58,0.63,0.65,0.66,0.66,0.68,0.68,0.72] }
+      - { name: "Wearables usage", points: [50,46,42,37,35,34,34,32,32,28] }
+      - { name: "No wearables usage", points: [50,54,58,63,65,66,66,68,68,72] }
     note: "UK at 42% ranks third globally, ahead of Germany, South Korea, Netherlands and the US."
     source: "Statista Consumer Insights via Statista"
     url: "https://www.statista.com/study/39583/"

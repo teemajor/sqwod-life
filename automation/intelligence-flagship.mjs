@@ -22,7 +22,7 @@
  *      INTEL_SIGNING_SECRET, INTEL_WORKER_URL, SQWOD_MODEL (default claude-sonnet-4-6)
  */
 import { readFileSync, readdirSync, writeFileSync, existsSync, mkdirSync, renameSync } from 'node:fs';
-import { noEmDashDoc } from './quality.mjs';
+import { noEmDashDoc, pctPoints } from './quality.mjs';
 import { createHmac } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { dirname, join, basename } from 'node:path';
@@ -245,7 +245,8 @@ function chartYaml(s, st, lang) {
   for (const c of st.charts) {
     const src = s.charts[c.idx]; if (!src) continue;
     lines.push(`  - label: ${q(c.label)}`, `    unit: ${q(c.unit || src.unit)}`, `    kind: ${src.kind}`, `    categories: ${q(src.categories.map(String))}`, '    series:');
-    for (const x of src.series) lines.push(`      - { name: ${q(x.name || '')}, points: ${JSON.stringify(x.values)} }`);
+    const pts = pctPoints(c.unit || src.unit, src.series);
+    src.series.forEach((x, i) => lines.push(`      - { name: ${q(x.name || '')}, points: ${JSON.stringify(pts[i])} }`));
     if (c.note) lines.push(`    note: ${q(c.note)}`);
     lines.push(`    source: ${q((src.source ? src.source + ' via Statista' : 'Statista'))}`, `    url: ${q(`https://www.statista.com/study/${s.studyId}/`)}`);
   }
@@ -257,7 +258,7 @@ function benchmarkYaml(b) {
 }
 function frontmatter(slug, lang, s, st, fresh, bodyMd) {
   const first = s.charts[st.charts[0]?.idx];
-  const series = first && first.kind === 'timeseries' ? ['series:', `  label: ${q(st.charts[0].label)}`, `  unit: ${q(st.charts[0].unit || first.unit)}`, `  points: ${JSON.stringify(first.series[0].values.map((v) => v ?? 0))}`, `  years: ${q(first.categories.map(String))}`] : [];
+  const series = first && first.kind === 'timeseries' ? ['series:', `  label: ${q(st.charts[0].label)}`, `  unit: ${q(st.charts[0].unit || first.unit)}`, `  points: ${JSON.stringify(pctPoints(st.charts[0].unit || first.unit, first.series)[0].map((v) => v ?? 0))}`, `  years: ${q(first.categories.map(String))}`] : [];
   const sources = [`  - { label: ${q(`Statista: ${s.study} (study ${s.studyId})`)}, url: ${q(`https://www.statista.com/study/${s.studyId}/`)} }`, ...fresh.map((f) => `  - { label: ${q(`${f.source}: ${f.label} (${f.period})`)}, url: ${q(f.url)} }`)];
   const figures = (st.figures || []).slice(0, 8).map((f) => { const fr = f.fresh != null ? fresh[f.fresh] : null; return `  - { label: ${q(f.label)}, value: ${q(f.value)}, note: ${q(f.note || '')}, source: ${q(fr ? fr.source : (f.source || 'Statista'))}, url: ${q(fr ? fr.url : `https://www.statista.com/study/${s.studyId}/`)} }`; });
   const note = lang === 'de'
