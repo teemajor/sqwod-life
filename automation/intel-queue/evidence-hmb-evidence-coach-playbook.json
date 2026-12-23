@@ -1,7 +1,7 @@
 {
   "id": "evidence-hmb-evidence-coach-playbook",
   "kind": "evidence",
-  "status": "pending",
+  "status": "approved",
   "slug": "hmb-evidence-coach-playbook",
   "title": "HMB: What the Evidence Supports and What It Does Not",
   "titleDe": "HMB: Was die Evidenz stützt und was nicht",
@@ -19,5 +19,6 @@
     "Trial count (12) is the ClinicalTrials.gov intervention search for 'beta-hydroxy-beta-methylbutyrate', recruiting plus not yet recruiting, checked today. Several are blends or clinical nutrition products. The Redefine record still says 'not yet recruiting' although its registered dates (April to October 2026) have passed, so it may be stale; the article says so.",
     "German version: a few short quotes from English abstracts appear translated inside quotation marks ('gemischt', 'eine Reihe von Unstimmigkeiten'). Longer quotes were turned into indirect speech.",
     "topic is 'supplements', hero.kind 'bars', conversion 'products' (from the queue). publishedAt, updatedAt and asOf are quoted strings."
-  ]
+  ],
+  "decidedAt": "2026-12-23T09:36:45.829Z"
 }
