@@ -1,10 +1,11 @@
 {
   "id": "deal-bodyset-acquisition-2026-12",
   "kind": "deal",
-  "status": "pending",
+  "status": "approved",
   "title": "Bodyset: acquisition",
   "dealId": "bodyset-acquisition-2026-12",
   "createdAt": "2026-12-15",
   "flags": [],
-  "checked": "high"
+  "checked": "high",
+  "decidedAt": "2026-12-23T09:40:46.084Z"
 }
