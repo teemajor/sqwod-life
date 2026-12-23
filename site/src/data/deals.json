@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22",
+  "generatedAt": "2026-12-23",
   "fx": {
     "USD": 1,
     "EUR": 1.08,
@@ -18,6 +18,42 @@
   },
   "mergeDays": 60,
   "deals": [
+    {
+      "date": "2026-12-23",
+      "entity": "Create Wellness",
+      "kind": "raise",
+      "amount": "$20 million",
+      "amountUsd": 20000000,
+      "currency": "USD",
+      "approx": false,
+      "note": "Create Wellness raised a $20 million Series B to expand creatine gummies and powders.",
+      "url": "https://insider.fitt.co/apothekary-launches-liquid-creatine/",
+      "source": "Fitt Insider",
+      "issue": "/en/daily/2026-12-23",
+      "region": "North America",
+      "category": "Nutrition & supplements",
+      "id": "create-raise-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-23",
+          "url": "https://insider.fitt.co/apothekary-launches-liquid-creatine/",
+          "issue": "/en/daily/2026-12-23"
+        }
+      ],
+      "country": "United States",
+      "investors": [
+        "Alliance Consumer Growth",
+        "Impact Capital",
+        "Unilever Ventures"
+      ],
+      "leads": [
+        "Alliance Consumer Growth"
+      ],
+      "noteDe": "Create Wellness sammelte 20 Millionen Dollar in einer Series-B-Runde, um Kreatin-Gummis und Pulver auszubauen.",
+      "checked": "high",
+      "status": "pending",
+      "reason": "new"
+    },
     {
       "date": "2026-12-21",
       "entity": "Positive Hotel",

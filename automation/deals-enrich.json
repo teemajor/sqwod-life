@@ -952,5 +952,31 @@
     "primarySource": false,
     "confidence": "high",
     "checkedAt": "2026-12-21"
+  },
+  "create-raise-2026-12": {
+    "id": "create-raise-2026-12",
+    "company": "Create Wellness",
+    "dealCountry": "United States",
+    "category": "Nutrition & supplements",
+    "relevant": true,
+    "oneLineEn": "Create Wellness raised a $20 million Series B to expand creatine gummies and powders.",
+    "oneLineDe": "Create Wellness sammelte 20 Millionen Dollar in einer Series-B-Runde, um Kreatin-Gummis und Pulver auszubauen.",
+    "amount": "$20 million",
+    "amountIs": "round",
+    "investors": [
+      "Alliance Consumer Growth",
+      "Impact Capital",
+      "Unilever Ventures"
+    ],
+    "leadInvestors": [
+      "Alliance Consumer Growth"
+    ],
+    "acquirer": "",
+    "announcedOn": "2026-03-30",
+    "dealStatus": "done",
+    "url": "https://finance.yahoo.com/sectors/healthcare/articles/create-wellness-announces-significant-growth-160000073.html",
+    "primarySource": true,
+    "confidence": "high",
+    "checkedAt": "2026-12-23"
   }
 }
