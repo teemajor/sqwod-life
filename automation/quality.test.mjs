@@ -1,7 +1,7 @@
 // Guard tests for the Sqwod Daily pipeline. Run: node automation/quality.test.mjs
 // Each case is a real defect from the 3 to 16 Oct 2026 issues.
 import assert from 'node:assert/strict';
-import { noEmDash, noEmDashDoc, phraseProblems, isObituary, stripPhrases, isGoogleNews, linkFirstMentions } from './quality.mjs';
+import { noEmDash, noEmDashDoc, phraseProblems, isObituary, stripPhrases, isGoogleNews, linkFirstMentions, pctPoints } from './quality.mjs';
 import { isOnBrand } from './onbrand.mjs';
 
 const t = (name, fn) => { try { fn(); console.log('ok  ', name); } catch (e) { console.error('FAIL', name, '\n     ', e.message); process.exitCode = 1; } };
@@ -101,3 +101,9 @@ t('outlet names with dots are matched literally', () => {
   assert.equal(linkFirstMentions('Per News.com.au today.', [{ name: 'News.com.au', url: 'https://n.example' }]), 'Per [News.com.au](https://n.example) today.');
   assert.equal(linkFirstMentions('Per NewsXcomXau today.', [{ name: 'News.com.au', url: 'https://n.example' }]), 'Per NewsXcomXau today.');
 });
+
+// 23 Dec 2026: a Statista sheet stored shares as 0.19 and the report shipped "0.19 %", failing check:charts on main.
+t('fraction shares under a % unit become percentages', () =>
+  assert.deepEqual(pctPoints('% of respondents', [{ values: [0.19, 0.1, null, 0.72] }, { values: [0.5, 0.07] }]), [[19, 10, null, 72], [50, 7]]));
+t('real percentages are left alone', () => assert.deepEqual(pctPoints('%', [{ values: [19, 0.5, 72] }]), [[19, 0.5, 72]]));
+t('non-percent units are left alone', () => assert.deepEqual(pctPoints('$bn', [{ values: [0.19, 0.5] }]), [[0.19, 0.5]]));

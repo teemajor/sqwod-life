@@ -225,3 +225,11 @@ export function linkFirstMentions(body, links) {
   }
   return lines.join('\n');
 }
+
+// Statista sheets sometimes store shares as fractions (0.19 for 19%). Under a "%" unit that prints "0.19 %".
+// Same rule as site/scripts/check-charts.mjs: if every value of a % chart is 0-1, scale the whole chart by 100.
+export function pctPoints(unit, series) {
+  const all = series.flatMap((x) => x.values.filter((v) => v != null));
+  const frac = /%|prozent|percent/i.test(unit || '') && all.length >= 2 && all.every((v) => v >= 0 && v <= 1) && all.some((v) => v > 0);
+  return series.map((x) => (frac ? x.values.map((v) => (v == null ? v : +(v * 100).toFixed(4))) : x.values));
+}
