@@ -1,81 +1,5 @@
 [
   {
-    "date": "2026-12-01",
-    "key": "clubs win personal training clients on relationships",
-    "tokens": [
-      "clubs",
-      "personal",
-      "training",
-      "clients",
-      "relationships"
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "key": "nrg gyms secures 10m further investment from puma to power u",
-    "tokens": [
-      "gyms",
-      "secures",
-      "further",
-      "investment",
-      "puma",
-      "power",
-      "expansion"
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "key": "egym skillcourt brainage in der branded member app",
-    "tokens": [
-      "egym",
-      "skillcourt",
-      "brainage",
-      "branded",
-      "member"
-    ],
-    "entities": [
-      "EGYM"
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "key": "budget gym operator nrg gyms raises 10m to fund expansion to",
-    "tokens": [
-      "budget",
-      "operator",
-      "gyms",
-      "raises",
-      "fund",
-      "expansion",
-      "sites"
-    ],
-    "deal": "£10m"
-  },
-  {
-    "date": "2026-12-01",
-    "key": "xenom expands to paris broadens appeal to everyday gymgoers",
-    "tokens": [
-      "xenom",
-      "expands",
-      "paris",
-      "broadens",
-      "appeal",
-      "everyday",
-      "goers"
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "key": "eckdaten der deutschen fitnesswirtschaft 2027 befragung",
-    "tokens": [
-      "eckdaten",
-      "deutschen",
-      "fitnesswirtschaft",
-      "2027",
-      "befragung"
-    ]
-  },
-  {
     "date": "2026-12-02",
     "key": "whoop automates strength training",
     "tokens": [
@@ -1544,6 +1468,76 @@
       "opens",
       "door",
       "referrals"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "key": "175 years a legacy of community health and belonging",
+    "tokens": [
+      "years",
+      "legacy",
+      "community",
+      "health",
+      "belonging"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "key": "beyond the workout how outcomes tracking is becoming the new",
+    "tokens": [
+      "beyond",
+      "workout",
+      "outcomes",
+      "tracking",
+      "becoming",
+      "retention",
+      "tool"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "key": "apothkary launches liquid creatine",
+    "tokens": [
+      "apothekary",
+      "launches",
+      "liquid",
+      "creatine"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "key": "bridgwater fitness studio raises 3110 with 24 hours of class",
+    "tokens": [
+      "bridgwater",
+      "studio",
+      "raises",
+      "hours",
+      "classes"
+    ],
+    "deal": "£3,110"
+  },
+  {
+    "date": "2026-12-23",
+    "key": "private equity wants fitness operators who can prove it",
+    "tokens": [
+      "private",
+      "equity",
+      "wants",
+      "operators",
+      "prove"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "key": "the edges memberfirst tech strategy with john english",
+    "tokens": [
+      "edge",
+      "member",
+      "first",
+      "tech",
+      "strategy",
+      "john",
+      "english"
     ]
   }
 ]
