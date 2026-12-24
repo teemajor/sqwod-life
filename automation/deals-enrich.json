@@ -978,5 +978,25 @@
     "primarySource": true,
     "confidence": "high",
     "checkedAt": "2026-12-23"
+  },
+  "sensei-acquisition-2026-12": {
+    "id": "sensei-acquisition-2026-12",
+    "company": "Sensei",
+    "dealCountry": "United States",
+    "category": "Health & longevity",
+    "relevant": true,
+    "oneLineEn": "Montage International acquired Larry Ellison's luxury wellness and longevity brand Sensei.",
+    "oneLineDe": "Montage International hat Larry Ellisons Luxus-Wellness- und Longevity-Marke Sensei übernommen.",
+    "amount": "",
+    "amountIs": "undisclosed",
+    "investors": [],
+    "leadInvestors": [],
+    "acquirer": "Montage International",
+    "announcedOn": "2026-12-22",
+    "dealStatus": "done",
+    "url": "https://www.globenewswire.com/news-release/2026/12/23/3427175/0/en/montage-international-announces-plans-to-expand-its-portfolio-with-acquisition-of-luxury-wellness-brand-sensei.html",
+    "primarySource": true,
+    "confidence": "high",
+    "checkedAt": "2026-12-24"
   }
 }
