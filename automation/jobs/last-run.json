@@ -1,11 +1,11 @@
 {
- "startedAt": "2026-12-17T20:06:17.304Z",
+ "startedAt": "2026-12-24T20:56:10.445Z",
  "sinceDays": 14,
  "sources": {
   "ba": {
    "enabled": true,
-   "fetched": 433,
-   "kept": 345,
+   "fetched": 390,
+   "kept": 288,
    "diag": {
     "tried": [
      {
@@ -17,44 +17,61 @@
        "size",
        "facetten"
       ],
-      "maxErgebnisse": 95,
+      "maxErgebnisse": 91,
       "items": 50,
       "sample": {
        "stellenangebotsart": "ARBEIT",
-       "stellenangebotsTitel": "Fitnesstrainer/in",
-       "quereinstiegGeeignet": false,
+       "stellenangebotsTitel": "Fitnesstrainer",
        "arbeitszeitSchichtNachtWochenende": false,
-       "arbeitszeitTeilzeitAbend": false,
-       "arbeitszeitTeilzeitNachmittag": false,
-       "arbeitszeitTeilzeitVormittag": false,
+       "arbeitszeitTeilzeitAbend": true,
+       "arbeitszeitTeilzeitNachmittag": true,
+       "arbeitszeitTeilzeitVormittag": true,
        "arbeitszeitTeilzeitFlexibel": false,
-       "arbeitszeitVollzeit": true,
+       "arbeitszeitVollzeit": false,
        "eintrittszeitraum": {
-        "von": "2026-12-21"
+        "von": "2026-12-23"
        },
-       "verguetungsangabe": "KEINE_ANGABEN",
+       "verguetungsangabe": "STUNDENLOHN",
+       "artDerVerguetung": "FESTGEHALT",
+       "festgehalt": 14.9,
        "vertragsdauer": "UNBEFRISTET",
-       "istGeringfuegigeBeschaeftigung": false,
+       "istGeringfuegigeBeschaeftigung": true,
        "stellenlokationen": [
         {
          "adresse": {
-          "plz": "7400",
-          "ort": "Oberwart",
-          "region": "BURGENLAND",
-          "land": "OESTERREICH"
-         }
+          "strasse": "Breite Str.",
+          "hausnummer": "118",
+          "plz": "26919",
+          "ort": "Brake (Unterweser)",
+          "region": "NIEDERSACHSEN",
+          "land": "DEUTSCHLAND"
+         },
+         "breite": 53.3257645,
+         "laenge": 8.4719054
+        },
+        {
+         "adresse": {
+          "strasse": "Lange Strasse",
+          "hausnummer": "1",
+          "plz": "26935",
+          "ort": "Stadland",
+          "ortsteil": "Rodenkirchen",
+          "region": "NIEDERSACHSEN",
+          "land": "DEUTSCHLAND"
+         },
+         "breite": 53.4027599,
+         "laenge": 8.456112
         }
        ],
-       "homeofficemoeglich": false,
        "veroeffentlichungszeitraum": {
-        "von": "2026-12-16"
+        "von": "2026-12-23"
        },
-       "datumErsteVeroeffentlichung": "2026-12-16",
-       "aenderungsdatum": "2026-12-16T17:04:51.429",
-       "externeURL": "https://jobs.ams.at/public/emps/jobs/d2b571f9-8e31-36fe-99a7-2f9007419bbe",
+       "datumErsteVeroeffentlichung": "2026-12-23",
+       "aenderungsdatum": "2026-12-23T23:56:50.292",
        "hauptberuf": "Fitnesstrainer/in",
-       "firma": "Opitz Fitness GmbH",
-       "referenznummer": "11949-17449004-S",
+       "firma": "physiofitness das Gesundheitskonzept GbR Brake",
+       "arbeitgeberKundennummerHash": "5zl4ZMASApEO-Dpno5GwHpkSkRUUn6hg6HIkBQbfpyU=",
+       "referenznummer": "10001-1004203634-S",
        "alleBerufe": [
         "Fitnesstrainer/in"
        ]
@@ -65,7 +82,6 @@
     "itemKeys": [
      "stellenangebotsart",
      "stellenangebotsTitel",
-     "quereinstiegGeeignet",
      "arbeitszeitSchichtNachtWochenende",
      "arbeitszeitTeilzeitAbend",
      "arbeitszeitTeilzeitNachmittag",
@@ -74,28 +90,29 @@
      "arbeitszeitVollzeit",
      "eintrittszeitraum",
      "verguetungsangabe",
+     "artDerVerguetung",
+     "festgehalt",
      "vertragsdauer",
      "istGeringfuegigeBeschaeftigung",
      "stellenlokationen",
-     "homeofficemoeglich",
      "veroeffentlichungszeitraum",
      "datumErsteVeroeffentlichung",
      "aenderungsdatum",
-     "externeURL",
      "hauptberuf",
      "firma",
+     "arbeitgeberKundennummerHash",
      "referenznummer",
      "alleBerufe"
     ],
     "pay": {
-     "KEINE_ANGABEN": 363,
-     "JAHRESGEHALT": 37,
-     "STUNDENLOHN": 33
+     "KEINE_ANGABEN": 332,
+     "JAHRESGEHALT": 32,
+     "STUNDENLOHN": 26
     },
     "detail": {
-     "wanted": 28,
-     "fetched": 28,
-     "withFigure": 28,
+     "wanted": 24,
+     "fetched": 24,
+     "withFigure": 24,
      "textOnly": 0,
      "failed": 0,
      "path": "/pc/v4/jobdetails/",
@@ -123,6 +140,10 @@
       "istBetreut",
       "hauptberuf",
       "hauptberufId",
+      "alternativBeruf1",
+      "alternativBeruf1Id",
+      "alternativBeruf2",
+      "alternativBeruf2Id",
       "firma",
       "arbeitgeberKundennummerHash",
       "allianzpartnerUrl",
@@ -132,8 +153,8 @@
      "samples": [
       "35.000 € – 40.000 € / Jahr (Arbeitsagentur)",
       "18,5 € – 22,5 € / Std. (Arbeitsagentur)",
+      "14,9 € / Std. (Arbeitsagentur)",
       "15.187,76 € – 18.433,27 € / Jahr (Arbeitsagentur)",
-      "7.236 € – 16.200 € / Jahr (Arbeitsagentur)",
       "7.800 € – 14.400 € / Jahr (Arbeitsagentur)",
       "18.000 € – 36.000 € / Jahr (Arbeitsagentur)"
      ]
@@ -142,8 +163,8 @@
   },
   "adzuna": {
    "enabled": true,
-   "fetched": 483,
-   "kept": 321
+   "fetched": 488,
+   "kept": 347
   },
   "career-page": {
    "enabled": true,
@@ -176,12 +197,12 @@
  },
  "hosts": {
   "rest.arbeitsagentur.de": {
-   "requests": 68,
+   "requests": 63,
    "failures": 0,
    "errors": []
   },
   "api.adzuna.com": {
-   "requests": 15,
+   "requests": 16,
    "failures": 0,
    "errors": []
   },
@@ -226,9 +247,11 @@
    "errors": []
   },
   "functionhealth.com": {
-   "requests": 1,
+   "requests": 0,
    "failures": 0,
-   "errors": []
+   "errors": [
+    "robots.txt disallows /careers"
+   ]
   },
   "garmin.com": {
    "requests": 1,
@@ -259,10 +282,8 @@
   },
   "jobs.lifesum.com": {
    "requests": 1,
-   "failures": 1,
-   "errors": [
-    "HTTP 404 /"
-   ]
+   "failures": 0,
+   "errors": []
   },
   "playlist.com": {
    "requests": 1,
@@ -275,11 +296,10 @@
    "errors": []
   },
   "myequilibria.com": {
-   "requests": 0,
-   "failures": 0,
+   "requests": 1,
+   "failures": 1,
    "errors": [
-    "robots.txt: This operation was aborted",
-    "robots.txt disallows /careers"
+    "HTTP 404 /careers"
    ]
   },
   "boards-api.greenhouse.io": {
@@ -345,12 +365,9 @@
    "errors": []
   },
   "careers.ulta.com": {
-   "requests": 0,
+   "requests": 1,
    "failures": 0,
-   "errors": [
-    "robots.txt: This operation was aborted",
-    "robots.txt disallows /careers/"
-   ]
+   "errors": []
   },
   "careers.hellofresh.com": {
    "requests": 1,
@@ -446,8 +463,11 @@
   },
   "ats.rippling.com": {
    "requests": 2,
-   "failures": 0,
-   "errors": []
+   "failures": 2,
+   "errors": [
+    "HTTP 403 /fluidlogic/jobs",
+    "HTTP 403 /rugiet/jobs"
+   ]
   },
   "forward.com": {
    "requests": 1,
@@ -651,7 +671,7 @@
    "errors": []
   },
   "www.dssv.de": {
-   "requests": 3,
+   "requests": 2,
    "failures": 0,
    "errors": []
   },
@@ -739,18 +759,18 @@
   ]
  },
  "found": {
-  "fetchedAfterGate": 666,
+  "fetchedAfterGate": 635,
   "unique": 321,
-  "withPay": 32
+  "withPay": 35
  },
  "summary": {
-  "live": 321,
-  "newThisWeek": 223,
-  "withPay": 32,
-  "newWithPay": 24,
-  "hostsFailed": 3,
+  "live": 436,
+  "newThisWeek": 112,
+  "withPay": 51,
+  "newWithPay": 19,
+  "hostsFailed": 4,
   "sourcesFailed": []
  },
- "finishedAt": "2026-12-17T20:16:09.438Z",
- "payLinesAppended": 24
+ "finishedAt": "2026-12-24T21:02:36.281Z",
+ "payLinesAppended": 19
 }
