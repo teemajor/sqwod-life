@@ -1,81 +1,5 @@
 [
   {
-    "date": "2026-12-03",
-    "key": "2026 global retention report",
-    "tokens": [
-      "2026",
-      "global",
-      "retention"
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "key": "women fuel the energy drink boom",
-    "tokens": [
-      "women",
-      "fuel",
-      "energy",
-      "drink",
-      "boom"
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "key": "global wellness economy hits 75 trillion as beauty leads gro",
-    "tokens": [
-      "global",
-      "economy",
-      "hits",
-      "trillion",
-      "beauty",
-      "leads",
-      "growth"
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "key": "irish wellness brand tavo raises 160k plans european push",
-    "tokens": [
-      "irish",
-      "brand",
-      "tavo",
-      "raises",
-      "160k",
-      "european",
-      "push"
-    ],
-    "deal": "€160k"
-  },
-  {
-    "date": "2026-12-03",
-    "key": "vesta software group acquires virtuagym eyes ai expansion",
-    "tokens": [
-      "vesta",
-      "software",
-      "group",
-      "acquires",
-      "virtuagym",
-      "eyes",
-      "expansion"
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "key": "oura ring 5 cyber monday save 25  free membership",
-    "tokens": [
-      "oura",
-      "ring",
-      "cyber",
-      "monday",
-      "save",
-      "free",
-      "membership"
-    ],
-    "entities": [
-      "Oura"
-    ]
-  },
-  {
     "date": "2026-12-04",
     "key": "neu im vorteilsclub thekenkarten von easy fitpass fr euer st",
     "tokens": [
@@ -1540,6 +1464,87 @@
       "brand",
       "shrinks",
       "resort"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "key": "atn insights top cycling studios fill 92 of classes but firs",
+    "tokens": [
+      "insights",
+      "cycling",
+      "studios",
+      "fill",
+      "classes",
+      "first",
+      "time",
+      "client",
+      "retention",
+      "slipping"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "key": "first look jab boxing unveils luxury london performance club",
+    "tokens": [
+      "first",
+      "look",
+      "boxing",
+      "unveils",
+      "luxury",
+      "london",
+      "performance",
+      "club"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "key": "montage international announces plans to expand its portfoli",
+    "tokens": [
+      "montage",
+      "international",
+      "announces",
+      "expand",
+      "portfolio",
+      "acquisition",
+      "luxury",
+      "brand",
+      "sensei"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "key": "the pavilions expands revv wellness brand internationally",
+    "tokens": [
+      "pavilions",
+      "expands",
+      "revivo",
+      "brand",
+      "internationally"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "key": "genderte ffnungszeiten ber die feiertage",
+    "tokens": [
+      "geanderte",
+      "offnungszeiten",
+      "uber",
+      "feiertage"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "key": "david protein launches new cinnamon cereal protein milkshake",
+    "tokens": [
+      "david",
+      "protein",
+      "launches",
+      "cinnamon",
+      "cereal",
+      "milkshake"
+    ],
+    "entities": [
+      "David Protein"
     ]
   }
 ]
