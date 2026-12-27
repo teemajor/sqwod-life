@@ -998,5 +998,25 @@
     "primarySource": true,
     "confidence": "high",
     "checkedAt": "2026-12-24"
+  },
+  "integrated-valuation-2026-12": {
+    "id": "integrated-valuation-2026-12",
+    "company": "Integrated Wellness Acquisition Corp.",
+    "dealCountry": "United States",
+    "category": "Other",
+    "relevant": false,
+    "oneLineEn": "SPAC shell company traded OTC; market cap snapshot, no deal announced.",
+    "oneLineDe": "SPAC-Mantelgesellschaft an der OTC gehandelt; Marktkapitalisierung, kein Deal angekündigt.",
+    "amount": "",
+    "amountIs": "valuation",
+    "investors": [],
+    "leadInvestors": [],
+    "acquirer": "",
+    "announcedOn": "",
+    "dealStatus": "rumour",
+    "url": "https://stockanalysis.com/quote/otc/WELNF/market-cap/",
+    "primarySource": false,
+    "confidence": "low",
+    "checkedAt": "2026-12-27"
   }
 }
