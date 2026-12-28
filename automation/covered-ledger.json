@@ -1,88 +1,5 @@
 [
   {
-    "date": "2026-12-06",
-    "key": "cymbiotika raises 50m",
-    "tokens": [
-      "cymbiotika",
-      "raises"
-    ],
-    "deal": "$50m"
-  },
-  {
-    "date": "2026-12-06",
-    "key": "la gym member reports alleged hate crime  planet fitness res",
-    "tokens": [
-      "member",
-      "reports",
-      "alleged",
-      "hate",
-      "crime",
-      "planet",
-      "responds",
-      "canceling",
-      "membership",
-      "witness",
-      "recorded"
-    ],
-    "entities": [
-      "Planet Fitness"
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "key": "britains proposed workplace health system opens up opportuni",
-    "tokens": [
-      "britain",
-      "proposed",
-      "workplace",
-      "health",
-      "system",
-      "opens",
-      "opportunities",
-      "operators"
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "key": "elixinol wellness scraps 25m vitable acquisition after parti",
-    "tokens": [
-      "elixinol",
-      "scraps",
-      "vitable",
-      "acquisition",
-      "parties",
-      "fail",
-      "reach",
-      "agreement"
-    ],
-    "deal": "$2.5m"
-  },
-  {
-    "date": "2026-12-06",
-    "key": "foodmarble lands 89m to decode digestive health",
-    "tokens": [
-      "foodmarble",
-      "lands",
-      "decode",
-      "digestive",
-      "health"
-    ],
-    "deal": "$8.9m"
-  },
-  {
-    "date": "2026-12-06",
-    "key": "perkville adds referral campaign tracking for gyms and fitne",
-    "tokens": [
-      "perkville",
-      "adds",
-      "referral",
-      "campaign",
-      "tracking",
-      "gyms",
-      "studios"
-    ]
-  },
-  {
     "date": "2026-12-07",
     "key": "how much running do you actually do at runningman",
     "tokens": [
@@ -1568,6 +1485,94 @@
     ],
     "entities": [
       "Garmin"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "key": "retail residential or corporate which landlord is right for ",
+    "tokens": [
+      "retail",
+      "residential",
+      "corporate",
+      "which",
+      "landlord",
+      "right",
+      "studio"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "key": "macbook neo and oura ring 5 standout gadgets of 2026 as test",
+    "tokens": [
+      "macbook",
+      "oura",
+      "ring",
+      "standout",
+      "gadgets",
+      "2026",
+      "tested",
+      "consumer",
+      "tech",
+      "editor"
+    ],
+    "entities": [
+      "Oura"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "key": "gymnation to build its own social network in drive to tackle",
+    "tokens": [
+      "gymnation",
+      "build",
+      "social",
+      "network",
+      "drive",
+      "tackle",
+      "member",
+      "attrition"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "key": "from a mumbai living room to huls acquisition how aartis ozi",
+    "tokens": [
+      "mumbai",
+      "living",
+      "room",
+      "acquisition",
+      "aarti",
+      "oziva",
+      "emerged",
+      "powerhouse"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "key": "inside fit brands latest milestone boutique pilates brand fs",
+    "tokens": [
+      "inside",
+      "brand",
+      "latest",
+      "milestone",
+      "boutique",
+      "pilates"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "key": "serco leisure sets sights on 100 sites as steve nelson outli",
+    "tokens": [
+      "serco",
+      "leisure",
+      "sets",
+      "sights",
+      "sites",
+      "steve",
+      "nelson",
+      "outlines",
+      "health",
+      "ambitions"
     ]
   }
 ]
