@@ -181,16 +181,18 @@
       "status": "drafted (awaiting review)",
       "slug": "hmb-evidence-coach-playbook",
       "date": "2026-12-14"
-    }
-  ],
-  "queue": [
+    },
     {
       "topic": "Training volume — how many sets a week actually change anything",
       "pillar": "move",
       "conversion": "sqwod-os",
       "angle": "method; the dose-response meta-analyses, where the curve flattens, and how to programme it without burning a client out",
-      "status": "pending"
-    },
+      "status": "drafted (awaiting review)",
+      "slug": "training-volume-evidence-coach-playbook",
+      "date": "2026-12-28"
+    }
+  ],
+  "queue": [
     {
       "topic": "Grip strength & VO2max as longevity markers — what coaches should actually measure",
       "pillar": "signal",

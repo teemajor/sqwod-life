@@ -1,0 +1,24 @@
+{
+  "id": "evidence-training-volume-evidence-coach-playbook",
+  "kind": "evidence",
+  "status": "pending",
+  "slug": "training-volume-evidence-coach-playbook",
+  "title": "Training Volume: How Many Sets a Week Actually Change Anything",
+  "titleDe": "Trainingsvolumen: Wie viele Sätze pro Woche wirklich etwas ändern",
+  "createdAt": "2026-12-28",
+  "sourceCount": 16,
+  "idCoverage": "15 of 16 sources with PMID (the 16th is the ClinicalTrials.gov registry search)",
+  "warnings": [
+    "All numbers come from PubMed abstracts, not full texts. The newest and most important paper (Pelland 2026, PMID 41343037) gives no set numbers in its abstract, so the article does not say where its curve flattens. If you have the full text and want a concrete 'X sets' figure from it, add it by hand.",
+    "The '12 to 20 weekly sets' plateau for trained lifters rests on one small systematic review (Baz-Valle 2022, 7 RCTs, young trained men only) plus one 31-person trial (Enes 2024). I graded it moderate. Nearly all hypertrophy evidence is in young men; Pelland's sample was 79% male, average age 25.",
+    "No analysis found a volume at which results get worse. The article says so plainly and calls the 'junk volume' threshold unproven. Check you are comfortable with that line, it contradicts popular coaching content.",
+    "Registry count (56) is the ClinicalTrials.gov intervention search 'resistance training volume', recruiting plus not yet recruiting, run today through the registry connector. Please click the source link once to confirm the website shows the same number. Most of the 56 are therapy trials; 'we found two that compare doses' is my own title screen, not a registry figure, and the Pittsburgh trial (NCT06619444) came from a separate title search. The fibromyalgia trial record was last verified July 2025 and may be stale.",
+    "The 'too much volume' section is graded weak. It rests on one systematic review (Grandou 2020). The sentence that the dose-response papers do not report dropout is based on their abstracts only. The article gives no injury data because I found none tied to set volume.",
+    "Playbook advice to 'add sets only when progress stalls' and 'cut sets before load' is my coaching reading of the evidence, not a tested protocol. The maintenance claim comes from a single trial (Bickel 2011, 70 adults) and did not hold for muscle size in adults aged 60 to 75; the article says so.",
+    "Radaelli 2025 (older adults) defines volume as sessions x exercises x sets in thirds, not sets per muscle; the article flags this. Its abstract contains one inconsistent number for walking speed, which I left out.",
+    "Momma 2022 (mortality, 30 to 60 minutes a week) is observational cohort data. The article labels it as association, not proof.",
+    "Left out on purpose: Krieger 2009 (single vs multiple sets for strength, PMID 19661829), Schoenfeld 2019 frequency meta-analysis (PMID 30558493), Iversen 2021 time-efficient training review (PMID 34125411, recommends at least 4 weekly sets per muscle), Bernárdez-Vázquez 2022 umbrella review (PMID 35873210, 'at least 10 sets per week'). All verified in PubMed; add any of them if you want more depth.",
+    "German version: one translated term from an English abstract appears in quotation marks ('vernachlässigbar'); longer quotes were turned into indirect speech. English version quotes two short phrases verbatim from abstracts.",
+    "Formatting: 6 figures as the task specifies (the menstrual-cycle template has 7). topic is 'training', hero.kind 'bars', conversion 'sqwod-os' (from the queue). publishedAt, updatedAt and asOf are quoted strings. A verdict block is included, modelled on the HMB article."
+  ]
+}
