@@ -1018,5 +1018,25 @@
     "primarySource": false,
     "confidence": "low",
     "checkedAt": "2026-12-27"
+  },
+  "oziva-acquisition-2026-12": {
+    "id": "oziva-acquisition-2026-12",
+    "company": "OZiva",
+    "dealCountry": "India",
+    "category": "Nutrition & supplements",
+    "relevant": true,
+    "oneLineEn": "Hindustan Unilever acquired the remaining 49% stake in OZiva for Rs 824 crore, taking full ownership.",
+    "oneLineDe": "Hindustan Unilever erwarb die verbleibenden 49 % an OZiva für 824 Crore Rupien und übernahm damit die volle Kontrolle.",
+    "amount": "Rs 824 crore",
+    "amountIs": "round",
+    "investors": [],
+    "leadInvestors": [],
+    "acquirer": "Hindustan Unilever",
+    "announcedOn": "2026-02-12",
+    "dealStatus": "done",
+    "url": "https://www.hul.co.in/news/press-releases/2026/hul-invests-rs-824-crores-to-acquire-remaining-49-stake-in-zywie-ventures-oziva-divests-198-holding-in-nutritionalab/",
+    "primarySource": true,
+    "confidence": "high",
+    "checkedAt": "2026-12-28"
   }
 }

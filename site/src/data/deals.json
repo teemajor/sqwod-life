@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27",
+  "generatedAt": "2026-12-28",
   "fx": {
     "USD": 1,
     "EUR": 1.08,
@@ -18,6 +18,35 @@
   },
   "mergeDays": 60,
   "deals": [
+    {
+      "date": "2026-12-28",
+      "entity": "OZiva",
+      "kind": "acquisition",
+      "amount": "Rs 824 crore",
+      "amountUsd": 98880000,
+      "currency": "INR",
+      "approx": false,
+      "note": "Hindustan Unilever acquired the remaining 49% stake in OZiva for Rs 824 crore, taking full ownership.",
+      "url": "https://indianexpress.com/article/cities/chandigarh/aarti-gill-oziva-journey-from-rs-20-lakh-debt-to-hul-acquisition-giga-capital-and-shark-tank-india-season-6-11023185/",
+      "source": "The Indian Express",
+      "issue": "/en/daily/2026-12-28",
+      "region": "Asia-Pacific",
+      "category": "Nutrition & supplements",
+      "id": "oziva-acquisition-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-28",
+          "url": "https://indianexpress.com/article/cities/chandigarh/aarti-gill-oziva-journey-from-rs-20-lakh-debt-to-hul-acquisition-giga-capital-and-shark-tank-india-season-6-11023185/",
+          "issue": "/en/daily/2026-12-28"
+        }
+      ],
+      "country": "India",
+      "acquirer": "Hindustan Unilever",
+      "noteDe": "Hindustan Unilever erwarb die verbleibenden 49 % an OZiva für 824 Crore Rupien und übernahm damit die volle Kontrolle.",
+      "checked": "high",
+      "status": "pending",
+      "reason": "new"
+    },
     {
       "date": "2026-12-27",
       "entity": "Integrated Wellness Acquisition Corp.",
@@ -41,7 +70,7 @@
         }
       ],
       "status": "pending",
-      "reason": "new"
+      "reason": "queue: pending"
     },
     {
       "date": "2026-12-24",
