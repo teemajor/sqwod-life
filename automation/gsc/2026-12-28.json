@@ -1,0 +1,162 @@
+{
+  "site": "sc-domain:sqwod.life",
+  "window": {
+    "start": "2026-11-27",
+    "end": "2026-12-25",
+    "days": 28
+  },
+  "generatedAt": "2026-12-28T06:31:40.763Z",
+  "totals": {
+    "clicks": 0,
+    "impressions": 7,
+    "ctr": 0,
+    "queries": 5,
+    "pages": 4
+  },
+  "topQueries": [
+    {
+      "query": "sqwod pod",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "query": "price history workout",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 58
+    },
+    {
+      "query": "skwod",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 51
+    },
+    {
+      "query": "sq nutrition",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 77
+    },
+    {
+      "query": "workout price history",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 43
+    }
+  ],
+  "topPages": [
+    {
+      "page": "https://sqwod.life/de/",
+      "lang": "de",
+      "clicks": 1,
+      "impressions": 9,
+      "ctr": 11.1,
+      "position": 2
+    },
+    {
+      "page": "https://sqwod.life/en/intelligence/deals/",
+      "lang": "en",
+      "clicks": 0,
+      "impressions": 37,
+      "ctr": 0,
+      "position": 8.7
+    },
+    {
+      "page": "https://sqwod.life/en/",
+      "lang": "en",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 19.9
+    },
+    {
+      "page": "https://sqwod.life/en/intelligence/",
+      "lang": "en",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    }
+  ],
+  "striking": [],
+  "questions": [],
+  "gaps": [],
+  "countries": [
+    {
+      "country": "usa",
+      "clicks": 0,
+      "impressions": 33,
+      "ctr": 0,
+      "position": 8.2
+    },
+    {
+      "country": "deu",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 2.1
+    },
+    {
+      "country": "gbr",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 20
+    },
+    {
+      "country": "aut",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 100,
+      "position": 1
+    },
+    {
+      "country": "bra",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "country": "chn",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "country": "ind",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "country": "rus",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 58
+    },
+    {
+      "country": "tha",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 43
+    },
+    {
+      "country": "ury",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    }
+  ]
+}
