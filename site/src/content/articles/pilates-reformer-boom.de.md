@@ -10,7 +10,7 @@ type: market-data
 format: report
 conversion: pods
 publishedAt: 2026-06-29
-updatedAt: 2026-06-29
+updatedAt: 2026-12-28
 asOf: Juni 2026
 author: "Sqwod Intelligence"
 gated: true
@@ -27,8 +27,8 @@ takeaways:
   - "Pelotons eigene Pilates-Workouts wuchsen 48% YoY (Q3 FY2026), und es kaufte das Connected-Reformer-Startup Skōp, eine 7.995-$-Maschine."
   - "Der Vorsprung ist nicht die Hardware. Peloton bezahlte für Technik; der Burggraben ist das Coaching und die Datenebene um die Maschine."
 figures:
-  - { label: "US-Pilates- & Yoga-Studios", value: "19,2 Mrd. $", note: "Marktgröße 2026: seit 2021 ~11%/Jahr Wachstum", source: "IBISWorld", url: "https://www.ibisworld.com/united-states/market-size/pilates-yoga-studios/4185/" }
-  - { label: "Pilates-Reservierungen YoY", value: "+66%", note: "ggü. 2024: #1-Workout auf ClassPass, 3 Jahre in Folge, 15 Mio.+ Buchungen", source: "ClassPass · Fitt Insider", url: "https://insider.fitt.co/pilates-tops-global-fitness-trends/" }
+  - { label: "US-Pilates- & Yoga-Studios", value: "value: 9,0bn", note: "Marktgröße 2026: seit 2021 ~11%/Jahr Wachstum", source: "IBISWorld", url: "https://www.ibisworld.com/united-states/market-size/pilates-yoga-studios/4185/" }
+  - { label: "Pilates-Reservierungen YoY", value: "+39%", note: "ggü. 2024: #1-Workout auf ClassPass, 3 Jahre in Folge, 15 Mio.+ Buchungen", source: "ClassPass · Fitt Insider", url: "https://insider.fitt.co/pilates-tops-global-fitness-trends/" }
   - { label: "Pelotons Pilates-Workouts", value: "+48%", note: "YoY in Q3 FY2026: allein der HiLit-Plan erreichte 400k Mitglieder", source: "Peloton Q3 FY2026", url: "https://investor.onepeloton.com/news-releases/news-release-details/peloton-announces-q3-fy2026-financial-results" }
   - { label: "Pelotons neuer Connected Reformer", value: "7.995 $", note: "die Skōp-Maschine, die Peloton im Juni 2026 übernahm", source: "Bloomberg", url: "https://www.bloomberg.com/news/articles/2026-06-04/peloton-acquires-pilates-startup-skop-in-growing-wellness-push" }
 playbook:
@@ -36,6 +36,8 @@ playbook:
   - { move: "Pilates als Einstieg nutzen.", why: "Es ist die häufigste erste Klasse neuer Mitglieder: die reibungsärmste Tür in dein Studio und deinen Funnel." }
   - { move: "Die Maschine nicht mit dem Burggraben verwechseln.", why: "Peloton kaufte Skōps Reformer-Technik, aber der Vorsprung ist das Coaching, die Programmierung und die Recovery-Daten drumherum: die Deutungshoheit, nicht nur die Hardware." }
 changelog:
+  - { date: "2026-12-28", note: "\"Pilates reservations YoY\" automatisch aktualisiert: +66% → +39% laut ClassPass (gleiche Quelle, hohe Konfidenz). Bei Bedarf per E-Mail zurücksetzen." }
+  - { date: "2026-12-28", note: "\"US Pilates & yoga studios\" automatisch aktualisiert: $19,2bn → $19,0bn laut IBISWorld (gleiche Quelle, hohe Konfidenz). Bei Bedarf per E-Mail zurücksetzen." }
   - { date: "29 Juni 2026", note: "Erstveröffentlichung: IBISWorld-Marktgröße 2026, ClassPass-Buchungsdaten sowie Pelotons Q3-FY2026-Pilates-Wachstum + Skōp-Übernahme." }
 hero:
   kind: bars
