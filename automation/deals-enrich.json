@@ -1038,5 +1038,25 @@
     "primarySource": true,
     "confidence": "high",
     "checkedAt": "2026-12-28"
+  },
+  "lifefit-acquisition-2026-12": {
+    "id": "lifefit-acquisition-2026-12",
+    "company": "LifeFit Group",
+    "dealCountry": "Germany",
+    "category": "Gyms & studios",
+    "relevant": true,
+    "oneLineEn": "LifeFit Group acquired ACISO Holding and ELEMENTS Fitness from Lafayette Mittelstand Capital, adding seven premium clubs.",
+    "oneLineDe": "LifeFit Group hat ACISO Holding und ELEMENTS Fitness von Lafayette Mittelstand Capital übernommen und sieben Premiumclubs dazugewonnen.",
+    "amount": "EUR 68.9 million",
+    "amountIs": "facility",
+    "investors": [],
+    "leadInvestors": [],
+    "acquirer": "LifeFit Group",
+    "announcedOn": "2026-11-30",
+    "dealStatus": "done",
+    "url": "https://www.lifefit-group.com/lifeFit-group-signs-agreement-to-acquire-elements-fitness-clubs",
+    "primarySource": true,
+    "confidence": "high",
+    "checkedAt": "2026-12-29"
   }
 }

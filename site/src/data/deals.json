@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "fx": {
     "USD": 1,
     "EUR": 1.08,
@@ -18,6 +18,35 @@
   },
   "mergeDays": 60,
   "deals": [
+    {
+      "date": "2026-12-29",
+      "entity": "LifeFit Group",
+      "kind": "acquisition",
+      "amount": "EUR 68.9 million",
+      "amountUsd": 74412000,
+      "currency": "EUR",
+      "approx": false,
+      "note": "LifeFit Group acquired ACISO Holding and ELEMENTS Fitness from Lafayette Mittelstand Capital, adding seven premium clubs.",
+      "url": "https://www.fitnessmanagement.de/lifefit-group-uebernahme-elements-erweiterung-fitness-first-black/",
+      "source": "fitness MANAGEMENT",
+      "issue": "/en/daily/2026-12-29",
+      "region": "DACH",
+      "category": "Gyms & studios",
+      "id": "lifefit-acquisition-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-29",
+          "url": "https://www.fitnessmanagement.de/lifefit-group-uebernahme-elements-erweiterung-fitness-first-black/",
+          "issue": "/en/daily/2026-12-29"
+        }
+      ],
+      "country": "Germany",
+      "acquirer": "LifeFit Group",
+      "noteDe": "LifeFit Group hat ACISO Holding und ELEMENTS Fitness von Lafayette Mittelstand Capital übernommen und sieben Premiumclubs dazugewonnen.",
+      "checked": "high",
+      "status": "pending",
+      "reason": "new"
+    },
     {
       "date": "2026-12-28",
       "entity": "OZiva",
