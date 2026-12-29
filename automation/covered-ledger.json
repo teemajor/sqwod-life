@@ -1,90 +1,5 @@
 [
   {
-    "date": "2026-12-07",
-    "key": "how much running do you actually do at runningman",
-    "tokens": [
-      "much",
-      "running",
-      "actually",
-      "runningman"
-    ],
-    "entities": [
-      "Runningman"
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "key": "education ministry launches exam prep karo portal free jee n",
-    "tokens": [
-      "education",
-      "ministry",
-      "launches",
-      "exam",
-      "prep",
-      "karo",
-      "portal",
-      "free",
-      "neet",
-      "coaching",
-      "mock",
-      "tests",
-      "doubt",
-      "support"
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "key": "strava moves closer to the public markets",
-    "tokens": [
-      "strava",
-      "moves",
-      "closer",
-      "public",
-      "markets"
-    ],
-    "entities": [
-      "Strava"
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "key": "jaybird brings mindful heated workout to nyc in first move o",
-    "tokens": [
-      "jaybird",
-      "brings",
-      "mindful",
-      "heated",
-      "workout",
-      "first",
-      "move",
-      "canada"
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "key": "hershey to buy built brands for 28 billion to expand protein",
-    "tokens": [
-      "hershey",
-      "built",
-      "brands",
-      "billion",
-      "expand",
-      "protein",
-      "offerings"
-    ]
-  },
-  {
-    "date": "2026-12-07",
-    "key": "equinox enters la",
-    "tokens": [
-      "equinox",
-      "enters"
-    ],
-    "entities": [
-      "Equinox"
-    ]
-  },
-  {
     "date": "2026-12-08",
     "key": "whoop buys another strengthtracking startup from toronto",
     "tokens": [
@@ -1573,6 +1488,84 @@
       "outlines",
       "health",
       "ambitions"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "key": "10 fitness trends to watch in 2027",
+    "tokens": [
+      "trends",
+      "watch",
+      "2027"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "key": "tbrx sports and braintap launch new brain fitness platform f",
+    "tokens": [
+      "tbrx",
+      "sports",
+      "braintap",
+      "launch",
+      "brain",
+      "platform",
+      "athletes"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "key": "nike leads the pack of top running shoes in 2026",
+    "tokens": [
+      "nike",
+      "leads",
+      "pack",
+      "running",
+      "shoes",
+      "2026"
+    ],
+    "entities": [
+      "Nike"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "key": "all inclusive fitness  trendsport im fitnessmarkt wie hyrox ",
+    "tokens": [
+      "inclusive",
+      "trendsport",
+      "fitnessmarkt",
+      "hyrox",
+      "trainingsflache",
+      "group",
+      "verbindet"
+    ],
+    "entities": [
+      "Hyrox"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "key": "lifefit group schliet bernahme von elements ab",
+    "tokens": [
+      "lifefit",
+      "group",
+      "schliesst",
+      "ubernahme",
+      "elements"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "key": "fit ins jahr 2027 dssv gibt tipps",
+    "tokens": [
+      "jahr",
+      "2027",
+      "dssv",
+      "gibt",
+      "tipps"
+    ],
+    "entities": [
+      "DSSV"
     ]
   }
 ]
