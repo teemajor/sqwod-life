@@ -1058,5 +1058,25 @@
     "primarySource": true,
     "confidence": "high",
     "checkedAt": "2026-12-29"
+  },
+  "turpaz-acquisition-2026-12": {
+    "id": "turpaz-acquisition-2026-12",
+    "company": "Herbal Remedies Laboratories",
+    "dealCountry": "Israel",
+    "category": "Nutrition & supplements",
+    "relevant": true,
+    "oneLineEn": "Turpaz Industries agreed to acquire Israeli dietary supplement maker Herbal Remedies Laboratories for NIS 65 million upfront.",
+    "oneLineDe": "Turpaz Industries vereinbart die Übernahme des israelischen Nahrungsergänzungsmittelherstellers Herbal Remedies Laboratories für zunächst 65 Mio. NIS.",
+    "amount": "NIS 65 million",
+    "amountIs": "round",
+    "investors": [],
+    "leadInvestors": [],
+    "acquirer": "Turpaz Industries",
+    "announcedOn": "2026-12-28",
+    "dealStatus": "agreed",
+    "url": "https://www.prnewswire.com/news-releases/turpaz-expands-its-health-wellness-and-longevity-activities-with-the-acquisition-of-herbal-remedies-laboratories-302975268.html",
+    "primarySource": true,
+    "confidence": "high",
+    "checkedAt": "2026-12-30"
   }
 }
