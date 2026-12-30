@@ -1,86 +1,5 @@
 [
   {
-    "date": "2026-12-08",
-    "key": "whoop buys another strengthtracking startup from toronto",
-    "tokens": [
-      "whoop",
-      "buys",
-      "another",
-      "strength",
-      "tracking",
-      "start",
-      "toronto"
-    ],
-    "entities": [
-      "Whoop"
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "key": "stretch zone announces new ceo to build on extensive brand m",
-    "tokens": [
-      "stretch",
-      "zone",
-      "announces",
-      "build",
-      "extensive",
-      "brand",
-      "momentum"
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "key": "alex hormozi to share business growth strategies at the hfa ",
-    "tokens": [
-      "alex",
-      "hormozi",
-      "share",
-      "business",
-      "growth",
-      "strategies",
-      "show",
-      "2027"
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "key": "jetset pilates ramps up london expansion",
-    "tokens": [
-      "jetset",
-      "pilates",
-      "ramps",
-      "london",
-      "expansion"
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "key": "gantner  digitaler checkin via smartphone effizient sicher u",
-    "tokens": [
-      "gantner",
-      "digitaler",
-      "check",
-      "smartphone",
-      "effizient",
-      "sicher",
-      "kontaktlos"
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "key": "puregym celebrates its 100th site in london",
-    "tokens": [
-      "puregym",
-      "celebrates",
-      "100th",
-      "site",
-      "london"
-    ],
-    "entities": [
-      "PureGym"
-    ]
-  },
-  {
     "date": "2026-12-09",
     "key": "third space adds a second location in londons battersea",
     "tokens": [
@@ -1566,6 +1485,89 @@
     ],
     "entities": [
       "DSSV"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "key": "fastgrowing discover strength eyes up to 20 studio openings ",
+    "tokens": [
+      "fast",
+      "growing",
+      "discover",
+      "strength",
+      "eyes",
+      "studio",
+      "openings",
+      "2027"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "key": "strength training widens lead over weight loss as top health",
+    "tokens": [
+      "strength",
+      "training",
+      "widens",
+      "lead",
+      "weight",
+      "loss",
+      "health",
+      "goal",
+      "life",
+      "time",
+      "finds"
+    ],
+    "entities": [
+      "Life Time"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "key": "5 lessons shaping the future of fitness",
+    "tokens": [
+      "lessons",
+      "shaping",
+      "future"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "key": "novak djokovic reunites with former fitness coach marco pani",
+    "tokens": [
+      "novak",
+      "djokovic",
+      "reunites",
+      "former",
+      "coach",
+      "marco",
+      "panichi",
+      "ahead",
+      "2027",
+      "season"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "key": "turpaz expands its health wellness and longevity activities ",
+    "tokens": [
+      "turpaz",
+      "expands",
+      "health",
+      "longevity",
+      "activities",
+      "acquisition",
+      "herbal",
+      "remedies",
+      "laboratories"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "key": "rocapine  wellness app venture studio",
+    "tokens": [
+      "rocapine",
+      "venture",
+      "studio"
     ]
   }
 ]
