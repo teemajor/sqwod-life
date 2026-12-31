@@ -1,11 +1,11 @@
 {
- "startedAt": "2026-12-24T20:56:10.445Z",
+ "startedAt": "2026-12-31T21:38:30.516Z",
  "sinceDays": 14,
  "sources": {
   "ba": {
    "enabled": true,
-   "fetched": 390,
-   "kept": 288,
+   "fetched": 207,
+   "kept": 144,
    "diag": {
     "tried": [
      {
@@ -17,61 +17,44 @@
        "size",
        "facetten"
       ],
-      "maxErgebnisse": 91,
+      "maxErgebnisse": 55,
       "items": 50,
       "sample": {
        "stellenangebotsart": "ARBEIT",
-       "stellenangebotsTitel": "Fitnesstrainer",
+       "stellenangebotsTitel": "Fitnesstrainer/in",
+       "quereinstiegGeeignet": false,
        "arbeitszeitSchichtNachtWochenende": false,
-       "arbeitszeitTeilzeitAbend": true,
-       "arbeitszeitTeilzeitNachmittag": true,
-       "arbeitszeitTeilzeitVormittag": true,
+       "arbeitszeitTeilzeitAbend": false,
+       "arbeitszeitTeilzeitNachmittag": false,
+       "arbeitszeitTeilzeitVormittag": false,
        "arbeitszeitTeilzeitFlexibel": false,
-       "arbeitszeitVollzeit": false,
+       "arbeitszeitVollzeit": true,
        "eintrittszeitraum": {
-        "von": "2026-12-23"
+        "von": "2026-12-31"
        },
-       "verguetungsangabe": "STUNDENLOHN",
-       "artDerVerguetung": "FESTGEHALT",
-       "festgehalt": 14.9,
+       "verguetungsangabe": "KEINE_ANGABEN",
        "vertragsdauer": "UNBEFRISTET",
-       "istGeringfuegigeBeschaeftigung": true,
+       "istGeringfuegigeBeschaeftigung": false,
        "stellenlokationen": [
         {
          "adresse": {
-          "strasse": "Breite Str.",
-          "hausnummer": "118",
-          "plz": "26919",
-          "ort": "Brake (Unterweser)",
-          "region": "NIEDERSACHSEN",
-          "land": "DEUTSCHLAND"
-         },
-         "breite": 53.3257645,
-         "laenge": 8.4719054
-        },
-        {
-         "adresse": {
-          "strasse": "Lange Strasse",
-          "hausnummer": "1",
-          "plz": "26935",
-          "ort": "Stadland",
-          "ortsteil": "Rodenkirchen",
-          "region": "NIEDERSACHSEN",
-          "land": "DEUTSCHLAND"
-         },
-         "breite": 53.4027599,
-         "laenge": 8.456112
+          "plz": "7540",
+          "ort": "Güssing",
+          "region": "BURGENLAND",
+          "land": "OESTERREICH"
+         }
         }
        ],
+       "homeofficemoeglich": false,
        "veroeffentlichungszeitraum": {
-        "von": "2026-12-23"
+        "von": "2026-12-30"
        },
-       "datumErsteVeroeffentlichung": "2026-12-23",
-       "aenderungsdatum": "2026-12-23T23:56:50.292",
+       "datumErsteVeroeffentlichung": "2026-12-30",
+       "aenderungsdatum": "2026-12-30T17:04:14.433",
+       "externeURL": "https://jobs.ams.at/public/emps/jobs/5d24c170-1191-3c0b-9ffc-c6b397b545a4",
        "hauptberuf": "Fitnesstrainer/in",
-       "firma": "physiofitness das Gesundheitskonzept GbR Brake",
-       "arbeitgeberKundennummerHash": "5zl4ZMASApEO-Dpno5GwHpkSkRUUn6hg6HIkBQbfpyU=",
-       "referenznummer": "10001-1004203634-S",
+       "firma": "P2 FITNESS - PLACE 2 FITNESS",
+       "referenznummer": "11949-17456952-S",
        "alleBerufe": [
         "Fitnesstrainer/in"
        ]
@@ -82,6 +65,7 @@
     "itemKeys": [
      "stellenangebotsart",
      "stellenangebotsTitel",
+     "quereinstiegGeeignet",
      "arbeitszeitSchichtNachtWochenende",
      "arbeitszeitTeilzeitAbend",
      "arbeitszeitTeilzeitNachmittag",
@@ -90,29 +74,28 @@
      "arbeitszeitVollzeit",
      "eintrittszeitraum",
      "verguetungsangabe",
-     "artDerVerguetung",
-     "festgehalt",
      "vertragsdauer",
      "istGeringfuegigeBeschaeftigung",
      "stellenlokationen",
+     "homeofficemoeglich",
      "veroeffentlichungszeitraum",
      "datumErsteVeroeffentlichung",
      "aenderungsdatum",
+     "externeURL",
      "hauptberuf",
      "firma",
-     "arbeitgeberKundennummerHash",
      "referenznummer",
      "alleBerufe"
     ],
     "pay": {
-     "KEINE_ANGABEN": 332,
-     "JAHRESGEHALT": 32,
+     "KEINE_ANGABEN": 166,
+     "JAHRESGEHALT": 15,
      "STUNDENLOHN": 26
     },
     "detail": {
-     "wanted": 24,
-     "fetched": 24,
-     "withFigure": 24,
+     "wanted": 16,
+     "fetched": 16,
+     "withFigure": 16,
      "textOnly": 0,
      "failed": 0,
      "path": "/pc/v4/jobdetails/",
@@ -152,19 +135,19 @@
      ],
      "samples": [
       "35.000 € – 40.000 € / Jahr (Arbeitsagentur)",
-      "18,5 € – 22,5 € / Std. (Arbeitsagentur)",
-      "14,9 € / Std. (Arbeitsagentur)",
-      "15.187,76 € – 18.433,27 € / Jahr (Arbeitsagentur)",
-      "7.800 € – 14.400 € / Jahr (Arbeitsagentur)",
-      "18.000 € – 36.000 € / Jahr (Arbeitsagentur)"
+      "15,1 € / Std. (Arbeitsagentur)",
+      "36.000 € – 45.000 € / Jahr (Arbeitsagentur)",
+      "65.000 € – 80.000 € / Jahr (Arbeitsagentur)",
+      "16,08 € / Std. (Arbeitsagentur)",
+      "15,33 € / Std. (Arbeitsagentur)"
      ]
     }
    }
   },
   "adzuna": {
    "enabled": true,
-   "fetched": 488,
-   "kept": 347
+   "fetched": 323,
+   "kept": 225
   },
   "career-page": {
    "enabled": true,
@@ -197,12 +180,12 @@
  },
  "hosts": {
   "rest.arbeitsagentur.de": {
-   "requests": 63,
+   "requests": 54,
    "failures": 0,
    "errors": []
   },
   "api.adzuna.com": {
-   "requests": 16,
+   "requests": 13,
    "failures": 0,
    "errors": []
   },
@@ -421,9 +404,10 @@
   },
   "api.lever.co": {
    "requests": 8,
-   "failures": 1,
+   "failures": 2,
    "errors": [
-    "HTTP 404 /v0/postings/interaxon"
+    "HTTP 404 /v0/postings/interaxon",
+    "timeout"
    ]
   },
   "boweryfarming.com": {
@@ -651,9 +635,12 @@
    "errors": []
   },
   "jumpers-fitness.com": {
-   "requests": 1,
+   "requests": 0,
    "failures": 0,
-   "errors": []
+   "errors": [
+    "robots.txt: This operation was aborted",
+    "robots.txt disallows /karriere"
+   ]
   },
   "gymondo.com": {
    "requests": 1,
@@ -759,18 +746,18 @@
   ]
  },
  "found": {
-  "fetchedAfterGate": 635,
-  "unique": 321,
-  "withPay": 35
+  "fetchedAfterGate": 369,
+  "unique": 206,
+  "withPay": 28
  },
  "summary": {
-  "live": 436,
-  "newThisWeek": 112,
-  "withPay": 51,
-  "newWithPay": 19,
+  "live": 482,
+  "newThisWeek": 46,
+  "withPay": 57,
+  "newWithPay": 6,
   "hostsFailed": 4,
   "sourcesFailed": []
  },
- "finishedAt": "2026-12-24T21:02:36.281Z",
- "payLinesAppended": 19
+ "finishedAt": "2026-12-31T21:43:27.856Z",
+ "payLinesAppended": 7
 }
