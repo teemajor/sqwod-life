@@ -6,7 +6,7 @@ import { ASSISTANT as S } from '../../../config/assistant';
 export function getStaticPaths() {
   return [{ params: { lang: 'en' } }];
 }
-const EFFECTIVE = 'December 22, 2026';
+const EFFECTIVE = 'December 31, 2026';
 const stop = S.textNumber ? `Text STOP to ${S.textNumber}.` : 'Text STOP to the number you signed up with.';
 ---
 <Base lang="en" title="Terms: Sqwod Assistant for fitness businesses | Sqwod" description="Terms for the Sqwod Assistant text message service for fitness businesses." active="" altPath="/de/" monolingual noindex>
