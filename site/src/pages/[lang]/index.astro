@@ -119,6 +119,8 @@ const T = de
       invKick: 'Sqwod Intelligence · monatlicher Flagship-Report', invH: 'Ein großer Report im Monat. Gebaut auf 2.061 Statista-Grafiken.', invA: 'Reports live', invB: 'Sprachen, nativ geschrieben', invC: 'interaktive Grafiken pro Report', invCta: 'Flagship-Report lesen',
       vKick: 'Sqwod Verified', vH: 'Produkte mit Score.', vP: 'Für deine Kund:innen, dein Studio und dein Regal.', allGuides: 'Alle Kaufberater', trade: 'Trade-Sicht', ad: 'Anzeige',
       pbKick: 'Artikel', pbH: 'Playbooks für Operator', allReads: 'Alle Artikel',
+      asH: 'Ein Manager für dein Fitnessunternehmen, in WhatsApp.', asP: 'Für Studio-Inhaber:innen, Coaches und Fitness-Creator. Er erledigt erst die Arbeit, dann fragt er. Ohne dein Ja geht nichts raus.', asCan: 'Er kann', asCta: 'Sqwod Assistant ansehen',
+      asJobs: ['die E-Mails beantworten, die dich brauchen', 'das Mitglied erkennen, das kurz vor der Kündigung steht', 'dir sagen, wessen Paket diese Woche ausläuft', 'bei Interessent:innen nachfassen, die sich nicht mehr melden'],
       workKick: 'Partner', workH: 'Mit Sqwod arbeiten',
       brandK: 'Für Marken', brandH: 'Erreiche die Menschen, die Fitness machen.', brandP: 'Sqwod Daily, der Podcast, Plätze auf der Seite. Oder lass dein Produkt bewerten und in Sqwod Pods einsetzen.', brandCta: 'Werben',
       investK: 'Für Investor:innen', investH: 'Dealflow, täglich eingeordnet.', investP: 'Jede Finanzierung, Übernahme und Eröffnung mit Investor-Sicht. Dazu jeden Monat ein Flagship-Report.', investCta: 'Als Investor:in abonnieren',
@@ -129,6 +131,8 @@ const T = de
       invKick: 'Sqwod Intelligence · monthly flagship', invH: 'One deep report a month. Built on 2,061 Statista charts.', invA: 'reports live', invB: 'languages, written natively', invC: 'interactive charts per report', invCta: 'Read the flagship',
       vKick: 'Sqwod Verified', vH: 'products scored.', vP: 'For your clients, your studio and your shelf.', allGuides: "All buyer's guides", trade: 'Trade read', ad: 'Ad',
       pbKick: 'Articles', pbH: 'Operator playbooks', allReads: 'All articles',
+      asH: 'A manager for your fitness business, in WhatsApp.', asP: 'For gym and studio owners, coaches and fitness creators. It does the work first, then asks. Nothing is sent without your yes.', asCan: 'It can', asCta: 'See Sqwod Assistant',
+      asJobs: ['answer the emails that need you', 'spot the member who is about to quit', 'tell you whose pack runs out this week', 'chase the lead who went quiet'],
       workKick: 'Partners', workH: 'Work with Sqwod',
       brandK: 'For brands', brandH: 'Reach the people who run fitness.', brandP: 'Sqwod Daily, the podcast, site placements. Or get your product reviewed and used in Sqwod Pods.', brandCta: 'Advertise',
       investK: 'For investors', investH: 'Deal flow, decoded daily.', investP: 'Every raise, acquisition and opening with an investor read. Plus one flagship report a month.', investCta: 'Join as an investor',
@@ -305,6 +309,22 @@ const T = de
     </section>
   )}
 
+  <!-- Sqwod Assistant: the claims are the ones on /assistant/, change them together -->
+  <section class="sx">
+    <div class="asb rv">
+      <div>
+        <p class="kick">Sqwod Assistant</p>
+        <h2>{T.asH}</h2>
+        <p class="asb-p">{T.asP}</p>
+        <a class="cta door-cta" href={`/${lang}/assistant/`}>{T.asCta} →</a>
+      </div>
+      <div>
+        <p class="asb-can">{T.asCan}</p>
+        <ul class="asb-l">{T.asJobs.map((j) => <li>{j}</li>)}</ul>
+      </div>
+    </div>
+  </section>
+
   <!-- Work with Sqwod -->
   <section class="sx sx-last">
     <div class="sx-head rv"><div><p class="kick">{T.workKick}</p><h2>{T.workH}</h2></div></div>
@@ -443,6 +463,16 @@ const T = de
   .pc2-tag{align-self:flex-start;font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:4px 8px;border:1px solid var(--edge);border-radius:6px;color:var(--g1)}
   .pc2-h{font-size:18px;font-weight:600;line-height:1.3;letter-spacing:-.01em}
   .pc2-p{font-size:14px;line-height:1.5;color:var(--g2)}
+
+  /* Sqwod Assistant */
+  .asb{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center;border:1px solid var(--line);border-radius:20px;background:var(--panel);padding:40px}
+  .asb h2{margin:0 0 14px}
+  .asb-p{margin:0 0 22px;font-size:16px;line-height:1.55;color:var(--g2);max-width:46ch}
+  .asb-can{margin:0;font-size:13px;color:var(--g3)}
+  .asb-l{list-style:none;margin:0;padding:0}
+  .asb-l li{padding:14px 0;border-bottom:1px solid var(--line);font-size:17px;line-height:1.4}
+  .asb-l li:last-child{border-bottom:0}
+  @media(max-width:900px){.asb{grid-template-columns:1fr;gap:28px;padding:26px}}
 
   /* doors */
   .door{display:flex;flex-direction:column;align-items:flex-start;border:1px solid var(--line);border-radius:20px;background:var(--panel);padding:26px}
