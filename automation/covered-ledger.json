@@ -1,95 +1,5 @@
 [
   {
-    "date": "2026-12-09",
-    "key": "third space adds a second location in londons battersea",
-    "tokens": [
-      "third",
-      "space",
-      "adds",
-      "second",
-      "location",
-      "london",
-      "battersea"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "key": "snap fitness merrithew strike global pilates reformer distri",
-    "tokens": [
-      "snap",
-      "merrithew",
-      "strike",
-      "global",
-      "pilates",
-      "reformer",
-      "distribution",
-      "deal"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "key": "lululemon targets hybrid fitness david protein enters appare",
-    "tokens": [
-      "lululemon",
-      "targets",
-      "hybrid",
-      "david",
-      "protein",
-      "enters",
-      "apparel",
-      "lilly",
-      "bets",
-      "what",
-      "next"
-    ],
-    "entities": [
-      "David Protein",
-      "Lululemon"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "key": "purpose brands welcomes drew alfano assenior director of fra",
-    "tokens": [
-      "purpose",
-      "brands",
-      "welcomes",
-      "drew",
-      "alfano",
-      "senior",
-      "director",
-      "franchise",
-      "development"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "key": "aifu inc announces proposed acquisition of ginseng assets to",
-    "tokens": [
-      "aifu",
-      "announces",
-      "proposed",
-      "acquisition",
-      "ginseng",
-      "assets",
-      "accelerate",
-      "expansion",
-      "longevity",
-      "sector"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "key": "stop paying twice for event marketing",
-    "tokens": [
-      "stop",
-      "paying",
-      "twice",
-      "event",
-      "marketing"
-    ]
-  },
-  {
     "date": "2026-12-10",
     "key": "ro secures up to 2b in growth capital",
     "tokens": [
@@ -1568,6 +1478,101 @@
       "rocapine",
       "venture",
       "studio"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "key": "fitlab faces contract objections from oracle landlord ahead ",
+    "tokens": [
+      "fitlab",
+      "faces",
+      "contract",
+      "objections",
+      "oracle",
+      "landlord",
+      "ahead",
+      "sale"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "key": "oura revives its ipo filing with 175 billion in fiscal 2026 ",
+    "tokens": [
+      "oura",
+      "revives",
+      "filing",
+      "billion",
+      "fiscal",
+      "2026",
+      "revenue"
+    ],
+    "entities": [
+      "Oura"
+    ],
+    "deal": "$1.75b"
+  },
+  {
+    "date": "2026-12-31",
+    "key": "ai coaching for employees meetyu life coach brings personal ",
+    "tokens": [
+      "coaching",
+      "employees",
+      "meetyu",
+      "life",
+      "coach",
+      "brings",
+      "personal",
+      "growth",
+      "mental",
+      "wellbeing",
+      "whole",
+      "company"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "key": "protecting gym equipment through smarter cleaning with dean ",
+    "tokens": [
+      "protecting",
+      "equipment",
+      "through",
+      "smarter",
+      "cleaning",
+      "dean",
+      "tansman",
+      "wipex"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "key": "indie app spotlight rocket launch countdown shows garmin own",
+    "tokens": [
+      "indie",
+      "spotlight",
+      "rocket",
+      "launch",
+      "countdown",
+      "shows",
+      "garmin",
+      "owners",
+      "where",
+      "look"
+    ],
+    "entities": [
+      "Garmin"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "key": "crunch fitness launches the feeling is everything celebratin",
+    "tokens": [
+      "crunch",
+      "launches",
+      "feeling",
+      "everything",
+      "celebrating",
+      "power",
+      "community"
     ]
   }
 ]
