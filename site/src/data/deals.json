@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2026-12-31",
   "fx": {
     "USD": 1,
     "EUR": 1.08,
@@ -18,6 +18,62 @@
   },
   "mergeDays": 60,
   "deals": [
+    {
+      "date": "2026-12-31",
+      "entity": "Oura",
+      "kind": "ipo",
+      "amount": "",
+      "amountUsd": null,
+      "currency": null,
+      "approx": false,
+      "note": "Oura filed an amended IPO prospectus after reporting $1.75 billion in fiscal 2026 revenue.",
+      "url": "https://mlq.ai/news/oura-revives-its-ipo-filing-with-175-billion-in-fiscal-2026-revenue/",
+      "source": "MLQ.ai",
+      "issue": "/en/daily/2026-12-31",
+      "region": "Europe",
+      "category": "Wearables & devices",
+      "id": "oura-ipo-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-31",
+          "url": "https://mlq.ai/news/oura-revives-its-ipo-filing-with-175-billion-in-fiscal-2026-revenue/",
+          "issue": "/en/daily/2026-12-31"
+        }
+      ],
+      "country": "Finland",
+      "noteDe": "Oura reichte einen aktualisierten Borsenprospekt ein, nachdem das Unternehmen 1,75 Milliarden Dollar Umsatz im Geschaftsjahr 2026 gemeldet hatte.",
+      "checked": "high",
+      "status": "pending",
+      "reason": "new"
+    },
+    {
+      "date": "2026-12-31",
+      "entity": "FitLab",
+      "kind": "shutdown",
+      "amount": "",
+      "amountUsd": null,
+      "currency": null,
+      "approx": false,
+      "note": "Bankrupt FitLab, parent of Assault Fitness and Ragnar, is selling assets with bids due 29 December 2026.",
+      "url": "https://athletechnews.com/fitlab-faces-contract-objections-from-oracle-landlord-ahead-of-sale/",
+      "source": "Athletech News",
+      "issue": "/en/daily/2026-12-31",
+      "region": "North America",
+      "category": "Gyms & studios",
+      "id": "fitlab-shutdown-2026-12",
+      "reports": [
+        {
+          "date": "2026-12-31",
+          "url": "https://athletechnews.com/fitlab-faces-contract-objections-from-oracle-landlord-ahead-of-sale/",
+          "issue": "/en/daily/2026-12-31"
+        }
+      ],
+      "country": "United States",
+      "noteDe": "Das insolvente FitLab, Muttergesellschaft von Assault Fitness und Ragnar, verkauft sein Vermogen mit Gebotsschluss am 29. Dezember 2026.",
+      "checked": "high",
+      "status": "pending",
+      "reason": "new"
+    },
     {
       "date": "2026-12-30",
       "entity": "Herbal Remedies Laboratories",
