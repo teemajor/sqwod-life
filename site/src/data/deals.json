@@ -44,7 +44,7 @@
       "noteDe": "Oura reichte einen aktualisierten Borsenprospekt ein, nachdem das Unternehmen 1,75 Milliarden Dollar Umsatz im Geschaftsjahr 2026 gemeldet hatte.",
       "checked": "high",
       "status": "pending",
-      "reason": "new"
+      "reason": "queue: pending"
     },
     {
       "date": "2026-12-31",
@@ -72,7 +72,7 @@
       "noteDe": "Das insolvente FitLab, Muttergesellschaft von Assault Fitness und Ragnar, verkauft sein Vermogen mit Gebotsschluss am 29. Dezember 2026.",
       "checked": "high",
       "status": "pending",
-      "reason": "new"
+      "reason": "queue: pending"
     },
     {
       "date": "2026-12-30",
