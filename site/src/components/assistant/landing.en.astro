@@ -1,0 +1,62 @@
+---
+// Landing page for Sqwod Assistant for fitness businesses. One screen: what it is, where it lives,
+// what it does, one button. Kept out of search engines.
+// Every action named here is something the assistant does today.
+// ENGLISH ORIGINAL. US carriers and the weekly compliance check read this page: do not reword, reorder or reformat it
+// when you add or edit a translation. The translations are the files next to this one (landing.<lang>.astro).
+import { ASSISTANT as S } from '../../config/assistant';
+export const meta = {
+  title: "Sqwod Assistant | A manager for your fitness business, in WhatsApp",
+  description: "Sqwod Assistant knows your inbox and your bookings, tells you what needs you today, and does the work before it asks. It lives in WhatsApp.",
+};
+const live = Boolean(S.whatsapp);
+// With a number: every link opens WhatsApp with a first message already typed. Without: an email to us.
+const to = (text: string) => live
+  ? `https://wa.me/${S.whatsapp}?text=${encodeURIComponent(text)}`
+  : `mailto:${S.email}?subject=${encodeURIComponent('Sqwod Assistant: ' + text)}`;
+const cta = to(live ? 'Hi' : 'early access');
+const label = live ? 'Message Sqwod Assistant' : 'Ask for early access';
+const hint = live ? 'Opens WhatsApp.' : 'Opens an email to Tee.';
+// The four examples are links only once they can open a real chat. Until then the button is the one thing to tap.
+const jobs: [string, string][] = [
+  ['answer the emails that need you', 'answer the emails that need me'],
+  ['spot the member who is about to quit', 'spot the member who is about to quit'],
+  ['tell you whose pack runs out this week', 'tell me whose pack runs out this week'],
+  ['chase the lead who went quiet', 'chase the lead who went quiet'],
+];
+---
+  <header class="as-top">
+    <span class="as-mark">Sqwod Assistant</span>
+    <span class="as-tag">for fitness businesses</span>
+  </header>
+
+  <main class="as">
+    <h1>Sqwod Assistant is a manager for your fitness business. It knows your inbox and your bookings, and tells you what needs you today.</h1>
+    <p class="say">There is no new app. It lives in WhatsApp. It does the work first, then asks.</p>
+    <p class="say">It can {jobs.map(([shown, typed], i) => (
+      <>{i === jobs.length - 1 ? 'or ' : ''}{live ? <a href={to(typed)}>{shown}</a> : shown}{i < jobs.length - 1 ? ', ' : '.'}</>
+    ))}</p>
+    <a class="btn" href={cta}>{label}</a>
+    <p class="hint">{hint}</p>
+  </main>
+
+  <footer class="as-foot">
+    <p><a href="/en/assistant/text/">By text message (US)</a> · <a href="/en/assistant/privacy/">Privacy</a> · <a href="/en/assistant/terms/">Terms</a> · <a href="/en/impressum/">Imprint</a></p>
+  </footer>
+
+<style>
+  .as-top{max-width:720px;margin:0 auto;padding:20px 20px 0;display:flex;gap:10px;align-items:baseline}
+  .as-mark{font-weight:800;letter-spacing:-.01em;font-size:17px}
+  .as-tag{font-size:13px;color:var(--g3)}
+  .as{max-width:720px;margin:0 auto;padding:36px 20px 56px}
+  .as h1{margin:0 0 20px;font-size:clamp(28px,6.4vw,42px);line-height:1.14;letter-spacing:-.02em}
+  .as .say{font-size:clamp(20px,4.6vw,26px);line-height:1.4;letter-spacing:-.01em;margin:0 0 20px}
+  .as .say a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+  .as .say a:hover{color:var(--accent)}
+  .as .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:17px;padding:15px 22px;border-radius:10px;text-decoration:none;min-height:48px;margin-top:6px}
+  .as .btn:hover{filter:brightness(1.08)}
+  .as .hint{font-size:13px;color:var(--g3);margin:10px 0 0}
+  .as-foot{max-width:720px;margin:0 auto;padding:20px 20px 48px;font-size:13px;color:var(--g3)}
+  .as-foot p{margin:0}
+  .as-foot a{color:inherit;text-decoration:underline}
+</style>

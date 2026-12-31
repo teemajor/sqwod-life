@@ -1,0 +1,82 @@
+---
+// Terms for Sqwod Assistant for fitness businesses: GERMAN translation of terms.en.astro.
+// Every statement here must say exactly what the English file says: nothing added, dropped, softened or strengthened.
+// Same structure, classes and order as the English file. "du" form, plain German, no em-dashes or en-dashes.
+// When the English file changes, change this file with it. NOT checked by a lawyer.
+// The words people text (START, STOP, HELP) stay as they are.
+import { ASSISTANT as S } from '../../config/assistant';
+export const meta = {
+  title: "Nutzungsbedingungen: Sqwod Assistant für Fitnessunternehmen | Sqwod",
+  description: "Nutzungsbedingungen für den SMS-Dienst Sqwod Assistant für Fitnessunternehmen.",
+};
+interface Props { EFFECTIVE: string }   // the effective date, already written out in German by the page
+const { EFFECTIVE } = Astro.props;
+const stop = S.textNumber ? `Sende STOP an ${S.textNumber}.` : 'Sende STOP an die Nummer, mit der du dich angemeldet hast.';
+---
+  <div class="ast">
+    <p class="kicker">Sqwod Assistant · für Fitnessunternehmen</p>
+    <h1>Nutzungsbedingungen</h1>
+    <p class="date">Gültig ab dem {EFFECTIVE}</p>
+    {/* PROPOSED-GOVERNING-LANGUAGE: the sentence in the box below is a proposal. The owner has not approved it yet. It is not in the English page. */}
+    <p class="box">Diese Übersetzung dient dem besseren Verständnis. Maßgeblich ist die <a href="/en/assistant/terms/" hreflang="en">englische Fassung</a>.</p>
+    <p>Diese Bedingungen sind die Vereinbarung zwischen deinem Unternehmen und Sqwod ({S.company}, {S.address}, USA) für Sqwod Assistant für Fitnessunternehmen. Du nimmst sie an, wenn du den Assistenten startest.</p>
+
+    <h2>1. Der Dienst</h2>
+    <p>Sqwod Assistant sagt Inhaber:innen und Manager:innen von Fitnessunternehmen, was sie braucht, entwirft Antworten und Dokumente und sendet die Erinnerungen, um die sie bitten, über WhatsApp oder per SMS. Er liest nur die Konten, die du verbindest.</p>
+
+    <h2>2. Wer ihn nutzen kann</h2>
+    <p>Der Dienst ist für Unternehmen. Du musst mindestens 18 Jahre alt sein und für das Unternehmen handeln dürfen, das du anmeldest. Du verbindest nur Konten, die du verbinden darfst.</p>
+
+    <h2>3. Du gibst frei, wir entwerfen</h2>
+    <p>E-Mails und Dokumente sind Entwürfe. Nichts wird aus deinem Postfach gesendet und nichts in deinem Kalender geändert, wenn du nicht genau diesen Entwurf oder diese Änderung freigibst. Was in deinem Namen gesendet wird, ist deine Nachricht, und du bist dafür verantwortlich.</p>
+
+    <h2>4. Der Assistent kann sich irren</h2>
+    <p>Der Assistent nutzt KI. Er kann eine E-Mail falsch lesen, ein Datum übersehen oder eine Zahl falsch wiedergeben. Lies jeden Entwurf, bevor du ihn freigibst, und prüfe alles Wichtige am Original. Der Assistent gibt keine rechtliche, steuerliche, medizinische oder finanzielle Beratung. Er weist auf Stichtage hin und zitiert, was in deinen Dokumenten steht.</p>
+
+    <h2>5. Preis</h2>
+    <p>Die Pilotphase ist 8 Wochen lang kostenlos. Danach beträgt der Preis 249 US-Dollar pro Monat für jeden Standort, zuzüglich anfallender Steuern. Wir fragen dich, bevor wir zum ersten Mal etwas berechnen. Ohne dein Ja wird nichts berechnet, und der Dienst endet mit dem Ende der Pilotphase.</p>
+
+    <h2>6. Deine Daten</h2>
+    <p>Deine Daten bleiben deine. Unsere <a href="/de/assistant/privacy/">Datenschutzerklärung</a> sagt, was wir erheben und speichern. Für die Daten über andere Menschen in deinen Konten (deine Mitglieder, Partner und dein Team) gilt der <a href="/de/assistant/dpa/">Vertrag zur Auftragsverarbeitung</a>. Er ist Teil dieser Bedingungen.</p>
+
+    <h2>7. Beenden</h2>
+    <p>Du kannst jederzeit aufhören, indem du dein Konto auf deiner Kontoseite löschst oder an <a href={`mailto:${S.email}`}>{S.email}</a> schreibst. Wir können den Dienst mit einer Frist von 30 Tagen beenden, oder sofort, wenn er missbraucht wird. Nach dem Ende löschen wir deine Daten so, wie es im Vertrag zur Auftragsverarbeitung steht.</p>
+
+    <h2>8. Unsere Haftung</h2>
+    <p>Wir haften unbeschränkt für Vorsatz, für grobe Fahrlässigkeit und für die Verletzung von Leben, Körper oder Gesundheit. Im Übrigen ist unsere gesamte Haftung auf den Betrag beschränkt, den du uns in den 12 Monaten vor dem Anspruch gezahlt hast, und während der kostenlosen Pilotphase auf 100 US-Dollar. Wir haften nicht für entgangenen Gewinn oder für eine Nachricht, die du freigegeben hast. Nichts in diesen Bedingungen beschränkt eine Haftung, die nach dem Gesetz nicht beschränkt werden darf.</p>
+
+    <h2>9. Änderungen</h2>
+    <p>Wenn wir diese Bedingungen wesentlich ändern, sagen wir es dir mindestens 30 Tage vorher in deinem Chat mit dem Assistenten. Wenn du nicht einverstanden bist, kannst du aufhören, bevor die Änderung gilt.</p>
+
+    <h2>10. Recht</h2>
+    <p>Für diese Bedingungen gilt das Recht des Bundesstaates Wyoming, USA. Rechte, die dir das Recht deines eigenen Landes gibt und die sich nicht durch Vertrag ausschließen lassen, bleiben bestehen.</p>
+
+    <h2>SMS-Bedingungen</h2>
+    <ol>
+      <li><strong>Name des Programms.</strong> Sqwod Assistant, ein Dienst von {S.company}, USA.</li>
+      <li><strong>Was es ist.</strong> Ein Assistent, mit dem du dich per SMS unterhältst, für Inhaber:innen und Manager:innen von Fitnessunternehmen: was dich heute braucht, Entwürfe für Antworten und Erinnerungen, um die du bittest.</li>
+      <li><strong>Häufigkeit der Nachrichten.</strong> Sie hängt davon ab, wie viel du den Dienst nutzt.</li>
+      <li><strong>Kosten.</strong> Es können Kosten für Nachrichten und Daten anfallen.</li>
+      <li><strong>Abmelden.</strong> {stop} Du bekommst eine Bestätigung und keine weiteren Nachrichten.</li>
+      <li><strong>Hilfe.</strong> Sende HELP oder schreib an <a href={`mailto:${S.email}`}>{S.email}</a>.</li>
+      <li><strong>Für Unternehmen.</strong> Der Dienst ist für Menschen ab 18 Jahren, die für ein Unternehmen handeln.</li>
+      <li><strong>Du gibst frei, wir entwerfen.</strong> E-Mails und Dokumente sind Entwürfe. Nichts wird an andere gesendet, wenn du nicht genau diesen Entwurf freigibst.</li>
+      <li><strong>Keine Rechts-, Steuer- oder Finanzberatung.</strong> Der Assistent weist auf Stichtage hin und zitiert, was in deinen Dokumenten steht. Prüfe alles Wichtige mit einer Fachperson.</li>
+      <li><strong>Mobilfunkanbieter.</strong> Mobilfunkanbieter haften nicht für verspätete oder nicht zugestellte Nachrichten.</li>
+    </ol>
+    <p class="links"><a href="/en/assistant/text/" hreflang="en">Sqwod Assistant per SMS</a> · <a href="/de/assistant/privacy/">Datenschutzerklärung</a> · <a href="/de/assistant/dpa/">Vertrag zur Auftragsverarbeitung</a></p>
+  </div>
+
+<style>
+  .ast{max-width:720px;margin:36px auto 64px;padding:0 20px}
+  .ast .kicker{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--g3);margin:0 0 10px}
+  .ast h1{margin:0 0 14px}
+  .ast .date{margin:0 0 14px;color:var(--g3);font-size:14px}
+  .ast h2{margin:30px 0 8px;font-size:20px}
+  .ast p,.ast li{line-height:1.65}
+  .ast ul,.ast ol{padding-left:22px;margin:0}
+  .ast li{margin:0 0 8px}
+  .ast a{color:var(--chalk);text-decoration:underline}
+  .ast .box{border:1px solid var(--line,#333);border-radius:14px;padding:16px 18px;margin:18px 0}
+  .ast .links{margin-top:36px;font-weight:700}
+</style>

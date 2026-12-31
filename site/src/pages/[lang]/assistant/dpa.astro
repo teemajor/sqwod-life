@@ -1,84 +1,21 @@
 ---
-// Data Processing Agreement for Sqwod Assistant for fitness businesses (English only). Part of the Terms.
-// The same text as legal/pilot-agreement.en.md in the assistant, which owners see at sign-up: change both together.
-// Version dpa-2026-12-22. NOT checked by a lawyer.
+// Data Processing Agreement for Sqwod Assistant for fitness businesses, in every language of ASSISTANT_LANGS. Part of the Terms.
+// The wording lives in one file per language: src/components/assistant/dpa.<lang>.astro.
+// English is the original and must not change when a translation is added or edited (see src/components/assistant/langs.ts).
+// The version date (22 December 2026) is written in each language file, next to the text it belongs to.
 import Base from '../../../layouts/Base.astro';
+import type { Lang } from '../../../i18n/ui';
+import { ASSISTANT_LANGS, pick } from '../../../components/assistant/langs';
+// One line per language, here and in CONTENT below. Keep these after the Base import: the order of the imports is the order of the styles.
+import * as en from '../../../components/assistant/dpa.en.astro';
+import * as de from '../../../components/assistant/dpa.de.astro';
+const CONTENT = { en, de };
 export function getStaticPaths() {
-  return [{ params: { lang: 'en' } }];
+  return ASSISTANT_LANGS.map((lang) => ({ params: { lang } }));
 }
+const lang = Astro.params.lang as Lang;
+const { default: Body, meta } = pick(CONTENT, lang);
 ---
-<Base lang="en" title="Data Processing Agreement: Sqwod Assistant for fitness businesses | Sqwod" description="How Sqwod handles the data in a fitness business's connected accounts on the business's behalf." active="" altPath="/de/" monolingual noindex>
-  <div class="ast">
-    <p class="kicker">Sqwod Assistant · for fitness businesses</p>
-    <h1>Data Processing Agreement</h1>
-    <p class="date">Version of December 22, 2026</p>
-    <p>between</p>
-    <p><strong>the studio whose owner starts the Sqwod Assistant</strong> ("the Studio")</p>
-    <p>and</p>
-    <p><strong>Hero DNA LLC, trading as "Sqwod", a Wyoming limited liability company, 5830 E 2nd St, Ste 7000, Casper, WY 82609, USA</strong> ("Sqwod")</p>
-    <p>Contact in the EU: Jacobsohnstraße 27, 13086 Berlin, Germany.</p>
-    <p>This agreement is part of the Terms of the Sqwod Assistant (sqwod.life/en/assistant/terms/). The owner accepts both when starting the assistant.</p>
-    <p><strong>1. Subject and term</strong></p>
-    <p>Sqwod provides the Studio with the Sqwod Assistant: an assistant that tells the owner on WhatsApp or by text message what needs attention, drafts replies and documents, and sends them after approval. This agreement applies from the day the owner starts the assistant, during the free pilot and any paid use after it, and ends when the account is deleted.</p>
-    <p><strong>2. Roles</strong></p>
-    <p>The Studio is the controller under the GDPR. Sqwod is the processor and processes the data only on the Studio's documented instructions. Using the assistant and the settings in the account count as instructions. For the owner's own account details (name, number, chat with the assistant, settings), Sqwod is the controller, as its privacy policy describes.</p>
-    <p><strong>3. Types of data and people concerned</strong></p>
-    <ul>
-      <li>Emails in the connected inboxes (sender, recipient, subject, content), including PDF contracts attached to them.</li>
-      <li>Booking and member data from the connected booking system (name, contact details, bookings, passes, sales).</li>
-      <li>Appointments in a connected calendar (title, time, place, guests, description). The Studio chooses in the settings how much of them the AI provider may read: nothing, appointments with business contacts only (the default), or all appointments.</li>
-      <li>Messages the owner sends to the assistant.</li>
-      <li>People the owner works with: name, company, role and one line on who they are, learned from the Studio's email.</li>
-      <li>Messages from team members who connected themselves through an invite link (name, phone number, content of the report). A report is passed on to the owner and not kept afterwards.</li>
-      <li>People concerned: members, prospects, trainers and business contacts of the Studio.</li>
-    </ul>
-    <p>Health data is not processed on purpose. The Studio does not knowingly pass such data to the assistant. A calendar can hold private entries, including entries about health or about children. With the default setting these are not passed to the AI provider. If the Studio chooses "Full access", it instructs Sqwod to process all entries of that calendar.</p>
-    <p>The Studio is responsible for telling the people concerned, where the law requires it, that it uses an assistant to handle its email and bookings.</p>
-    <p><strong>4. Purpose and limits</strong></p>
-    <p>Sqwod processes the data only to run the assistant for this Studio. Sqwod</p>
-    <ul>
-      <li>does not sell data or pass it to brands, investors or other third parties,</li>
-      <li>does not train AI models on the Studio's emails, member data or messages,</li>
-      <li>sends emails only after the Studio's explicit approval,</li>
-      <li>does not message the Studio's members or guests,</li>
-      <li>does not store card numbers or bank logins, and never sees the passwords the Studio uses to sign in to Google or its booking system. To stay connected, Sqwod stores the sign-in keys the providers issue for the connected accounts, encrypted. Disconnecting an account deletes its key.</li>
-    </ul>
-    <p><strong>5. Anonymous totals (optional)</strong></p>
-    <p>Only if the Studio switches on "Share anonymous totals" in the settings may Sqwod combine the Studio's figures, without names, with those of other studios. Only values that include at least 10 studios are published. The Studio can switch the setting off at any time.</p>
-    <p><strong>6. Sub-processors</strong></p>
-    <p>The Studio agrees to the use of these providers:</p>
-    <ul>
-      <li>Neon, part of Databricks, United States (database, stored in Frankfurt, Germany)</li>
-      <li>Mistral AI (AI processing, France)</li>
-      <li>DigitalOcean, United States (server, in Frankfurt, Germany)</li>
-      <li>Meta, WhatsApp Business (message delivery, Ireland and United States)</li>
-      <li>Twilio (text message delivery, United States), only if the owner chooses text messages</li>
-    </ul>
-    <p>Sqwod informs the Studio before changing or adding a provider. The Studio may object. Where data reaches countries outside the EU, this happens only on a basis the GDPR allows.</p>
-    <p><strong>7. Security</strong></p>
-    <p>Sqwod protects the data with encrypted transfer, sign-in keys stored encrypted, access for authorised people only, and logs without names or message content. Everyone with access is bound to confidentiality.</p>
-    <p><strong>8. Support and notices</strong></p>
-    <p>Sqwod helps the Studio with requests from the people concerned (access, correction, deletion). Sqwod reports a personal data breach to the Studio without delay, at the latest within 48 hours of learning of it.</p>
-    <p><strong>9. How long data is kept, deletion and return</strong></p>
-    <p>From 1 February 2027, notes built from the Studio's email or calendar are deleted after 30 days at most. People the owner asked about or wrote to through the assistant are kept until the owner says to forget them, or for up to 2 years without email with them. Documents the assistant made are kept 30 days. The Studio can download and delete its data in the account at any time. After the account is deleted or the service ends, Sqwod deletes all of the Studio's data within 30 days, unless the law requires it to be kept.</p>
-    <p><strong>10. Evidence</strong></p>
-    <p>On request, Sqwod gives the Studio the information needed to show that this agreement is being kept.</p>
-    <p><strong>11. Liability</strong></p>
-    <p>Liability is governed by the Terms. The rights of the people concerned under the GDPR are not affected.</p>
-    <p class="links"><a href="/en/assistant/terms/">Terms</a> · <a href="/en/assistant/privacy/">Privacy policy</a></p>
-  </div>
+<Base lang={lang} title={meta.title} description={meta.description} active="" noindex>
+  <Body />
 </Base>
-
-<style>
-  .ast{max-width:720px;margin:36px auto 64px;padding:0 20px}
-  .ast .kicker{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--g3);margin:0 0 10px}
-  .ast h1{margin:0 0 14px}
-  .ast .date{margin:0 0 14px;color:var(--g3);font-size:14px}
-  .ast h2{margin:30px 0 8px;font-size:20px}
-  .ast p,.ast li{line-height:1.65}
-  .ast ul,.ast ol{padding-left:22px;margin:0}
-  .ast li{margin:0 0 8px}
-  .ast a{color:var(--chalk);text-decoration:underline}
-  .ast .box{border:1px solid var(--line,#333);border-radius:14px;padding:16px 18px;margin:18px 0}
-  .ast .links{margin-top:36px;font-weight:700}
-</style>

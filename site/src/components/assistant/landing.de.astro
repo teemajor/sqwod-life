@@ -1,0 +1,62 @@
+---
+// Landing page for Sqwod Assistant for fitness businesses: GERMAN translation of landing.en.astro. Kept out of search engines.
+// Every action named here is something the assistant does today.
+// Same structure, classes and logic as the English file. "du" form, plain German, no em-dashes or en-dashes.
+// When the English file changes, change this file with it.
+import { ASSISTANT as S } from '../../config/assistant';
+export const meta = {
+  title: "Sqwod Assistant | Ein Manager für dein Fitnessunternehmen, in WhatsApp",
+  description: "Sqwod Assistant kennt dein Postfach und deine Buchungen, sagt dir, was dich heute braucht, und erledigt die Arbeit, bevor er fragt. Er lebt in WhatsApp.",
+};
+const live = Boolean(S.whatsapp);
+// With a number: every link opens WhatsApp with a first message already typed. Without: an email to us.
+const to = (text: string) => live
+  ? `https://wa.me/${S.whatsapp}?text=${encodeURIComponent(text)}`
+  : `mailto:${S.email}?subject=${encodeURIComponent('Sqwod Assistant: ' + text)}`;
+const cta = to(live ? 'Hallo' : 'früher Zugang');
+const label = live ? 'Sqwod Assistant schreiben' : 'Frühen Zugang anfragen';
+const hint = live ? 'Öffnet WhatsApp.' : 'Öffnet eine E-Mail an Tee.';
+// The four examples are links only once they can open a real chat. Until then the button is the one thing to tap.
+// [what the page shows, what is typed into WhatsApp]
+const jobs: [string, string][] = [
+  ['die E-Mails beantworten, die dich brauchen', 'beantworte die E-Mails, die mich brauchen'],
+  ['das Mitglied erkennen, das kurz vor der Kündigung steht', 'erkenne das Mitglied, das kurz vor der Kündigung steht'],
+  ['dir sagen, wessen Paket diese Woche ausläuft', 'sag mir, wessen Paket diese Woche ausläuft'],
+  ['bei Interessent:innen nachfassen, die sich nicht mehr melden', 'fasse bei Interessent:innen nach, die sich nicht mehr melden'],
+];
+---
+  <header class="as-top">
+    <span class="as-mark">Sqwod Assistant</span>
+    <span class="as-tag">für Fitnessunternehmen</span>
+  </header>
+
+  <main class="as">
+    <h1>Sqwod Assistant ist ein Manager für dein Fitnessunternehmen. Er kennt dein Postfach und deine Buchungen und sagt dir, was dich heute braucht.</h1>
+    <p class="say">Es gibt keine neue App. Er lebt in WhatsApp. Er erledigt erst die Arbeit, dann fragt er.</p>
+    <p class="say">Er kann {jobs.map(([shown, typed], i) => (
+      <>{i === jobs.length - 1 ? 'oder ' : ''}{live ? <a href={to(typed)}>{shown}</a> : shown}{i < jobs.length - 1 ? ', ' : '.'}</>
+    ))}</p>
+    <a class="btn" href={cta}>{label}</a>
+    <p class="hint">{hint}</p>
+  </main>
+
+  <footer class="as-foot">
+    <p><a href="/en/assistant/text/" hreflang="en">Per SMS (USA)</a> · <a href="/de/assistant/privacy/">Datenschutz</a> · <a href="/de/assistant/terms/">Nutzungsbedingungen</a> · <a href="/de/impressum/">Impressum</a> · <a href="/en/assistant/" hreflang="en" lang="en">English</a></p>
+  </footer>
+
+<style>
+  .as-top{max-width:720px;margin:0 auto;padding:20px 20px 0;display:flex;gap:10px;align-items:baseline}
+  .as-mark{font-weight:800;letter-spacing:-.01em;font-size:17px}
+  .as-tag{font-size:13px;color:var(--g3)}
+  .as{max-width:720px;margin:0 auto;padding:36px 20px 56px}
+  .as h1{margin:0 0 20px;font-size:clamp(28px,6.4vw,42px);line-height:1.14;letter-spacing:-.02em}
+  .as .say{font-size:clamp(20px,4.6vw,26px);line-height:1.4;letter-spacing:-.01em;margin:0 0 20px}
+  .as .say a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+  .as .say a:hover{color:var(--accent)}
+  .as .btn{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:17px;padding:15px 22px;border-radius:10px;text-decoration:none;min-height:48px;margin-top:6px}
+  .as .btn:hover{filter:brightness(1.08)}
+  .as .hint{font-size:13px;color:var(--g3);margin:10px 0 0}
+  .as-foot{max-width:720px;margin:0 auto;padding:20px 20px 48px;font-size:13px;color:var(--g3)}
+  .as-foot p{margin:0}
+  .as-foot a{color:inherit;text-decoration:underline}
+</style>
