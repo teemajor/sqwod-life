@@ -1,0 +1,32 @@
+{
+  "kind": "flagship",
+  "id": "flagship-the-8-47t-wellness-economy-where-fitness-operators-win-next",
+  "slug": "the-8-47t-wellness-economy-where-fitness-operators-win-next",
+  "title": "The $8.47T Wellness Economy: Where Fitness Operators Win Next",
+  "titleDe": "8,47 Billionen Dollar: Wo Fitness-Betreiber jetzt gewinnen",
+  "description": "The global wellness market is on track to hit $8.47 trillion by 2027, with physical activity, wellness tourism, and mental wellness growing faster than the industry average — and the operators who position across segments will capture disproportionate revenue. Studio and gym founders who understand which segments are accelerating, which are stalling, and where consumer spending is actually flowing can make better bets on programming, partnerships, and capital allocation right now. A living Sqwod Intelligence report.",
+  "studyId": "13668",
+  "study": "wellness and spa statista dossier",
+  "status": "pending",
+  "createdAt": "2027-01-01",
+  "wordsEn": 3514,
+  "wordsDe": 2761,
+  "chartCount": 10,
+  "hasBenchmark": true,
+  "freshCount": 8,
+  "takeaways": [
+    "The global wellness market reached $5.61 trillion in 2022 and is forecast to hit $8.47 trillion by 2027.",
+    "Wellness real estate is the fastest-growing segment at 17.4% CAGR, signalling that fitness is embedding into where people live.",
+    "Physical activity — the segment closest to what fitness operators sell — was a $927.1 billion market in 2022.",
+    "The US alone accounted for $255.9 billion in wellness tourism expenditure in 2022, more than the next four countries combined.",
+    "Calm generated $25.61 million in in-app purchase revenue in Q1 2023 alone, proving consumers pay for digital wellness at scale.",
+    "82% of US benefit consultants said behavioral health and mental wellbeing demand 'strongly increased' after COVID-19."
+  ],
+  "warnings": [
+    "1 number(s) in the text are not in the dataset or linked sources (could be derived in a way I could not match): 243,000"
+  ],
+  "approve": "https://sqwod-pr-intake.sqwodlife.workers.dev/intel?id=flagship-the-8-47t-wellness-economy-where-fitness-operators-win-next&action=approve&exp=1801353600&sig=602c848c6a63d7b12aea27143ee6b49f832877fc59e428d20a934a9d76e7a646",
+  "reject": "https://sqwod-pr-intake.sqwodlife.workers.dev/intel?id=flagship-the-8-47t-wellness-economy-where-fitness-operators-win-next&action=reject&exp=1801353600&sig=337de75ad42819e4e02c709170b000e67f1528e1a195458d50d5dafd25855100",
+  "label": "The $8.47T Wellness Economy: Where Fitness Operators Win Next",
+  "report": "The $8.47T Wellness Economy: Where Fitness Operators Win Next"
+}
