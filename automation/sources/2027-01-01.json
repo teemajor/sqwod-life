@@ -1,0 +1,196 @@
+[
+  {
+    "id": "news-2027-01-01-1",
+    "entity": "DSSV",
+    "topic": "Happy New Year – Gehaltsrichtlinien 2027",
+    "pillar": "signal",
+    "conversion": "pods",
+    "provenance": "DSSV (Thu, 31 Dec 2026 09:19:02 +0000)",
+    "facts": [
+      {
+        "label": "Story",
+        "value": "Happy New Year – Gehaltsrichtlinien 2027"
+      },
+      {
+        "label": "Outlet",
+        "value": "DSSV"
+      },
+      {
+        "label": "Article",
+        "value": "Gemeinsam mit voller Kraft ins Jahr 2027! Zum Jahreswechsel finden Sie hier die Gehaltsrichtlinien 2027. Ein neues Jahr bedeutet neue Chancen, neue Herausforderungen und neue Möglichkeiten, gemeinsam etwas zu bewegen. Auch 2027 setzen wir uns mit voller Energie für die Interessen unserer Branche ein und gestalten gemeinsam eine starke Zukunft. Das gesamte DSSV-Team wünscht ein [...] Zum Jahreswechsel finden Sie hier die Gehaltsrichtlinien 2027 . Ein neues Jahr bedeutet neue Chancen, neue Herausforderungen und neue Möglichkeiten, gemeinsam etwas zu bewegen. Auch 2027 setzen wir uns mit voller Energie für die Interessen unserer Branche ein und gestalten gemeinsam eine starke Zukunft. Das gesamte DSSV-Team wünscht ein frohes und erfolgreiches Jahr 2027!"
+      }
+    ],
+    "thin": false,
+    "en": {
+      "headline": "Happy New Year – Gehaltsrichtlinien 2027",
+      "dek": "Via DSSV.",
+      "readMore": "https://www.dssv.de/happy-new-year-gehaltsrichtlinien-2027/"
+    },
+    "de": {
+      "headline": "Happy New Year – Gehaltsrichtlinien 2027",
+      "dek": "Via DSSV.",
+      "readMore": "https://www.dssv.de/happy-new-year-gehaltsrichtlinien-2027/"
+    }
+  },
+  {
+    "id": "news-2027-01-01-2",
+    "entity": "Athletech News",
+    "topic": "Women of Every Age Benefit From Strength Training, New Science Shows",
+    "pillar": "move",
+    "conversion": "products",
+    "provenance": "Athletech News (Thu, 31 Dec 2026 13:00:00 +0000)",
+    "facts": [
+      {
+        "label": "Story",
+        "value": "Women of Every Age Benefit From Strength Training, New Science Shows"
+      },
+      {
+        "label": "Outlet",
+        "value": "Athletech News"
+      },
+      {
+        "label": "Article",
+        "value": "As fitness brands increasingly tap into the women’s strength training boom, a recent meta-analysis challenges previous assumptions about the female body As research on women is slowly catching up to men, the evidence is pointing to longstanding false assumptions about the female body and strength training. In a study published in the Journal of Science and Medicine in Sport, researchers found that pre- and postmenopausal women saw significant improvements in muscular strength and body composition with resistance training. The meta-analysis included a total of 126 studies looking at 4,019 women, with roughly two-thirds (66.2%) being postmenopausal, with an average age around 51. Participants engaged in programs ranging from 5-30 weeks, with two or three sessions per week. It was the first of its kind — no review had systematically evaluated the effects of strength and body composition in women. The results challenged previous notions that age and hormonal changes associated with menopause negatively impact women’s capacity to adapt and respond to lifting weights, finding strength gains in both the upper and lower body regardless of hormonal status. Alongside those gains, the authors observed meaningful reductions in body fat across all ages, as women were also able to build muscle mass and strength."
+      }
+    ],
+    "thin": false,
+    "en": {
+      "headline": "Women of Every Age Benefit From Strength Training, New Science Shows",
+      "dek": "Via Athletech News.",
+      "readMore": "https://athletechnews.com/women-of-every-age-benefit-from-strength-training-new-science-shows/"
+    },
+    "de": {
+      "headline": "Women of Every Age Benefit From Strength Training, New Science Shows",
+      "dek": "Via Athletech News.",
+      "readMore": "https://athletechnews.com/women-of-every-age-benefit-from-strength-training-new-science-shows/"
+    }
+  },
+  {
+    "id": "news-2027-01-01-3",
+    "entity": "Lancashire Evening Post",
+    "topic": "Verdict in on Whalley 24/7 gym expansion and dance studio plan",
+    "pillar": "build",
+    "conversion": "pods",
+    "provenance": "Lancashire Evening Post (Thu, 31 Dec 2026 12:00:00 GMT)",
+    "facts": [
+      {
+        "label": "Story",
+        "value": "Verdict in on Whalley 24/7 gym expansion and dance studio plan"
+      },
+      {
+        "label": "Outlet",
+        "value": "Lancashire Evening Post"
+      }
+    ],
+    "thin": true,
+    "en": {
+      "headline": "Verdict in on Whalley 24/7 gym expansion and dance studio plan",
+      "dek": "Via Lancashire Evening Post.",
+      "readMore": "https://www.lep.co.uk/news/verdict-in-on-whalley-247-gym-expansion-and-dance-studio-plan-9532891"
+    },
+    "de": {
+      "headline": "Verdict in on Whalley 24/7 gym expansion and dance studio plan",
+      "dek": "Via Lancashire Evening Post.",
+      "readMore": "https://www.lep.co.uk/news/verdict-in-on-whalley-247-gym-expansion-and-dance-studio-plan-9532891"
+    }
+  },
+  {
+    "id": "news-2027-01-01-4",
+    "entity": "TheStreet",
+    "topic": "After a Nike deal collapsed, fitness brand faces bankruptcy woes",
+    "pillar": "build",
+    "conversion": "pods",
+    "provenance": "TheStreet (Thu, 31 Dec 2026 01:34:00 GMT)",
+    "facts": [
+      {
+        "label": "Story",
+        "value": "After a Nike deal collapsed, fitness brand faces bankruptcy woes"
+      },
+      {
+        "label": "Outlet",
+        "value": "TheStreet"
+      },
+      {
+        "label": "Deal",
+        "value": "shutdown"
+      }
+    ],
+    "thin": true,
+    "en": {
+      "headline": "After a Nike deal collapsed, fitness brand faces bankruptcy woes",
+      "dek": "Via TheStreet.",
+      "readMore": "https://www.thestreet.com/retail/peloton-rival-fitlab-assault-fitness-faces-chapter-11-bankruptcy-deadline"
+    },
+    "de": {
+      "headline": "After a Nike deal collapsed, fitness brand faces bankruptcy woes",
+      "dek": "Via TheStreet.",
+      "readMore": "https://www.thestreet.com/retail/peloton-rival-fitlab-assault-fitness-faces-chapter-11-bankruptcy-deadline"
+    }
+  },
+  {
+    "id": "news-2027-01-01-5",
+    "entity": "Gadgets & Wearables",
+    "topic": "Oura goes from $12,000 in annual profit to $136 million in a year",
+    "pillar": "gear",
+    "conversion": "verified",
+    "provenance": "Gadgets & Wearables (Thu, 31 Dec 2026 12:30:10 GMT)",
+    "facts": [
+      {
+        "label": "Story",
+        "value": "Oura goes from $12,000 in annual profit to $136 million in a year"
+      },
+      {
+        "label": "Outlet",
+        "value": "Gadgets & Wearables"
+      },
+      {
+        "label": "Article",
+        "value": "New IPO paperwork reveals Oura sold 4.36 million rings in its last financial year and membership revenue more than doubled. Image source: Oura News oura smart ring December 31, 2026 Ivan Jovin 2 min read Oura has filed another round of IPO paperwork, and this time it has left the share price and size of the offering blank. But the new filing also gives us something rather more interesting for the smart ring market, a full set of figures for the year to September 2026. Remember the proposed $2.2 billion stock market debut? Oura was getting quite close to listing on Nasdaq back in September when it decided to put the plans on hold . Today’s amendment to its registration statement does not give us a replacement timetable or a new valuation. What it does tell us is that the business has grown substantially while all this has been going on. There are some particularly interesting numbers for those who have been wondering how many people actually buy smart rings, and how many continue to pay for the software after buying one. According to the December 30 SEC filing , Oura sold 4.36 million rings in the financial year ending September 30, up from 2.30 million in the preceding year. That is nearly twice as many in twelve months. Two years earlier, the corresponding figure was one million. Revenue reached $1.747 billion, compared with $908 million in the previous financial year."
+      }
+    ],
+    "thin": false,
+    "en": {
+      "headline": "Oura goes from $12,000 in annual profit to $136 million in a year",
+      "dek": "Via Gadgets & Wearables.",
+      "readMore": "https://gadgetsandwearables.com/2026/12/31/oura-ipo-filing-2026-ring-sales-revenue/"
+    },
+    "de": {
+      "headline": "Oura goes from $12,000 in annual profit to $136 million in a year",
+      "dek": "Via Gadgets & Wearables.",
+      "readMore": "https://gadgetsandwearables.com/2026/12/31/oura-ipo-filing-2026-ring-sales-revenue/"
+    }
+  },
+  {
+    "id": "news-2027-01-01-6",
+    "entity": "PR Newswire",
+    "topic": "Navy SEAL Veteran Launches Velocity AI at CES, The First Dedicated Strength-Training Wearable and AI Coaching Platform",
+    "pillar": "gear",
+    "conversion": "verified",
+    "provenance": "PR Newswire (Tue, 29 Dec 2026 15:10:00 GMT)",
+    "facts": [
+      {
+        "label": "Story",
+        "value": "Navy SEAL Veteran Launches Velocity AI at CES, The First Dedicated Strength-Training Wearable and AI Coaching Platform"
+      },
+      {
+        "label": "Outlet",
+        "value": "PR Newswire"
+      },
+      {
+        "label": "Article",
+        "value": "More Than A Fitness Tracker, Velocity AI Measures What Matters In Strength Training With Real-Time Coaching and Feedback Before, During, and After A Gym Session CARLSBAD, Calif. , Dec. 29, 2026 /PRNewswire/ -- At CES' Eureka Park (Venetian, Hall G, Booth 60657), Velocity AI will officially launch its Velocity Sensor and Ve Coach app, a screenless wearable and coaching platform designed to measure and coach what existing wearables are missing when it comes to strength training. Velocity AI was founded by Navy SEAL veteran Max Darsonval, who conceived it while deployed when he missed the coaching and measurement tools he had stateside. The most popular wearables on the market can track time in the gym, sleep, movement, heart rate, and recovery. What they do not do is deliver the real-time adaptive coaching and actionable data that actually drives performance. Velocity AI goes well beyond rep or exercise detection. It provides elite-level measurement and real-time personalized coaching, calibrated to each user's goals, daily readiness, available equipment, and any injuries they are working around. The Velocity Sensor, which can be worn on the wrist or attached via its magnetic back to a barbell or cable machine, is available for pre-order now at $249.99, with first units shipping to pre-order customers in late December and general shipping in January."
+      }
+    ],
+    "thin": false,
+    "en": {
+      "headline": "Navy SEAL Veteran Launches Velocity AI at CES, The First Dedicated Strength-Training Wearable and AI Coaching Platform",
+      "dek": "Via PR Newswire.",
+      "readMore": "https://www.prnewswire.com/news-releases/navy-seal-veteran-launches-velocity-ai-at-ces-the-first-dedicated-strength-training-wearable-and-ai-coaching-platform-302975449.html"
+    },
+    "de": {
+      "headline": "Navy SEAL Veteran Launches Velocity AI at CES, The First Dedicated Strength-Training Wearable and AI Coaching Platform",
+      "dek": "Via PR Newswire.",
+      "readMore": "https://www.prnewswire.com/news-releases/navy-seal-veteran-launches-velocity-ai-at-ces-the-first-dedicated-strength-training-wearable-and-ai-coaching-platform-302975449.html"
+    }
+  }
+]

@@ -1,92 +1,5 @@
 [
   {
-    "date": "2026-12-10",
-    "key": "ro secures up to 2b in growth capital",
-    "tokens": [
-      "secures",
-      "growth",
-      "capital"
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "key": "orangetheory joins the microboutique movement with smaller s",
-    "tokens": [
-      "orangetheory",
-      "joins",
-      "micro",
-      "boutique",
-      "movement",
-      "smaller",
-      "studio",
-      "concept"
-    ],
-    "entities": [
-      "Orangetheory"
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "key": "basicfit rolls out major club transformation created in part",
-    "tokens": [
-      "basic",
-      "rolls",
-      "major",
-      "club",
-      "transformation",
-      "created",
-      "partnership",
-      "futurebrand"
-    ],
-    "entities": [
-      "Basic-Fit"
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "key": "wave active plans 4m dementia hub to extend its integrated h",
-    "tokens": [
-      "wave",
-      "active",
-      "dementia",
-      "extend",
-      "integrated",
-      "healthcare",
-      "model"
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "key": "94 million americans plan to set fitness goals for 2027 how ",
-    "tokens": [
-      "million",
-      "americans",
-      "goals",
-      "2027",
-      "help",
-      "them",
-      "succeed"
-    ]
-  },
-  {
-    "date": "2026-12-10",
-    "key": "strength training racket sports  team sports surge among gar",
-    "tokens": [
-      "strength",
-      "training",
-      "racket",
-      "sports",
-      "team",
-      "surge",
-      "among",
-      "garmin",
-      "users"
-    ],
-    "entities": [
-      "Garmin"
-    ]
-  },
-  {
     "date": "2026-12-11",
     "key": "boutique fitness is becoming more social mariana tek data sh",
     "tokens": [
@@ -1573,6 +1486,89 @@
       "celebrating",
       "power",
       "community"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "key": "happy new year  gehaltsrichtlinien 2027",
+    "tokens": [
+      "happy",
+      "year",
+      "gehaltsrichtlinien",
+      "2027"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "key": "women of every age benefit from strength training new scienc",
+    "tokens": [
+      "women",
+      "every",
+      "benefit",
+      "strength",
+      "training",
+      "science",
+      "shows"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "key": "verdict in on whalley 247 gym expansion and dance studio pla",
+    "tokens": [
+      "verdict",
+      "whalley",
+      "expansion",
+      "dance",
+      "studio"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "key": "after a nike deal collapsed fitness brand faces bankruptcy w",
+    "tokens": [
+      "nike",
+      "deal",
+      "collapsed",
+      "brand",
+      "faces",
+      "bankruptcy",
+      "woes"
+    ],
+    "entities": [
+      "Nike"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "key": "oura goes from 12000 in annual profit to 136 million in a ye",
+    "tokens": [
+      "oura",
+      "goes",
+      "annual",
+      "profit",
+      "million",
+      "year"
+    ],
+    "entities": [
+      "Oura"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "key": "navy seal veteran launches velocity ai at ces the first dedi",
+    "tokens": [
+      "navy",
+      "seal",
+      "veteran",
+      "launches",
+      "velocity",
+      "first",
+      "dedicated",
+      "strength",
+      "training",
+      "wearable",
+      "coaching",
+      "platform"
     ]
   }
 ]
